@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>福田区热门小学 · 学区房筛选速查表</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --surface-soft: #f2f6f4;
+      --text: #15211c;
+      --text-secondary: #4c5e56;
+      --text-muted: #768780;
+      --border: #dfe7e3;
+      --primary: #0d7a5f;
+      --primary-soft: #e6f4ef;
+      --top-bg: #fef2f2;
+      --top-text: #b91c1c;
+      --t1-bg: #eff6ff;
+      --t1-text: #1d4ed8;
+      --radius: 14px;
+      --radius-sm: 9px;
+      --shadow: 0 2px 10px rgba(15, 28, 22, 0.05);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 1320px; margin: 0 auto; padding: 20px 18px 40px; }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .topbar h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+    .topbar p { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+    .nav-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .btn:hover { border-color: #9cb8ac; color: var(--primary); }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover { background: #0a634d; color: #fff; }
+
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 13px 16px;
+      box-shadow: var(--shadow);
+    }
+    .stat .val { font-size: 20px; font-weight: 800; color: var(--primary); font-variant-numeric: tabular-nums; }
+    .stat .lbl { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+    /* Filters panel */
+    .filter-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .filter-row {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 10px;
+      align-items: end;
+    }
+    .filter-row-2 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+    }
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 11.5px; font-weight: 700; color: var(--text-secondary); }
+    .field input, .field select {
+      height: 36px;
+      padding: 0 11px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface-soft);
+      outline: none;
+    }
+    .field input:focus, .field select:focus {
+      background: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(13, 122, 95, 0.12);
+    }
+
+    .pill-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .group-label { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin-right: 2px; }
+    .pill {
+      padding: 4px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.13s ease;
+    }
+    .pill:hover { border-color: #9cb8ac; color: var(--text); }
+    .pill.active { background: #15211c; border-color: #15211c; color: #fff; }
+    .pill.active.top { background: #b91c1c; border-color: #b91c1c; }
+    .pill.active.tier1 { background: #1d4ed8; border-color: #1d4ed8; }
+
+    .range-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+    .range-inline input {
+      width: 78px;
+      height: 30px;
+      padding: 0 8px;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      font-size: 12.5px;
+      background: var(--surface-soft);
+      outline: none;
+      font-variant-numeric: tabular-nums;
+    }
+    .range-inline input:focus { background: #fff; border-color: var(--primary); }
+
+    /* Table */
+    .table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 980px; }
+    th {
+      background: #f2f6f4;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      text-align: left;
+      padding: 12px 13px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+      position: sticky;
+      top: 0;
+    }
+    th:hover { color: var(--primary); }
+    th.sorted { color: var(--primary); }
+    td {
+      padding: 12px 13px;
+      border-bottom: 1px solid #edf2ef;
+      vertical-align: middle;
+    }
+    tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: #f6fbf9; }
+
+    .name-cell { font-weight: 700; color: var(--text); }
+    .sub-text { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .badge.top { background: var(--top-bg); color: var(--top-text); border: 1px solid rgba(185, 28, 28, 0.25); }
+    .badge.tier1 { background: var(--t1-bg); color: var(--t1-text); border: 1px solid rgba(29, 78, 216, 0.22); }
+    .unit-price { font-weight: 700; color: #c2410c; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .total-price { font-weight: 700; color: #15803d; white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    .links { display: flex; gap: 5px; flex-wrap: nowrap; }
+    .link-chip {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid rgba(13, 122, 95, 0.22);
+      padding: 3px 7px;
+      border-radius: 6px;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .link-chip:hover { background: var(--primary); color: #fff; }
+
+    .empty {
+      text-align: center;
+      padding: 46px 16px;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+    .footer-note {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    @media (max-width: 900px) {
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .filter-row { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 540px) {
+      .filter-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div>
+        <h1>福田区热门小学 · 学区房筛选速查表</h1>
+        <p>覆盖 TOP学校（9 所）+ 一梯队（11 所），支持按总价、单价、梯队、片区、建成年份与户型即时筛选和排序</p>
+      </div>
+      <div class="nav-actions">
+        <a class="btn" href="index.html">🗺 切换到地图视图</a>
+        <button class="btn btn-primary" id="exportCsvBtn">⬇ 导出 CSV</button>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat"><div class="val" id="statSchools">-</div><div class="lbl">匹配学校数</div></div>
+      <div class="stat"><div class="val" id="statComms">-</div><div class="lbl">匹配小区数</div></div>
+      <div class="stat"><div class="val" id="statMinTotal">-</div><div class="lbl">最低参考总价</div></div>
+      <div class="stat"><div class="val" id="statMedianUnit">-</div><div class="lbl">参考单价中位数</div></div>
+    </section>
+
+    <section class="filter-card">
+      <div class="filter-row">
+        <div class="field">
+          <label for="searchInput">关键词搜索</label>
+          <input type="text" id="searchInput" placeholder="搜索小区、学校、片区、户型或特点…" />
+        </div>
+        <div class="field">
+          <label for="areaSelect">片区</label>
+          <select id="areaSelect"><option value="all">全部片区</option></select>
+        </div>
+        <div class="field">
+          <label for="schoolSelect">学校</label>
+          <select id="schoolSelect"><option value="all">全部学校</option></select>
+        </div>
+        <div class="field">
+          <label for="yearSelect">建成年份</label>
+          <select id="yearSelect">
+            <option value="0">不限年份</option>
+            <option value="2000">2000 年及以后</option>
+            <option value="2005">2005 年及以后</option>
+            <option value="2010">2010 年及以后</option>
+            <option value="2015">2015 年及以后</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-row-2">
+        <div class="pill-group" id="tierPills">
+          <span class="group-label">梯队：</span>
+          <button class="pill active" data-tier="all">全部</button>
+          <button class="pill top" data-tier="top">TOP学校</button>
+          <button class="pill tier1" data-tier="tier1">一梯队</button>
+        </div>
+
+        <div class="pill-group" id="budgetPresets">
+          <span class="group-label">快捷预算：</span>
+          <button class="pill active" data-min="" data-max="">不限</button>
+          <button class="pill" data-min="" data-max="600">600万内</button>
+          <button class="pill" data-min="" data-max="1000">1,000万内</button>
+          <button class="pill" data-min="1000" data-max="2000">1,000–2,000万</button>
+          <button class="pill" data-min="2000" data-max="">2,000万+</button>
+        </div>
+      </div>
+
+      <div class="filter-row-2" style="padding-top:10px;">
+        <div class="range-inline">
+          <strong style="color:var(--text);">总价区间（万）：</strong>
+          <input type="number" id="totalMinInput" placeholder="最低" min="0" step="50" />
+          <span>—</span>
+          <input type="number" id="totalMaxInput" placeholder="最高" min="0" step="50" />
+        </div>
+
+        <div class="range-inline">
+          <strong style="color:var(--text);">单价区间（万/㎡）：</strong>
+          <input type="number" id="unitMinInput" placeholder="最低" min="0" step="0.5" />
+          <span>—</span>
+          <input type="number" id="unitMaxInput" placeholder="最高" min="0" step="0.5" />
+        </div>
+
+        <button class="btn" id="resetBtn" style="margin-left:auto; height:30px; font-size:12px;">重置全部筛选</button>
+      </div>
+    </section>
+
+    <section class="table-card">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="name">小区名称 ↕</th>
+              <th data-sort="schoolName">对口学校 ↕</th>
+              <th data-sort="tier">梯队 ↕</th>
+              <th data-sort="area">片区 ↕</th>
+              <th data-sort="year">年份 ↕</th>
+              <th data-sort="unitMin">参考单价 ↕</th>
+              <th data-sort="totalMin" class="sorted">总价区间 ▲</th>
+              <th>主力户型 & 面积</th>
+              <th data-sort="dist">距学校 ↕</th>
+              <th>看房链接</th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <div class="empty" id="emptyState" style="display:none;">没有符合当前筛选条件的小区，试着放宽价格区间或清空关键词。</div>
+    </section>
+
+    <p class="footer-note">
+      * 说明：价格过滤采用“区间重叠匹配”（例如筛选最高总价 1,000 万时，只要该小区最低总价 ≤ 1,000 万即会显示，代表小区内有该预算可看的房源）。<br />
+      * 学区划分、学位锁定（小学6年/初中3年）及积分录取线请以 <strong>福田教育网（szftedu.cn）</strong> 当年公告为准；房价与户型整理自公开平台参考信息，实际成交价以最新房源和带看核实为准。
+    </p>
+  </div>
+
+  <script src="futian_data.js"></script>
+  <script>
+    function calcDist(lat1, lng1, lat2, lng2) {
+      const R = 6371000, r = (d) => (d * Math.PI) / 180;
+      const a = Math.sin(r(lat2 - lat1) / 2) ** 2 + Math.cos(r(lat1)) * Math.cos(r(lat2)) * Math.sin(r(lng2 - lng1) / 2) ** 2;
+      return Math.round(2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)));
+    }
+
+    const schools = window.FUTIAN_SCHOOLS || [];
+    const allRows = [];
+    schools.forEach((s) => {
+      s.communities.forEach((c) => {
+        allRows.push({
+          id: `${s.id}__${c.id}`,
+          name: c.name,
+          shortName: c.shortName,
+          address: c.address,
+          desc: c.desc,
+          schoolId: s.id,
+          schoolName: s.shortName,
+          schoolFull: s.name,
+          tier: s.tier,
+          tierLabel: s.tierLabel,
+          area: s.area,
+          group: s.group,
+          color: c.color,
+          year: c.market.year,
+          yearLabel: c.market.yearLabel,
+          unitMin: c.market.unitMin,
+          unitMax: c.market.unitMax,
+          totalMin: c.market.totalMin,
+          totalMax: c.market.totalMax,
+          totalLabel: c.market.totalLabel,
+          layouts: c.market.layouts,
+          areaRange: c.market.areaRange,
+          positioning: c.market.positioning,
+          dist: calcDist(s.lat, s.lng, c.lat, c.lng)
+        });
+      });
+    });
+
+    // Populate dropdowns
+    const areas = [...new Set(schools.map((s) => s.area))];
+    const areaSelect = document.getElementById("areaSelect");
+    areas.forEach((a) => {
+      const opt = document.createElement("option");
+      opt.value = a; opt.textContent = a;
+      areaSelect.appendChild(opt);
+    });
+
+    const schoolSelect = document.getElementById("schoolSelect");
+    schools.forEach((s) => {
+      const opt = document.createElement("option");
+      opt.value = s.id; opt.textContent = `[${s.tierLabel}] ${s.shortName}`;
+      schoolSelect.appendChild(opt);
+    });
+
+    let state = { tier: "all", sortKey: "totalMin", sortDir: "asc" };
+    let currentFiltered = [];
+
+    function getFilters() {
+      const numOrNull = (id) => {
+        const v = document.getElementById(id).value.trim();
+        return v === "" ? null : Number(v);
+      };
+      return {
+        q: document.getElementById("searchInput").value.trim().toLowerCase(),
+        area: areaSelect.value,
+        school: schoolSelect.value,
+        minYear: Number(document.getElementById("yearSelect").value),
+        totalMin: numOrNull("totalMinInput"),
+        totalMax: numOrNull("totalMaxInput"),
+        unitMin: numOrNull("unitMinInput"),
+        unitMax: numOrNull("unitMaxInput"),
+      };
+    }
+
+    function render() {
+      const f = getFilters();
+      const filtered = allRows.filter((r) => {
+        if (state.tier !== "all" && r.tier !== state.tier) return false;
+        if (f.area !== "all" && r.area !== f.area) return false;
+        if (f.school !== "all" && r.schoolId !== f.school) return false;
+        if (f.minYear && r.year < f.minYear) return false;
+        // Overlap matching for price ranges
+        if (f.totalMin !== null && r.totalMax < f.totalMin) return false;
+        if (f.totalMax !== null && r.totalMin > f.totalMax) return false;
+        if (f.unitMin !== null && r.unitMax < f.unitMin) return false;
+        if (f.unitMax !== null && r.unitMin > f.unitMax) return false;
+        if (f.q) {
+          const hay = `${r.name} ${r.schoolFull} ${r.schoolName} ${r.area} ${r.address} ${r.layouts} ${r.areaRange} ${r.positioning} ${r.desc}`.toLowerCase();
+          if (!hay.includes(f.q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        const va = a[state.sortKey], vb = b[state.sortKey];
+        if (typeof va === "string") {
+          return state.sortDir === "asc" ? va.localeCompare(vb, "zh-CN") : vb.localeCompare(va, "zh-CN");
+        }
+        return state.sortDir === "asc" ? va - vb : vb - va;
+      });
+      currentFiltered = filtered;
+
+      // Update stats
+      const matchedSchools = new Set(filtered.map((r) => r.schoolId)).size;
+      document.getElementById("statSchools").textContent = `${matchedSchools} 所`;
+      document.getElementById("statComms").textContent = `${filtered.length} 个`;
+      if (filtered.length) {
+        const minTotal = Math.min(...filtered.map((r) => r.totalMin));
+        const mids = filtered.map((r) => (r.unitMin + r.unitMax) / 2).sort((a, b) => a - b);
+        const median = mids[Math.floor(mids.length / 2)];
+        document.getElementById("statMinTotal").textContent = `${minTotal.toLocaleString()} 万`;
+        document.getElementById("statMedianUnit").textContent = `${median.toFixed(1)} 万/㎡`;
+      } else {
+        document.getElementById("statMinTotal").textContent = "-";
+        document.getElementById("statMedianUnit").textContent = "-";
+      }
+
+      // Render rows
+      const tbody = document.getElementById("tbody");
+      const empty = document.getElementById("emptyState");
+      if (!filtered.length) {
+        tbody.innerHTML = "";
+        empty.style.display = "block";
+        return;
+      }
+      empty.style.display = "none";
+      tbody.innerHTML = filtered.map((r) => {
+        const enc = encodeURIComponent(r.shortName);
+        const tierCls = r.tier === "top" ? "top" : "tier1";
+        return `
+          <tr>
+            <td>
+              <div class="name-cell"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${r.color};margin-right:6px;"></span>${r.name}</div>
+              <div class="sub-text">${r.positioning}</div>
+            </td>
+            <td style="white-space:nowrap;">${r.schoolName}</td>
+            <td><span class="badge ${tierCls}">${r.tierLabel}</span></td>
+            <td style="white-space:nowrap; color:var(--text-secondary);">${r.area}</td>
+            <td style="white-space:nowrap;">${r.yearLabel}</td>
+            <td class="unit-price">${r.unitMin}–${r.unitMax} 万/㎡</td>
+            <td class="total-price">${r.totalLabel}</td>
+            <td>
+              <div style="font-weight:600;">${r.layouts}</div>
+              <div class="sub-text">${r.areaRange}</div>
+            </td>
+            <td style="white-space:nowrap; color:var(--text-secondary);">约 ${r.dist} m</td>
+            <td>
+              <div class="links">
+                <a class="link-chip" href="https://sz.ke.com/ershoufang/rs${enc}/" target="_blank" rel="noopener">贝壳</a>
+                <a class="link-chip" href="https://sz.esf.fang.com/house/kw${enc}/" target="_blank" rel="noopener">房天下</a>
+                <a class="link-chip" href="https://shenzhen.anjuke.com/sale/?q=${enc}" target="_blank" rel="noopener">安居客</a>
+              </div>
+            </td>
+          </tr>`;
+      }).join("");
+    }
+
+    // Bind events
+    ["searchInput", "areaSelect", "schoolSelect", "yearSelect", "totalMinInput", "totalMaxInput", "unitMinInput", "unitMaxInput"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", () => {
+        if (id === "totalMinInput" || id === "totalMaxInput") {
+          document.querySelectorAll("#budgetPresets .pill").forEach((p) => p.classList.remove("active"));
+        }
+        render();
+      });
+    });
+
+    document.querySelectorAll("#tierPills .pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.tier = btn.dataset.tier;
+        document.querySelectorAll("#tierPills .pill").forEach((b) => b.classList.toggle("active", b.dataset.tier === state.tier));
+        render();
+      });
+    });
+
+    document.querySelectorAll("#budgetPresets .pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.getElementById("totalMinInput").value = btn.dataset.min;
+        document.getElementById("totalMaxInput").value = btn.dataset.max;
+        document.querySelectorAll("#budgetPresets .pill").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        render();
+      });
+    });
+
+    document.querySelectorAll("th[data-sort]").forEach((th) => {
+      th.addEventListener("click", () => {
+        const key = th.dataset.sort;
+        if (state.sortKey === key) state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+        else { state.sortKey = key; state.sortDir = "asc"; }
+        document.querySelectorAll("th[data-sort]").forEach((el) => {
+          el.classList.remove("sorted");
+          el.textContent = el.textContent.replace(/[▲▼↕]/g, "↕");
+        });
+        th.classList.add("sorted");
+        th.textContent = th.textContent.replace("↕", state.sortDir === "asc" ? "▲" : "▼");
+        render();
+      });
+    });
+
+    document.getElementById("resetBtn").addEventListener("click", () => {
+      document.getElementById("searchInput").value = "";
+      areaSelect.value = "all";
+      schoolSelect.value = "all";
+      document.getElementById("yearSelect").value = "0";
+      document.getElementById("totalMinInput").value = "";
+      document.getElementById("totalMaxInput").value = "";
+      document.getElementById("unitMinInput").value = "";
+      document.getElementById("unitMaxInput").value = "";
+      state = { tier: "all", sortKey: "totalMin", sortDir: "asc" };
+      document.querySelectorAll("#tierPills .pill").forEach((b) => b.classList.toggle("active", b.dataset.tier === "all"));
+      document.querySelectorAll("#budgetPresets .pill").forEach((b, i) => b.classList.toggle("active", i === 0));
+      render();
+    });
+
+    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+      const headers = ["小区名称", "对口学校", "梯队", "片区", "建成年份", "最低单价(万/㎡)", "最高单价(万/㎡)", "最低总价(万)", "最高总价(万)", "主力户型", "面积范围", "距学校(m)"];
+      const csvRows = [headers.join(",")];
+      currentFiltered.forEach((r) => {
+        const vals = [r.name, r.schoolName, r.tierLabel, r.area, r.yearLabel, r.unitMin, r.unitMax, r.totalMin, r.totalMax, r.layouts, r.areaRange, r.dist];
+        csvRows.push(vals.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(","));
+      });
+      const blob = new Blob(["\uFEFF" + csvRows.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "福田区学区房筛选结果.csv";
+      a.click(); URL.revokeObjectURL(url);
+    });
+
+    render();
+  </script>
+</body>
+</html>
