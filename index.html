@@ -791,14 +791,14 @@
           <span class="chip chip-neutral">TOP 9所 + 一梯队 11所</span>
         </div>
         <h1 id="headerTitle">福田区热门小学 · 学区地图</h1>
-        <div class="school-subtitle" id="headerSubtitle">按梯队或单校切换，查看全部 20 所热门公办小学与 82 个学区盘</div>
+        <div class="school-subtitle" id="headerSubtitle">按梯队或单校切换，查看全部 20 所热门公办小学与 200 个学区盘</div>
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-value" id="statSchools">20 所</div>
             <div class="stat-label">覆盖学校</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="statCommunities">82 个</div>
+            <div class="stat-value" id="statCommunities">200 个</div>
             <div class="stat-label">核心学区盘</div>
           </div>
           <div class="stat-card">
@@ -1023,7 +1023,7 @@
     // =========================================================================
     // State & Persistence
     // =========================================================================
-    const STORAGE_KEY = "futian_schools_polys_v8";
+    const STORAGE_KEY = "futian_schools_polys_v9";
     const cloneSchools = (list) => JSON.parse(JSON.stringify(list));
 
     function loadSchools() {
@@ -1415,6 +1415,9 @@
               });
             }
           }
+
+          // Only draw map label when compound has a real boundary polygon or is explicitly selected
+          if (!c.polygon && !isSel) return;
 
           // Label marker (always shown in single-school mode, compact dot/label in overview)
           const cMarker = L.marker(cDisp, {

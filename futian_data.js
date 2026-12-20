@@ -511,6 +511,64 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 691162583（12顶点）"
+      },
+      {
+        "id": "ext_sz_shiyan_xx_0",
+        "number": 3,
+        "name": "百花一路沿线住宅",
+        "shortName": "百花一路沿线住宅",
+        "color": "#b91c1c",
+        "address": "福田区百花片区（对口深实验小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1990–1998年",
+          "unitMin": 12.0,
+          "unitMax": 16.5,
+          "totalMin": 750,
+          "totalMax": 2000,
+          "totalLabel": "750–2,000万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "双实验沿线"
+        },
+        "lat": 22.549307,
+        "lng": 114.092119,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_sz_shiyan_xx_1",
+        "number": 4,
+        "name": "百花二路沿线住宅",
+        "shortName": "百花二路沿线住宅",
+        "color": "#b91c1c",
+        "address": "福田区百花片区（对口深实验小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1990–1998年",
+          "unitMin": 12.0,
+          "unitMax": 16.5,
+          "totalMin": 750,
+          "totalMax": 2000,
+          "totalLabel": "750–2,000万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "双实验沿线"
+        },
+        "lat": 22.549707,
+        "lng": 114.092119,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -753,6 +811,499 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 351753221（4顶点）"
+      },
+      {
+        "id": "ext_liyuan_txl_0",
+        "number": 4,
+        "name": "深勘大院（1–5栋）",
+        "shortName": "深勘大院",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1990,
+          "yearLabel": "1990年前后",
+          "unitMin": 8.0,
+          "unitMax": 10.5,
+          "totalMin": 550,
+          "totalMax": 1050,
+          "totalLabel": "550–1,050万",
+          "layouts": "2–3房",
+          "areaRange": "约65–100㎡",
+          "positioning": "荔园本部大院"
+        },
+        "lat": 22.5485,
+        "lng": 114.0886,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_1",
+        "number": 5,
+        "name": "深勘单身公寓",
+        "shortName": "深勘单身公寓",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1992,
+          "yearLabel": "1992年前后",
+          "unitMin": 9.0,
+          "unitMax": 12.0,
+          "totalMin": 350,
+          "totalMax": 620,
+          "totalLabel": "350–620万",
+          "layouts": "1–2房",
+          "areaRange": "约35–55㎡",
+          "positioning": "本部小户上车"
+        },
+        "lat": 22.5489,
+        "lng": 114.0886,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_2",
+        "number": 6,
+        "name": "地质局小区（1–7栋）",
+        "shortName": "地质局小区",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1989,
+          "yearLabel": "1988–1992年",
+          "unitMin": 8.0,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 980,
+          "totalLabel": "520–980万",
+          "layouts": "2–3房",
+          "areaRange": "约60–95㎡",
+          "positioning": "荔园本部大院"
+        },
+        "lat": 22.5493,
+        "lng": 114.0886,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_3",
+        "number": 7,
+        "name": "地质局综合楼",
+        "shortName": "地质局综合楼",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1992,
+          "yearLabel": "1992年前后",
+          "unitMin": 8.5,
+          "unitMax": 11.0,
+          "totalMin": 500,
+          "totalMax": 950,
+          "totalLabel": "500–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–90㎡",
+          "positioning": "荔园本部"
+        },
+        "lat": 22.5497,
+        "lng": 114.0886,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_4",
+        "number": 8,
+        "name": "美然大院",
+        "shortName": "美然大院",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1993,
+          "yearLabel": "1993年前后",
+          "unitMin": 8.5,
+          "unitMax": 11.0,
+          "totalMin": 560,
+          "totalMax": 1080,
+          "totalLabel": "560–1,080万",
+          "layouts": "2–3房",
+          "areaRange": "约65–100㎡",
+          "positioning": "通新岭成熟盘"
+        },
+        "lat": 22.5501,
+        "lng": 114.0886,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_5",
+        "number": 9,
+        "name": "宝树台",
+        "shortName": "宝树台",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2016年",
+          "unitMin": 10.5,
+          "unitMax": 13.0,
+          "totalMin": 680,
+          "totalMax": 1350,
+          "totalLabel": "680–1,350万",
+          "layouts": "2–3房",
+          "areaRange": "约60–105㎡",
+          "positioning": "通新岭次新"
+        },
+        "lat": 22.5485,
+        "lng": 114.0891,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_6",
+        "number": 10,
+        "name": "荔湖新村",
+        "shortName": "荔湖新村",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1992,
+          "yearLabel": "1992年前后",
+          "unitMin": 8.5,
+          "unitMax": 11.0,
+          "totalMin": 550,
+          "totalMax": 1100,
+          "totalLabel": "550–1,100万",
+          "layouts": "2–3房",
+          "areaRange": "约65–100㎡",
+          "positioning": "近荔枝公园"
+        },
+        "lat": 22.5489,
+        "lng": 114.0891,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_7",
+        "number": 11,
+        "name": "城投荔香坊",
+        "shortName": "城投荔香坊",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2015,
+          "yearLabel": "2015年前后",
+          "unitMin": 10.0,
+          "unitMax": 12.5,
+          "totalMin": 650,
+          "totalMax": 1300,
+          "totalLabel": "650–1,300万",
+          "layouts": "2–3房",
+          "areaRange": "约65–105㎡",
+          "positioning": "次新住宅"
+        },
+        "lat": 22.5493,
+        "lng": 114.0891,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_8",
+        "number": 12,
+        "name": "中核大厦",
+        "shortName": "中核大厦",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1995年前后",
+          "unitMin": 8.0,
+          "unitMax": 10.5,
+          "totalMin": 450,
+          "totalMax": 880,
+          "totalLabel": "450–880万",
+          "layouts": "1–3房",
+          "areaRange": "约45–90㎡",
+          "positioning": "华强北旁"
+        },
+        "lat": 22.5497,
+        "lng": 114.0891,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_9",
+        "number": 13,
+        "name": "科技大厦",
+        "shortName": "科技大厦",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1994,
+          "yearLabel": "1994年前后",
+          "unitMin": 8.0,
+          "unitMax": 10.0,
+          "totalMin": 420,
+          "totalMax": 850,
+          "totalLabel": "420–850万",
+          "layouts": "1–3房",
+          "areaRange": "约45–85㎡",
+          "positioning": "本部周边"
+        },
+        "lat": 22.5501,
+        "lng": 114.0891,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_10",
+        "number": 14,
+        "name": "君悦阁",
+        "shortName": "君悦阁",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 9.0,
+          "unitMax": 11.5,
+          "totalMin": 580,
+          "totalMax": 1150,
+          "totalLabel": "580–1,150万",
+          "layouts": "2–3房",
+          "areaRange": "约60–105㎡",
+          "positioning": "通新岭商品房"
+        },
+        "lat": 22.5485,
+        "lng": 114.0896,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_11",
+        "number": 15,
+        "name": "现代之窗（B座）",
+        "shortName": "现代之窗",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 7.5,
+          "unitMax": 10.0,
+          "totalMin": 380,
+          "totalMax": 780,
+          "totalLabel": "380–780万",
+          "layouts": "1–2房",
+          "areaRange": "约40–78㎡",
+          "positioning": "商住公寓/小户"
+        },
+        "lat": 22.5489,
+        "lng": 114.0896,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_12",
+        "number": 16,
+        "name": "国利大厦（A/B座）",
+        "shortName": "国利大厦",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年前后",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 420,
+          "totalMax": 850,
+          "totalLabel": "420–850万",
+          "layouts": "1–3房",
+          "areaRange": "约48–88㎡",
+          "positioning": "中航路商圈"
+        },
+        "lat": 22.5493,
+        "lng": 114.0896,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_13",
+        "number": 17,
+        "name": "航苑大厦（东/西座）",
+        "shortName": "航苑大厦",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 420,
+          "totalMax": 850,
+          "totalLabel": "420–850万",
+          "layouts": "1–3房",
+          "areaRange": "约48–88㎡",
+          "positioning": "中航路商圈"
+        },
+        "lat": 22.5497,
+        "lng": 114.0896,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_14",
+        "number": 18,
+        "name": "中航公寓",
+        "shortName": "中航公寓",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "2001年前后",
+          "unitMin": 7.5,
+          "unitMax": 9.5,
+          "totalMin": 360,
+          "totalMax": 720,
+          "totalLabel": "360–720万",
+          "layouts": "1–2房",
+          "areaRange": "约40–75㎡",
+          "positioning": "小户上车"
+        },
+        "lat": 22.5501,
+        "lng": 114.0896,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_15",
+        "number": 19,
+        "name": "都会100（A/B座）",
+        "shortName": "都会100",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 7.5,
+          "unitMax": 9.5,
+          "totalMin": 350,
+          "totalMax": 700,
+          "totalLabel": "350–700万",
+          "layouts": "1–2房",
+          "areaRange": "约38–72㎡",
+          "positioning": "华强北公寓"
+        },
+        "lat": 22.5485,
+        "lng": 114.0901,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_txl_16",
+        "number": 20,
+        "name": "华强广场（B/C/D座）",
+        "shortName": "华强广场",
+        "color": "#991b1b",
+        "address": "福田区通新岭片区（对口荔园通新岭）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年",
+          "unitMin": 7.5,
+          "unitMax": 9.5,
+          "totalMin": 380,
+          "totalMax": 780,
+          "totalLabel": "380–780万",
+          "layouts": "1–2房",
+          "areaRange": "约42–80㎡",
+          "positioning": "核心商圈"
+        },
+        "lat": 22.5489,
+        "lng": 114.0901,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -1076,6 +1627,35 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 691162581（23顶点）"
+      },
+      {
+        "id": "ext_liyuan_bh_0",
+        "number": 4,
+        "name": "核电小区（15–16栋）",
+        "shortName": "核电小区",
+        "color": "#1d4ed8",
+        "address": "福田区百花片区（对口荔园小学百花）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1993,
+          "yearLabel": "1993年前后",
+          "unitMin": 10.0,
+          "unitMax": 13.0,
+          "totalMin": 680,
+          "totalMax": 1250,
+          "totalLabel": "680–1,250万",
+          "layouts": "2–3房",
+          "areaRange": "约65–100㎡",
+          "positioning": "百花核心大院"
+        },
+        "lat": 22.551557,
+        "lng": 114.092597,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ],
     "tier": "top",
@@ -1419,6 +1999,151 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 1244517765（5顶点）"
+      },
+      {
+        "id": "ext_shenwai_xx_0",
+        "number": 4,
+        "name": "东海国际中心",
+        "shortName": "东海国际中心",
+        "color": "#c2410c",
+        "address": "福田区东海片区（对口深外小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2014年",
+          "unitMin": 11.0,
+          "unitMax": 14.5,
+          "totalMin": 1200,
+          "totalMax": 3500,
+          "totalLabel": "1,200–3,500万",
+          "layouts": "2–4房",
+          "areaRange": "约110–250㎡",
+          "positioning": "地标综合体"
+        },
+        "lat": 22.538544,
+        "lng": 114.026051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shenwai_xx_1",
+        "number": 5,
+        "name": "雍祥居",
+        "shortName": "雍祥居",
+        "color": "#c2410c",
+        "address": "福田区东海片区（对口深外小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "2001年",
+          "unitMin": 11.0,
+          "unitMax": 11.4,
+          "totalMin": 1250,
+          "totalMax": 1450,
+          "totalLabel": "1,250–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约113–125㎡",
+          "positioning": "东海大学区"
+        },
+        "lat": 22.538944,
+        "lng": 114.026051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shenwai_xx_2",
+        "number": 6,
+        "name": "福禄居",
+        "shortName": "福禄居",
+        "color": "#c2410c",
+        "address": "福田区东海片区（对口深外小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年",
+          "unitMin": 12.5,
+          "unitMax": 13.6,
+          "totalMin": 1450,
+          "totalMax": 2350,
+          "totalLabel": "1,450–2,350万",
+          "layouts": "3–4房",
+          "areaRange": "约115–169㎡",
+          "positioning": "东海大学区"
+        },
+        "lat": 22.539344,
+        "lng": 114.026051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shenwai_xx_3",
+        "number": 7,
+        "name": "财富广场",
+        "shortName": "财富广场",
+        "color": "#c2410c",
+        "address": "福田区东海片区（对口深外小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 10.0,
+          "unitMax": 12.5,
+          "totalMin": 800,
+          "totalMax": 1600,
+          "totalLabel": "800–1,600万",
+          "layouts": "2–4房",
+          "areaRange": "约75–135㎡",
+          "positioning": "东海大学区"
+        },
+        "lat": 22.539744,
+        "lng": 114.026051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shenwai_xx_4",
+        "number": 8,
+        "name": "东海十八房",
+        "shortName": "东海十八房",
+        "color": "#c2410c",
+        "address": "福田区东海片区（对口深外小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 10.0,
+          "unitMax": 12.0,
+          "totalMin": 750,
+          "totalMax": 1450,
+          "totalLabel": "750–1,450万",
+          "layouts": "2–3房",
+          "areaRange": "约72–120㎡",
+          "positioning": "东海大学区"
+        },
+        "lat": 22.540144,
+        "lng": 114.026051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -1679,6 +2404,35 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "园岭新村街区范围推算（可微调）"
+      },
+      {
+        "id": "ext_yuanling_xx_0",
+        "number": 3,
+        "name": "红岭中学宿舍（1–3栋）",
+        "shortName": "红岭中学宿舍",
+        "color": "#a16207",
+        "address": "福田区园岭片区（对口园岭小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1990,
+          "yearLabel": "1990年前后",
+          "unitMin": 7.5,
+          "unitMax": 10.0,
+          "totalMin": 480,
+          "totalMax": 920,
+          "totalLabel": "480–920万",
+          "layouts": "2–3房",
+          "areaRange": "约60–90㎡",
+          "positioning": "园岭本部"
+        },
+        "lat": 22.5528,
+        "lng": 114.0933,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -2265,6 +3019,35 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 691162595（11顶点）"
+      },
+      {
+        "id": "ext_baihua_0",
+        "number": 7,
+        "name": "长城一花园",
+        "shortName": "长城一花园",
+        "color": "#7c3aed",
+        "address": "福田区百花片区（对口百花小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1991,
+          "yearLabel": "1991年",
+          "unitMin": 8.0,
+          "unitMax": 10.8,
+          "totalMin": 600,
+          "totalMax": 1200,
+          "totalLabel": "600–1,200万",
+          "layouts": "2–3房",
+          "areaRange": "约72–110㎡",
+          "positioning": "长城系列"
+        },
+        "lat": 22.552366,
+        "lng": 114.088694,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ],
     "tier": "top",
@@ -3139,6 +3922,296 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 728214529（7顶点）"
+      },
+      {
+        "id": "ext_donghai_sy_0",
+        "number": 8,
+        "name": "雍祥居",
+        "shortName": "雍祥居",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "2001年",
+          "unitMin": 11.0,
+          "unitMax": 11.4,
+          "totalMin": 1250,
+          "totalMax": 1450,
+          "totalLabel": "1,250–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约113–125㎡",
+          "positioning": "东海精品小盘"
+        },
+        "lat": 22.539999,
+        "lng": 114.01848,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_1",
+        "number": 9,
+        "name": "福禄居",
+        "shortName": "福禄居",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年",
+          "unitMin": 12.5,
+          "unitMax": 13.6,
+          "totalMin": 1450,
+          "totalMax": 2350,
+          "totalLabel": "1,450–2,350万",
+          "layouts": "3–4房",
+          "areaRange": "约115–169㎡",
+          "positioning": "东海二期组团"
+        },
+        "lat": 22.540399,
+        "lng": 114.01848,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_2",
+        "number": 10,
+        "name": "财富广场",
+        "shortName": "财富广场",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 10.0,
+          "unitMax": 12.5,
+          "totalMin": 800,
+          "totalMax": 1600,
+          "totalLabel": "800–1,600万",
+          "layouts": "2–4房",
+          "areaRange": "约75–135㎡",
+          "positioning": "东海商务生活"
+        },
+        "lat": 22.540799,
+        "lng": 114.01848,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_3",
+        "number": 11,
+        "name": "东海十八房",
+        "shortName": "东海十八房",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 10.0,
+          "unitMax": 12.0,
+          "totalMin": 750,
+          "totalMax": 1450,
+          "totalLabel": "750–1,450万",
+          "layouts": "2–3房",
+          "areaRange": "约72–120㎡",
+          "positioning": "东海特色社区"
+        },
+        "lat": 22.541199,
+        "lng": 114.01848,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_4",
+        "number": 12,
+        "name": "风临左岸",
+        "shortName": "风临左岸",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年",
+          "unitMin": 11.0,
+          "unitMax": 13.5,
+          "totalMin": 950,
+          "totalMax": 1750,
+          "totalLabel": "950–1,750万",
+          "layouts": "2–4房",
+          "areaRange": "约85–135㎡",
+          "positioning": "竹园校区圈"
+        },
+        "lat": 22.541599,
+        "lng": 114.01848,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_5",
+        "number": 13,
+        "name": "佳泰兴苑",
+        "shortName": "佳泰兴苑",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 9.5,
+          "unitMax": 11.5,
+          "totalMin": 720,
+          "totalMax": 1350,
+          "totalLabel": "720–1,350万",
+          "layouts": "2–3房",
+          "areaRange": "约75–115㎡",
+          "positioning": "竹园校区圈"
+        },
+        "lat": 22.539999,
+        "lng": 114.01898,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_6",
+        "number": 14,
+        "name": "明福居",
+        "shortName": "明福居",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 9.5,
+          "unitMax": 11.5,
+          "totalMin": 700,
+          "totalMax": 1300,
+          "totalLabel": "700–1,300万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "竹园校区圈"
+        },
+        "lat": 22.540399,
+        "lng": 114.01898,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_7",
+        "number": 15,
+        "name": "鑫竹苑",
+        "shortName": "鑫竹苑",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 9.0,
+          "unitMax": 11.0,
+          "totalMin": 680,
+          "totalMax": 1250,
+          "totalLabel": "680–1,250万",
+          "layouts": "2–3房",
+          "areaRange": "约70–115㎡",
+          "positioning": "竹园校区圈"
+        },
+        "lat": 22.540799,
+        "lng": 114.01898,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_8",
+        "number": 16,
+        "name": "竹园小区",
+        "shortName": "竹园小区",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1993,
+          "yearLabel": "1993年前后",
+          "unitMin": 8.0,
+          "unitMax": 10.0,
+          "totalMin": 520,
+          "totalMax": 1000,
+          "totalLabel": "520–1,000万",
+          "layouts": "2–3房",
+          "areaRange": "约62–100㎡",
+          "positioning": "竹园低门槛"
+        },
+        "lat": 22.541199,
+        "lng": 114.01898,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_donghai_sy_9",
+        "number": 17,
+        "name": "建业大厦",
+        "shortName": "建业大厦",
+        "color": "#b45309",
+        "address": "福田区东海片区（对口东海实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1997年",
+          "unitMin": 8.5,
+          "unitMax": 10.5,
+          "totalMin": 580,
+          "totalMax": 1100,
+          "totalLabel": "580–1,100万",
+          "layouts": "2–3房",
+          "areaRange": "约65–105㎡",
+          "positioning": "竹园校区圈"
+        },
+        "lat": 22.541599,
+        "lng": 114.01898,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ],
     "tier": "top",
@@ -3281,6 +4354,209 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 691307329（4顶点）"
+      },
+      {
+        "id": "ext_liyuan_wp_0",
+        "number": 3,
+        "name": "中电大厦宿舍",
+        "shortName": "中电大厦宿舍",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1992,
+          "yearLabel": "1992年前后",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 950,
+          "totalLabel": "480–950万",
+          "layouts": "2–3房",
+          "areaRange": "约60–95㎡",
+          "positioning": "华强北单位房"
+        },
+        "lat": 22.545,
+        "lng": 114.0883,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wp_1",
+        "number": 4,
+        "name": "中核大厦",
+        "shortName": "中核大厦",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1995年前后",
+          "unitMin": 7.8,
+          "unitMax": 10.0,
+          "totalMin": 450,
+          "totalMax": 880,
+          "totalLabel": "450–880万",
+          "layouts": "1–3房",
+          "areaRange": "约45–90㎡",
+          "positioning": "华强北"
+        },
+        "lat": 22.5454,
+        "lng": 114.0883,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wp_2",
+        "number": 5,
+        "name": "科技大厦",
+        "shortName": "科技大厦",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1994,
+          "yearLabel": "1994年前后",
+          "unitMin": 7.8,
+          "unitMax": 9.8,
+          "totalMin": 420,
+          "totalMax": 850,
+          "totalLabel": "420–850万",
+          "layouts": "1–3房",
+          "areaRange": "约45–85㎡",
+          "positioning": "华强北"
+        },
+        "lat": 22.5458,
+        "lng": 114.0883,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wp_3",
+        "number": 6,
+        "name": "君悦阁",
+        "shortName": "君悦阁",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 9.0,
+          "unitMax": 11.2,
+          "totalMin": 580,
+          "totalMax": 1150,
+          "totalLabel": "580–1,150万",
+          "layouts": "2–3房",
+          "areaRange": "约60–105㎡",
+          "positioning": "商品房"
+        },
+        "lat": 22.5462,
+        "lng": 114.0883,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wp_4",
+        "number": 7,
+        "name": "燕南名庭",
+        "shortName": "燕南名庭",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 9.8,
+          "unitMax": 12.5,
+          "totalMin": 650,
+          "totalMax": 1400,
+          "totalLabel": "650–1,400万",
+          "layouts": "2–3房",
+          "areaRange": "约62–115㎡",
+          "positioning": "燕南地铁旁"
+        },
+        "lat": 22.5466,
+        "lng": 114.0883,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wp_5",
+        "number": 8,
+        "name": "深勘大院",
+        "shortName": "深勘大院",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1990,
+          "yearLabel": "1990年前后",
+          "unitMin": 8.0,
+          "unitMax": 10.2,
+          "totalMin": 550,
+          "totalMax": 1020,
+          "totalLabel": "550–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约65–100㎡",
+          "positioning": "单位大院"
+        },
+        "lat": 22.545,
+        "lng": 114.0888,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wp_6",
+        "number": 9,
+        "name": "地质局大院",
+        "shortName": "地质局大院",
+        "color": "#2563eb",
+        "address": "福田区华强北/燕南（对口荔园玮鹏）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1989,
+          "yearLabel": "1988–1992年",
+          "unitMin": 8.0,
+          "unitMax": 10.2,
+          "totalMin": 520,
+          "totalMax": 980,
+          "totalLabel": "520–980万",
+          "layouts": "2–3房",
+          "areaRange": "约60–95㎡",
+          "positioning": "单位大院"
+        },
+        "lat": 22.5454,
+        "lng": 114.0888,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -3655,6 +4931,151 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 1431608898（5顶点）"
+      },
+      {
+        "id": "ext_liyuan_zf_0",
+        "number": 6,
+        "name": "石厦村",
+        "shortName": "石厦村",
+        "color": "#1d4ed8",
+        "address": "福田区石厦/新洲（对口荔园众孚）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1995–2002年",
+          "unitMin": 5.5,
+          "unitMax": 7.2,
+          "totalMin": 350,
+          "totalMax": 720,
+          "totalLabel": "350–720万",
+          "layouts": "1–3房",
+          "areaRange": "约55–95㎡",
+          "positioning": "低总价城中村"
+        },
+        "lat": 22.5232,
+        "lng": 114.0447,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_zf_1",
+        "number": 7,
+        "name": "物业时代",
+        "shortName": "物业时代",
+        "color": "#1d4ed8",
+        "address": "福田区石厦/新洲（对口荔园众孚）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.0,
+          "unitMax": 8.8,
+          "totalMin": 480,
+          "totalMax": 950,
+          "totalLabel": "480–950万",
+          "layouts": "1–3房",
+          "areaRange": "约58–105㎡",
+          "positioning": "新洲南"
+        },
+        "lat": 22.5236,
+        "lng": 114.0447,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_zf_2",
+        "number": 8,
+        "name": "众孚新村",
+        "shortName": "众孚新村",
+        "color": "#1d4ed8",
+        "address": "福田区石厦/新洲（对口荔园众孚）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1995年前后",
+          "unitMin": 6.5,
+          "unitMax": 8.0,
+          "totalMin": 420,
+          "totalMax": 820,
+          "totalLabel": "420–820万",
+          "layouts": "2–3房",
+          "areaRange": "约62–95㎡",
+          "positioning": "众孚旁"
+        },
+        "lat": 22.524,
+        "lng": 114.0447,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_zf_3",
+        "number": 9,
+        "name": "众孚大厦",
+        "shortName": "众孚大厦",
+        "color": "#1d4ed8",
+        "address": "福田区石厦/新洲（对口荔园众孚）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1999年前后",
+          "unitMin": 6.5,
+          "unitMax": 8.2,
+          "totalMin": 420,
+          "totalMax": 850,
+          "totalLabel": "420–850万",
+          "layouts": "2–3房",
+          "areaRange": "约60–98㎡",
+          "positioning": "众孚旁"
+        },
+        "lat": 22.5244,
+        "lng": 114.0447,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_zf_4",
+        "number": 10,
+        "name": "新天时代",
+        "shortName": "新天时代",
+        "color": "#1d4ed8",
+        "address": "福田区石厦/新洲（对口荔园众孚）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年",
+          "unitMin": 7.2,
+          "unitMax": 9.0,
+          "totalMin": 480,
+          "totalMax": 960,
+          "totalLabel": "480–960万",
+          "layouts": "1–3房",
+          "areaRange": "约55–100㎡",
+          "positioning": "近地铁"
+        },
+        "lat": 22.5248,
+        "lng": 114.0447,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -3885,6 +5306,93 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "景田北参考位置（可校准微调）"
+      },
+      {
+        "id": "ext_liyuan_wy_jt_0",
+        "number": 2,
+        "name": "东方玫瑰花园",
+        "shortName": "东方玫瑰花园",
+        "color": "#0369a1",
+        "address": "福田区景田片区（对口荔园外语景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 8.5,
+          "unitMax": 10.5,
+          "totalMin": 680,
+          "totalMax": 1300,
+          "totalLabel": "680–1,300万",
+          "layouts": "2–4房",
+          "areaRange": "约78–125㎡",
+          "positioning": "景田南共享学区"
+        },
+        "lat": 22.5586,
+        "lng": 114.0273,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wy_jt_1",
+        "number": 3,
+        "name": "香蜜二村",
+        "shortName": "香蜜二村",
+        "color": "#0369a1",
+        "address": "福田区景田片区（对口荔园外语景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1996年",
+          "unitMin": 8.0,
+          "unitMax": 9.8,
+          "totalMin": 560,
+          "totalMax": 1050,
+          "totalLabel": "560–1,050万",
+          "layouts": "2–3房",
+          "areaRange": "约68–105㎡",
+          "positioning": "景田南共享学区"
+        },
+        "lat": 22.559,
+        "lng": 114.0273,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_liyuan_wy_jt_2",
+        "number": 4,
+        "name": "新世界香蜜四季家园",
+        "shortName": "新世界香蜜四季家园",
+        "color": "#0369a1",
+        "address": "福田区景田片区（对口荔园外语景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2024,
+          "yearLabel": "次新/在建交付",
+          "unitMin": 10.5,
+          "unitMax": 13.0,
+          "totalMin": 950,
+          "totalMax": 2200,
+          "totalLabel": "950–2,200万",
+          "layouts": "3–4房",
+          "areaRange": "约88–170㎡",
+          "positioning": "景田南新盘"
+        },
+        "lat": 22.5594,
+        "lng": 114.0273,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -4316,6 +5824,847 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "景田片区示意范围（可校准微调）"
+      },
+      {
+        "id": "ext_futian_wy_jt_0",
+        "number": 2,
+        "name": "紫薇阁",
+        "shortName": "紫薇阁",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年前后",
+          "unitMin": 7.8,
+          "unitMax": 9.5,
+          "totalMin": 580,
+          "totalMax": 1100,
+          "totalLabel": "580–1,100万",
+          "layouts": "2–3房",
+          "areaRange": "约70–115㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5534,
+        "lng": 114.0407,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_1",
+        "number": 3,
+        "name": "万科城市花园",
+        "shortName": "万科城市花园",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1999年",
+          "unitMin": 8.0,
+          "unitMax": 9.5,
+          "totalMin": 650,
+          "totalMax": 1200,
+          "totalLabel": "650–1,200万",
+          "layouts": "2–3房",
+          "areaRange": "约75–120㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5538,
+        "lng": 114.0407,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_2",
+        "number": 4,
+        "name": "天健花园",
+        "shortName": "天健花园",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年",
+          "unitMin": 9.0,
+          "unitMax": 9.8,
+          "totalMin": 810,
+          "totalMax": 1350,
+          "totalLabel": "810–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约90–135㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5542,
+        "lng": 114.0407,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_3",
+        "number": 5,
+        "name": "景秀年华",
+        "shortName": "景秀年华",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.5,
+          "unitMax": 8.5,
+          "totalMin": 540,
+          "totalMax": 780,
+          "totalLabel": "540–780万",
+          "layouts": "2–3房",
+          "areaRange": "约71–78㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5546,
+        "lng": 114.0407,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_4",
+        "number": 6,
+        "name": "必好花园（景梅新村）",
+        "shortName": "必好花园",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1996年",
+          "unitMin": 7.2,
+          "unitMax": 8.8,
+          "totalMin": 520,
+          "totalMax": 950,
+          "totalLabel": "520–950万",
+          "layouts": "2–3房",
+          "areaRange": "约68–105㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.555,
+        "lng": 114.0407,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_5",
+        "number": 7,
+        "name": "景龙大厦（1–3栋）",
+        "shortName": "景龙大厦",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.6,
+          "totalMin": 480,
+          "totalMax": 920,
+          "totalLabel": "480–920万",
+          "layouts": "2–3房",
+          "areaRange": "约65–102㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5534,
+        "lng": 114.0412,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_6",
+        "number": 8,
+        "name": "景田大厦",
+        "shortName": "景田大厦",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1997年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.5,
+          "totalMin": 480,
+          "totalMax": 880,
+          "totalLabel": "480–880万",
+          "layouts": "2–3房",
+          "areaRange": "约62–98㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5538,
+        "lng": 114.0412,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_7",
+        "number": 9,
+        "name": "景西大厦",
+        "shortName": "景西大厦",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1997年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.5,
+          "totalMin": 480,
+          "totalMax": 880,
+          "totalLabel": "480–880万",
+          "layouts": "2–3房",
+          "areaRange": "约62–98㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5542,
+        "lng": 114.0412,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_8",
+        "number": 10,
+        "name": "唯珍府",
+        "shortName": "唯珍府",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2019,
+          "yearLabel": "2019年",
+          "unitMin": 9.5,
+          "unitMax": 11.8,
+          "totalMin": 880,
+          "totalMax": 1850,
+          "totalLabel": "880–1,850万",
+          "layouts": "3–4房",
+          "areaRange": "约90–155㎡",
+          "positioning": "景田北次新"
+        },
+        "lat": 22.5546,
+        "lng": 114.0412,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_9",
+        "number": 11,
+        "name": "幸福家园",
+        "shortName": "幸福家园",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.5,
+          "unitMax": 9.2,
+          "totalMin": 550,
+          "totalMax": 1050,
+          "totalLabel": "550–1,050万",
+          "layouts": "2–3房",
+          "areaRange": "约70–110㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.555,
+        "lng": 114.0412,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_10",
+        "number": 12,
+        "name": "馨庭苑",
+        "shortName": "馨庭苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.8,
+          "unitMax": 9.5,
+          "totalMin": 580,
+          "totalMax": 1150,
+          "totalLabel": "580–1,150万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5534,
+        "lng": 114.0417,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_11",
+        "number": 13,
+        "name": "景田怡华苑",
+        "shortName": "景田怡华苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.5,
+          "unitMax": 9.0,
+          "totalMin": 540,
+          "totalMax": 1020,
+          "totalLabel": "540–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约68–108㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5538,
+        "lng": 114.0417,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_12",
+        "number": 14,
+        "name": "景尚雅苑",
+        "shortName": "景尚雅苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2008年",
+          "unitMin": 8.2,
+          "unitMax": 10.0,
+          "totalMin": 620,
+          "totalMax": 1200,
+          "totalLabel": "620–1,200万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5542,
+        "lng": 114.0417,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_13",
+        "number": 15,
+        "name": "华盛领寓",
+        "shortName": "华盛领寓",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2009,
+          "yearLabel": "2009年",
+          "unitMin": 7.8,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 820,
+          "totalLabel": "420–820万",
+          "layouts": "1–2房",
+          "areaRange": "约45–82㎡",
+          "positioning": "景田北小户"
+        },
+        "lat": 22.5546,
+        "lng": 114.0417,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_14",
+        "number": 16,
+        "name": "青海大厦（住宅）",
+        "shortName": "青海大厦",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1999年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.8,
+          "totalMin": 480,
+          "totalMax": 920,
+          "totalLabel": "480–920万",
+          "layouts": "2–3房",
+          "areaRange": "约65–100㎡",
+          "positioning": "商用房除外"
+        },
+        "lat": 22.555,
+        "lng": 114.0417,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_15",
+        "number": 17,
+        "name": "七街公馆（住宅）",
+        "shortName": "七街公馆",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2008年",
+          "unitMin": 7.5,
+          "unitMax": 9.5,
+          "totalMin": 380,
+          "totalMax": 820,
+          "totalLabel": "380–820万",
+          "layouts": "1–2房",
+          "areaRange": "约42–82㎡",
+          "positioning": "商用房除外"
+        },
+        "lat": 22.5534,
+        "lng": 114.0422,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_16",
+        "number": 18,
+        "name": "天然居",
+        "shortName": "天然居",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 8.0,
+          "unitMax": 9.8,
+          "totalMin": 600,
+          "totalMax": 1250,
+          "totalLabel": "600–1,250万",
+          "layouts": "2–3房",
+          "areaRange": "约72–120㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5538,
+        "lng": 114.0422,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_17",
+        "number": 19,
+        "name": "天明居",
+        "shortName": "天明居",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 8.0,
+          "unitMax": 9.8,
+          "totalMin": 620,
+          "totalMax": 1280,
+          "totalLabel": "620–1,280万",
+          "layouts": "2–3房",
+          "areaRange": "约75–125㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5542,
+        "lng": 114.0422,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_18",
+        "number": 20,
+        "name": "特发小区",
+        "shortName": "特发小区",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1995年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.8,
+          "totalMin": 460,
+          "totalMax": 880,
+          "totalLabel": "460–880万",
+          "layouts": "2–3房",
+          "areaRange": "约62–98㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5546,
+        "lng": 114.0422,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_19",
+        "number": 21,
+        "name": "香蜜湖第一生态苑",
+        "shortName": "香蜜湖第一生态苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年",
+          "unitMin": 9.0,
+          "unitMax": 11.5,
+          "totalMin": 850,
+          "totalMax": 1750,
+          "totalLabel": "850–1,750万",
+          "layouts": "2–4房",
+          "areaRange": "约88–148㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.555,
+        "lng": 114.0422,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_20",
+        "number": 22,
+        "name": "翔名苑",
+        "shortName": "翔名苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.8,
+          "unitMax": 9.5,
+          "totalMin": 560,
+          "totalMax": 1100,
+          "totalLabel": "560–1,100万",
+          "layouts": "2–3房",
+          "areaRange": "约70–110㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5534,
+        "lng": 114.0427,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_21",
+        "number": 23,
+        "name": "传麒景苑",
+        "shortName": "传麒景苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2015,
+          "yearLabel": "2015年",
+          "unitMin": 9.2,
+          "unitMax": 11.2,
+          "totalMin": 780,
+          "totalMax": 1550,
+          "totalLabel": "780–1,550万",
+          "layouts": "2–4房",
+          "areaRange": "约82–135㎡",
+          "positioning": "景田北次新"
+        },
+        "lat": 22.5538,
+        "lng": 114.0427,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_22",
+        "number": 24,
+        "name": "赛格景苑",
+        "shortName": "赛格景苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 7.5,
+          "unitMax": 9.2,
+          "totalMin": 540,
+          "totalMax": 1020,
+          "totalLabel": "540–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约70–108㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5542,
+        "lng": 114.0427,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_23",
+        "number": 25,
+        "name": "嘉隆星苑",
+        "shortName": "嘉隆星苑",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年",
+          "unitMin": 7.8,
+          "unitMax": 9.6,
+          "totalMin": 560,
+          "totalMax": 1120,
+          "totalLabel": "560–1,120万",
+          "layouts": "2–3房",
+          "areaRange": "约70–112㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5546,
+        "lng": 114.0427,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_24",
+        "number": 26,
+        "name": "武警大厦（景华苑）",
+        "shortName": "武警大厦",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.2,
+          "unitMax": 8.8,
+          "totalMin": 520,
+          "totalMax": 980,
+          "totalLabel": "520–980万",
+          "layouts": "2–3房",
+          "areaRange": "约68–105㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.555,
+        "lng": 114.0427,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_25",
+        "number": 27,
+        "name": "布尾村（68–171栋）",
+        "shortName": "布尾村",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "村落住宅",
+          "unitMin": 5.0,
+          "unitMax": 6.8,
+          "totalMin": 300,
+          "totalMax": 620,
+          "totalLabel": "300–620万",
+          "layouts": "1–3房",
+          "areaRange": "约50–90㎡",
+          "positioning": "低总价参考"
+        },
+        "lat": 22.5534,
+        "lng": 114.0432,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_26",
+        "number": 28,
+        "name": "梅富村（1–134栋）",
+        "shortName": "梅富村",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "村落住宅",
+          "unitMin": 5.0,
+          "unitMax": 6.8,
+          "totalMin": 300,
+          "totalMax": 620,
+          "totalLabel": "300–620万",
+          "layouts": "1–3房",
+          "areaRange": "约50–90㎡",
+          "positioning": "低总价参考"
+        },
+        "lat": 22.5538,
+        "lng": 114.0432,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_27",
+        "number": 29,
+        "name": "景田西村（1–17栋）",
+        "shortName": "景田西村",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "村落住宅",
+          "unitMin": 5.5,
+          "unitMax": 7.2,
+          "totalMin": 320,
+          "totalMax": 650,
+          "totalLabel": "320–650万",
+          "layouts": "1–3房",
+          "areaRange": "约52–90㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5542,
+        "lng": 114.0432,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_futian_wy_jt_28",
+        "number": 30,
+        "name": "景田北村（31–38栋）",
+        "shortName": "景田北村",
+        "color": "#0d9488",
+        "address": "福田区景田片区（对口福外原景田）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "村落住宅",
+          "unitMin": 5.5,
+          "unitMax": 7.2,
+          "totalMin": 320,
+          "totalMax": 650,
+          "totalLabel": "320–650万",
+          "layouts": "1–3房",
+          "areaRange": "约52–90㎡",
+          "positioning": "景田北"
+        },
+        "lat": 22.5546,
+        "lng": 114.0432,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -5425,6 +7774,267 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 1432192878（4顶点）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_0",
+        "number": 14,
+        "name": "瀚盛花园（瀚城）",
+        "shortName": "瀚盛花园",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 9.5,
+          "unitMax": 11.5,
+          "totalMin": 780,
+          "totalMax": 1450,
+          "totalLabel": "780–1,450万",
+          "layouts": "2–3房",
+          "areaRange": "约78–120㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.5542,
+        "lng": 114.012,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_1",
+        "number": 15,
+        "name": "嘉园",
+        "shortName": "嘉园",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 9.5,
+          "unitMax": 11.5,
+          "totalMin": 760,
+          "totalMax": 1400,
+          "totalLabel": "760–1,400万",
+          "layouts": "2–3房",
+          "areaRange": "约75–118㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.5546,
+        "lng": 114.012,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_2",
+        "number": 16,
+        "name": "国土局住宅",
+        "shortName": "国土局住宅",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 9.0,
+          "unitMax": 11.0,
+          "totalMin": 720,
+          "totalMax": 1300,
+          "totalLabel": "720–1,300万",
+          "layouts": "2–3房",
+          "areaRange": "约75–115㎡",
+          "positioning": "单位住宅"
+        },
+        "lat": 22.555,
+        "lng": 114.012,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_3",
+        "number": 17,
+        "name": "三九龙井小区",
+        "shortName": "三九龙井小区",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1996年前后",
+          "unitMin": 8.5,
+          "unitMax": 10.5,
+          "totalMin": 650,
+          "totalMax": 1200,
+          "totalLabel": "650–1,200万",
+          "layouts": "2–3房",
+          "areaRange": "约72–110㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.5554,
+        "lng": 114.012,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_4",
+        "number": 18,
+        "name": "君明府",
+        "shortName": "君明府",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2016年前后",
+          "unitMin": 10.5,
+          "unitMax": 12.8,
+          "totalMin": 950,
+          "totalMax": 1800,
+          "totalLabel": "950–1,800万",
+          "layouts": "2–4房",
+          "areaRange": "约85–140㎡",
+          "positioning": "侨香次新"
+        },
+        "lat": 22.5558,
+        "lng": 114.012,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_5",
+        "number": 19,
+        "name": "裕和大厦",
+        "shortName": "裕和大厦",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "2001年前后",
+          "unitMin": 9.0,
+          "unitMax": 11.0,
+          "totalMin": 680,
+          "totalMax": 1250,
+          "totalLabel": "680–1,250万",
+          "layouts": "2–3房",
+          "areaRange": "约70–110㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.5542,
+        "lng": 114.0125,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_6",
+        "number": 20,
+        "name": "安岚苑",
+        "shortName": "安岚苑",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年前后",
+          "unitMin": 9.5,
+          "unitMax": 11.5,
+          "totalMin": 750,
+          "totalMax": 1400,
+          "totalLabel": "750–1,400万",
+          "layouts": "2–3房",
+          "areaRange": "约75–118㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.5546,
+        "lng": 114.0125,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_7",
+        "number": 21,
+        "name": "鸿运阁",
+        "shortName": "鸿运阁",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年前后",
+          "unitMin": 9.0,
+          "unitMax": 11.0,
+          "totalMin": 680,
+          "totalMax": 1280,
+          "totalLabel": "680–1,280万",
+          "layouts": "2–3房",
+          "areaRange": "约72–112㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.555,
+        "lng": 114.0125,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_qiaoxiang_xx_8",
+        "number": 22,
+        "name": "国华大厦",
+        "shortName": "国华大厦",
+        "color": "#7c3aed",
+        "address": "福田区安托山片区（对口侨香学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1999年前后",
+          "unitMin": 8.8,
+          "unitMax": 10.8,
+          "totalMin": 650,
+          "totalMax": 1220,
+          "totalLabel": "650–1,220万",
+          "layouts": "2–3房",
+          "areaRange": "约70–110㎡",
+          "positioning": "侨香学区"
+        },
+        "lat": 22.5554,
+        "lng": 114.0125,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -5905,6 +8515,499 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 1051446505（12顶点）"
+      },
+      {
+        "id": "ext_shixia_0",
+        "number": 8,
+        "name": "缔馨苑",
+        "shortName": "缔馨苑",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.4,
+          "unitMax": 8.8,
+          "totalMin": 560,
+          "totalMax": 1050,
+          "totalLabel": "560–1,050万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522262,
+        "lng": 114.050001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_1",
+        "number": 9,
+        "name": "博伦花园",
+        "shortName": "博伦花园",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年",
+          "unitMin": 7.2,
+          "unitMax": 8.6,
+          "totalMin": 520,
+          "totalMax": 980,
+          "totalLabel": "520–980万",
+          "layouts": "2–3房",
+          "areaRange": "约68–110㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522662,
+        "lng": 114.050001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_2",
+        "number": 10,
+        "name": "瑞和园",
+        "shortName": "瑞和园",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.3,
+          "unitMax": 8.8,
+          "totalMin": 540,
+          "totalMax": 1050,
+          "totalLabel": "540–1,050万",
+          "layouts": "2–3房",
+          "areaRange": "约70–115㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523062,
+        "lng": 114.050001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_3",
+        "number": 11,
+        "name": "东方欣悦居",
+        "shortName": "东方欣悦居",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 7.5,
+          "unitMax": 9.0,
+          "totalMin": 560,
+          "totalMax": 1080,
+          "totalLabel": "560–1,080万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523462,
+        "lng": 114.050001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_4",
+        "number": 12,
+        "name": "碧馨苑",
+        "shortName": "碧馨苑",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 7.2,
+          "unitMax": 8.8,
+          "totalMin": 520,
+          "totalMax": 1020,
+          "totalLabel": "520–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约70–110㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523862,
+        "lng": 114.050001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_5",
+        "number": 13,
+        "name": "宏轩名庭",
+        "shortName": "宏轩名庭",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 7.4,
+          "unitMax": 9.0,
+          "totalMin": 560,
+          "totalMax": 1100,
+          "totalLabel": "560–1,100万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522262,
+        "lng": 114.050501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_6",
+        "number": 14,
+        "name": "宏欣豪园",
+        "shortName": "宏欣豪园",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 7.4,
+          "unitMax": 8.9,
+          "totalMin": 550,
+          "totalMax": 1080,
+          "totalLabel": "550–1,080万",
+          "layouts": "2–3房",
+          "areaRange": "约70–115㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522662,
+        "lng": 114.050501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_7",
+        "number": 15,
+        "name": "泰美园",
+        "shortName": "泰美园",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.2,
+          "unitMax": 8.6,
+          "totalMin": 520,
+          "totalMax": 1000,
+          "totalLabel": "520–1,000万",
+          "layouts": "2–3房",
+          "areaRange": "约68–110㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523062,
+        "lng": 114.050501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_8",
+        "number": 16,
+        "name": "祥韵苑",
+        "shortName": "祥韵苑",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 7.2,
+          "unitMax": 8.8,
+          "totalMin": 530,
+          "totalMax": 1020,
+          "totalLabel": "530–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约70–110㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523462,
+        "lng": 114.050501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_9",
+        "number": 17,
+        "name": "恒冠豪园",
+        "shortName": "恒冠豪园",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.5,
+          "unitMax": 9.0,
+          "totalMin": 560,
+          "totalMax": 1100,
+          "totalLabel": "560–1,100万",
+          "layouts": "2–3房",
+          "areaRange": "约72–115㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523862,
+        "lng": 114.050501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_10",
+        "number": 18,
+        "name": "天健阳光华苑",
+        "shortName": "天健阳光华苑",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.8,
+          "unitMax": 9.4,
+          "totalMin": 620,
+          "totalMax": 1200,
+          "totalLabel": "620–1,200万",
+          "layouts": "2–3房",
+          "areaRange": "约75–125㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522262,
+        "lng": 114.051001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_11",
+        "number": 19,
+        "name": "雅云轩",
+        "shortName": "雅云轩",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.3,
+          "unitMax": 8.8,
+          "totalMin": 540,
+          "totalMax": 1050,
+          "totalLabel": "540–1,050万",
+          "layouts": "2–3房",
+          "areaRange": "约70–112㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522662,
+        "lng": 114.051001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_12",
+        "number": 20,
+        "name": "星座传奇",
+        "shortName": "星座传奇",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2006年",
+          "unitMin": 7.5,
+          "unitMax": 9.2,
+          "totalMin": 420,
+          "totalMax": 880,
+          "totalLabel": "420–880万",
+          "layouts": "1–2房",
+          "areaRange": "约45–88㎡",
+          "positioning": "小户型"
+        },
+        "lat": 22.523062,
+        "lng": 114.051001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_13",
+        "number": 21,
+        "name": "葵花公寓",
+        "shortName": "葵花公寓",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2005年",
+          "unitMin": 7.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 780,
+          "totalLabel": "380–780万",
+          "layouts": "1–2房",
+          "areaRange": "约42–82㎡",
+          "positioning": "小户型"
+        },
+        "lat": 22.523462,
+        "lng": 114.051001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_14",
+        "number": 22,
+        "name": "高发小区",
+        "shortName": "高发小区",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1995年前后",
+          "unitMin": 6.8,
+          "unitMax": 8.2,
+          "totalMin": 460,
+          "totalMax": 880,
+          "totalLabel": "460–880万",
+          "layouts": "2–3房",
+          "areaRange": "约62–100㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.523862,
+        "lng": 114.051001,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_15",
+        "number": 23,
+        "name": "南方国际广场",
+        "shortName": "南方国际广场",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.2,
+          "unitMax": 8.8,
+          "totalMin": 450,
+          "totalMax": 920,
+          "totalLabel": "450–920万",
+          "layouts": "1–3房",
+          "areaRange": "约50–100㎡",
+          "positioning": "石厦商圈"
+        },
+        "lat": 22.522262,
+        "lng": 114.051501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_shixia_16",
+        "number": 24,
+        "name": "海云居",
+        "shortName": "海云居",
+        "color": "#be123c",
+        "address": "福田区石厦片区（对口石厦学校小学部）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.2,
+          "unitMax": 8.6,
+          "totalMin": 520,
+          "totalMax": 1000,
+          "totalLabel": "520–1,000万",
+          "layouts": "2–3房",
+          "areaRange": "约68–108㎡",
+          "positioning": "石厦北"
+        },
+        "lat": 22.522662,
+        "lng": 114.051501,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ],
     "tier": "tier1",
@@ -6037,6 +9140,64 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "园岭五街示意范围（可微调）"
+      },
+      {
+        "id": "ext_yuanling_wy_0",
+        "number": 2,
+        "name": "园中花园（A–E栋）",
+        "shortName": "园中花园",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭外语小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 540,
+          "totalMax": 1080,
+          "totalLabel": "540–1,080万",
+          "layouts": "2–3房",
+          "areaRange": "约68–108㎡",
+          "positioning": "园岭五街"
+        },
+        "lat": 22.552074,
+        "lng": 114.098025,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_wy_1",
+        "number": 3,
+        "name": "圆龙园（A/B栋）",
+        "shortName": "圆龙园",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭外语小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1997年",
+          "unitMin": 7.2,
+          "unitMax": 9.5,
+          "totalMin": 520,
+          "totalMax": 1020,
+          "totalLabel": "520–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约66–102㎡",
+          "positioning": "园岭五街"
+        },
+        "lat": 22.552474,
+        "lng": 114.098025,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ]
   },
@@ -6487,6 +9648,267 @@ window.FUTIAN_SCHOOLS = [
           ]
         ],
         "source": "OpenStreetMap way 1271678355（7顶点）"
+      },
+      {
+        "id": "ext_yuanling_sy_0",
+        "number": 7,
+        "name": "园岭小区（77–91、98–112栋）",
+        "shortName": "园岭小区",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1989,
+          "yearLabel": "1988–1992年",
+          "unitMin": 6.8,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 880,
+          "totalLabel": "420–880万",
+          "layouts": "2–3房",
+          "areaRange": "约55–90㎡",
+          "positioning": "园岭实验经典楼栋"
+        },
+        "lat": 22.5554,
+        "lng": 114.0951,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_1",
+        "number": 8,
+        "name": "南国大厦",
+        "shortName": "南国大厦",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1996年前后",
+          "unitMin": 6.5,
+          "unitMax": 8.5,
+          "totalMin": 420,
+          "totalMax": 850,
+          "totalLabel": "420–850万",
+          "layouts": "1–3房",
+          "areaRange": "约52–95㎡",
+          "positioning": "八卦岭/园岭"
+        },
+        "lat": 22.5558,
+        "lng": 114.0951,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_2",
+        "number": 9,
+        "name": "翠林阁",
+        "shortName": "翠林阁",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 6.8,
+          "unitMax": 8.8,
+          "totalMin": 450,
+          "totalMax": 880,
+          "totalLabel": "450–880万",
+          "layouts": "2–3房",
+          "areaRange": "约58–95㎡",
+          "positioning": "园岭片区"
+        },
+        "lat": 22.5562,
+        "lng": 114.0951,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_3",
+        "number": 10,
+        "name": "翠华阁",
+        "shortName": "翠华阁",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 6.8,
+          "unitMax": 8.8,
+          "totalMin": 450,
+          "totalMax": 880,
+          "totalLabel": "450–880万",
+          "layouts": "2–3房",
+          "areaRange": "约58–95㎡",
+          "positioning": "园岭片区"
+        },
+        "lat": 22.5566,
+        "lng": 114.0951,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_4",
+        "number": 11,
+        "name": "新华楼",
+        "shortName": "新华楼",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1994,
+          "yearLabel": "1994年前后",
+          "unitMin": 6.5,
+          "unitMax": 8.2,
+          "totalMin": 400,
+          "totalMax": 800,
+          "totalLabel": "400–800万",
+          "layouts": "2–3房",
+          "areaRange": "约55–90㎡",
+          "positioning": "园岭片区"
+        },
+        "lat": 22.557,
+        "lng": 114.0951,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_5",
+        "number": 12,
+        "name": "八卦岭宿舍区（部分）",
+        "shortName": "八卦岭宿舍区",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1990,
+          "yearLabel": "1990年前后",
+          "unitMin": 5.8,
+          "unitMax": 7.6,
+          "totalMin": 280,
+          "totalMax": 620,
+          "totalLabel": "280–620万",
+          "layouts": "1–2房",
+          "areaRange": "约38–75㎡",
+          "positioning": "低总价上车"
+        },
+        "lat": 22.5554,
+        "lng": 114.0956,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_6",
+        "number": 13,
+        "name": "深大公寓",
+        "shortName": "深大公寓",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1996年前后",
+          "unitMin": 6.5,
+          "unitMax": 8.5,
+          "totalMin": 380,
+          "totalMax": 760,
+          "totalLabel": "380–760万",
+          "layouts": "1–2房",
+          "areaRange": "约45–80㎡",
+          "positioning": "园岭实验"
+        },
+        "lat": 22.5558,
+        "lng": 114.0956,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_7",
+        "number": 14,
+        "name": "翠馨居",
+        "shortName": "翠馨居",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.2,
+          "unitMax": 9.2,
+          "totalMin": 480,
+          "totalMax": 950,
+          "totalLabel": "480–950万",
+          "layouts": "2–3房",
+          "areaRange": "约62–100㎡",
+          "positioning": "园岭片区"
+        },
+        "lat": 22.5562,
+        "lng": 114.0956,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ext_yuanling_sy_8",
+        "number": 15,
+        "name": "意馨居",
+        "shortName": "意馨居",
+        "color": "#0f766e",
+        "address": "福田区园岭片区（对口园岭实验小学）",
+        "desc": "公开学区名单收录楼盘（列表/筛选模式可查看；如需精确地图围墙位置可在地图「校准位置」调整）。",
+        "tags": [
+          "名单补全",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003年",
+          "unitMin": 7.5,
+          "unitMax": 9.5,
+          "totalMin": 520,
+          "totalMax": 1020,
+          "totalLabel": "520–1,020万",
+          "layouts": "2–3房",
+          "areaRange": "约65–102㎡",
+          "positioning": "园岭片区"
+        },
+        "lat": 22.5566,
+        "lng": 114.0956,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
     ],
     "tier": "tier1",
