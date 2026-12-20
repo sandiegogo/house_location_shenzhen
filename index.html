@@ -1,0 +1,2699 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>深圳明德实验学校（香蜜校区）学区地图</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --surface-soft: #f2f5f3;
+      --text: #15211c;
+      --text-secondary: #53645d;
+      --text-muted: #7b8b84;
+      --border: #e1e8e4;
+      --primary: #0d7a5f;
+      --primary-hover: #0a634d;
+      --primary-soft: #e6f4ef;
+      --accent: #d97706;
+      --accent-soft: #fef3c7;
+      --metro: #2563eb;
+      --metro-soft: #eff6ff;
+      --shadow-sm: 0 1px 3px rgba(15, 28, 22, 0.06);
+      --shadow-md: 0 8px 24px rgba(15, 28, 22, 0.12);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --sidebar-w: 390px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      width: 100%;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      overflow: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app {
+      display: flex;
+      height: 100vh;
+      width: 100vw;
+      position: relative;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: var(--sidebar-w);
+      min-width: var(--sidebar-w);
+      height: 100%;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      z-index: 1000;
+      box-shadow: 4px 0 24px rgba(15, 28, 22, 0.06);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .sidebar-header {
+      padding: 20px 20px 16px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #f3faf7 0%, #ffffff 100%);
+    }
+
+    .badge-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+
+    .chip-primary {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .chip-neutral {
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+    }
+
+    .sidebar-header h1 {
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .school-subtitle {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 9px 10px;
+      text-align: center;
+    }
+
+    .stat-value {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Controls */
+    .sidebar-controls {
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--surface);
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 11px;
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .search-box input {
+      width: 100%;
+      height: 36px;
+      padding: 0 32px 0 34px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface-soft);
+      outline: none;
+      transition: all 0.18s ease;
+    }
+
+    .search-box input:focus {
+      background: var(--surface);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(13, 122, 95, 0.12);
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 8px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 4px;
+      display: none;
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    .clear-btn.visible {
+      display: inline-flex;
+    }
+
+    .toggle-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 500;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.16s ease;
+      user-select: none;
+    }
+
+    .pill-btn:hover {
+      border-color: #b7cbc2;
+      color: var(--text);
+    }
+
+    .pill-btn.active {
+      background: var(--primary-soft);
+      border-color: rgba(13, 122, 95, 0.35);
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    .pill-btn .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    /* Scrollable list */
+    .sidebar-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sidebar-list::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .sidebar-list::-webkit-scrollbar-thumb {
+      background: #d3ddd8;
+      border-radius: 999px;
+    }
+
+    .section-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 4px 0 2px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .poi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 13px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+      position: relative;
+    }
+
+    .poi-card:hover {
+      border-color: #9ec0b3;
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-1px);
+    }
+
+    .poi-card.active {
+      border-color: var(--primary);
+      background: #f5fbf8;
+      box-shadow: 0 0 0 2px rgba(13, 122, 95, 0.12);
+    }
+
+    .poi-card.center-card {
+      background: linear-gradient(135deg, #effaf5 0%, #ffffff 100%);
+      border-color: rgba(13, 122, 95, 0.3);
+    }
+
+    .poi-icon {
+      width: 30px;
+      height: 30px;
+      min-width: 30px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+
+    .poi-icon.school {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(13, 122, 95, 0.28);
+    }
+
+    .poi-icon.community {
+      background: var(--accent-soft);
+      color: #b45309;
+      border: 1px solid rgba(217, 119, 6, 0.25);
+    }
+
+    .poi-icon.metro {
+      background: var(--metro-soft);
+      color: var(--metro);
+      border: 1px solid rgba(37, 99, 235, 0.25);
+    }
+
+    .poi-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .poi-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .poi-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .poi-dist {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .poi-addr {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+
+    .poi-desc {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .poi-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 6px;
+    }
+
+    .mini-tag {
+      font-size: 10.5px;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+    }
+
+    .listing-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .listing-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--primary);
+      background: var(--primary-soft);
+      border: 1px solid rgba(13, 122, 95, 0.22);
+      padding: 3px 8px;
+      border-radius: 7px;
+      text-decoration: none;
+      transition: all 0.14s ease;
+    }
+
+    .listing-link:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Footer */
+    .sidebar-footer {
+      padding: 12px 20px 14px;
+      border-top: 1px solid var(--border);
+      background: #fafcfb;
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 5px;
+    }
+
+    .footer-links a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Map container */
+    .map-wrap {
+      flex: 1;
+      height: 100%;
+      position: relative;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+      background: #e9eeeb;
+    }
+
+    /* Floating map controls */
+    .map-toolbar {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 800;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: flex-end;
+    }
+
+    .layer-switcher {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(21, 33, 28, 0.08);
+      border-radius: 12px;
+      padding: 4px;
+      display: flex;
+      gap: 3px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .layer-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 6px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .layer-btn:hover {
+      color: var(--text);
+      background: var(--surface-soft);
+    }
+
+    .layer-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .action-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .fab-btn {
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(21, 33, 28, 0.08);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.16s ease;
+    }
+
+    .fab-btn:hover {
+      background: #ffffff;
+      color: var(--primary);
+    }
+
+    .fab-btn.active {
+      background: #fffbeb;
+      border-color: rgba(217, 119, 6, 0.5);
+      color: #b45309;
+    }
+
+    /* Calibration banner */
+    .calib-banner {
+      position: absolute;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 820;
+      background: #fffbeb;
+      border: 1px solid #f59e0b;
+      color: #92400e;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      display: none;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+    }
+
+    .calib-banner.visible {
+      display: flex;
+    }
+
+    .calib-banner button {
+      border: none;
+      background: #d97706;
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .calib-banner button.secondary {
+      background: rgba(217, 119, 6, 0.16);
+      color: #92400e;
+    }
+
+    /* Legend */
+    .map-legend {
+      position: absolute;
+      bottom: 24px;
+      right: 16px;
+      z-index: 800;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(21, 33, 28, 0.08);
+      border-radius: 12px;
+      padding: 10px 13px;
+      box-shadow: var(--shadow-md);
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .legend-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .legend-swatch {
+      width: 14px;
+      height: 10px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .legend-line {
+      width: 14px;
+      height: 0;
+      border-top: 2px dashed #0d7a5f;
+      flex-shrink: 0;
+    }
+
+    .area-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.92);
+      border-radius: 999px;
+      padding: 2px 8px 2px 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #1f2937;
+      white-space: nowrap;
+      box-shadow: 0 2px 8px rgba(15, 28, 22, 0.16);
+      transform: translate(-50%, -50%);
+      border: 1.5px solid #d97706;
+      pointer-events: auto;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .area-label:hover,
+    .area-label.selected {
+      transform: translate(-50%, -50%) scale(1.08);
+      box-shadow: 0 4px 14px rgba(15, 28, 22, 0.24);
+    }
+
+    .area-label .num {
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .area-label.school-label {
+      background: #0d7a5f;
+      color: #ffffff;
+      border: 1.5px solid #ffffff;
+      padding: 3px 10px;
+      font-size: 12px;
+      box-shadow: 0 4px 12px rgba(13, 122, 95, 0.35);
+    }
+
+    .vertex-handle {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 2.5px solid #d97706;
+      box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+      cursor: grab;
+      transform: translate(-50%, -50%);
+    }
+
+    .vertex-handle.school-vertex {
+      border-color: #0d7a5f;
+    }
+
+    .vertex-handle:active {
+      cursor: grabbing;
+      transform: translate(-50%, -50%) scale(1.25);
+    }
+
+    /* Price & floor plan info inside cards */
+    .poi-price-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 5px 0 5px;
+    }
+
+    .price-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #fff7ed;
+      color: #c2410c;
+      border: 1px solid rgba(234, 88, 12, 0.22);
+    }
+
+    .total-chip {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #f0fdf4;
+      color: #15803d;
+      border: 1px solid rgba(21, 128, 61, 0.18);
+    }
+
+    .layout-line {
+      font-size: 11.5px;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .compare-cta {
+      width: 100%;
+      margin-top: 10px;
+      height: 36px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, #0d7a5f 0%, #0a634d 100%);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 3px 10px rgba(13, 122, 95, 0.22);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .compare-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 5px 14px rgba(13, 122, 95, 0.3);
+    }
+
+    .budget-filter {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .budget-btn {
+      font-size: 11.5px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .budget-btn:hover {
+      border-color: #b7cbc2;
+      color: var(--text);
+    }
+
+    .budget-btn.active {
+      background: #15211c;
+      border-color: #15211c;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    /* Comparison Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 28, 22, 0.45);
+      backdrop-filter: blur(4px);
+      z-index: 2500;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: min(980px, 100%);
+      max-height: 88vh;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 24px 64px rgba(15, 28, 22, 0.28);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .modal-header {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #f3faf7 0%, #ffffff 100%);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .modal-header p {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 16px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .modal-body {
+      padding: 18px 22px 22px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .chart-box {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      background: #fafcfb;
+    }
+
+    .chart-box h3 {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .chart-box h3 span {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .range-row {
+      display: grid;
+      grid-template-columns: 96px 1fr 78px;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-size: 12px;
+    }
+
+    .range-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .range-name {
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .range-track {
+      position: relative;
+      height: 12px;
+      background: #e6ece9;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .range-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-radius: 999px;
+    }
+
+    .range-val {
+      text-align: right;
+      font-weight: 600;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      min-width: 720px;
+    }
+
+    .compare-table th {
+      background: #f2f6f4;
+      color: var(--text-secondary);
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .compare-table th:hover {
+      color: var(--primary);
+    }
+
+    .compare-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #edf2ef;
+      color: var(--text);
+      vertical-align: middle;
+    }
+
+    .compare-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .compare-table tbody tr {
+      cursor: pointer;
+      transition: background 0.14s ease;
+    }
+
+    .compare-table tbody tr:hover {
+      background: #f5fbf8;
+    }
+
+    .tbl-name {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .tbl-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .modal-note {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      background: #f8faf9;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      border: 1px dashed var(--border);
+    }
+
+    @media (max-width: 780px) {
+      .charts-grid {
+        grid-template-columns: 1fr;
+      }
+      .range-row {
+        grid-template-columns: 82px 1fr 72px;
+      }
+    }
+
+    /* Mobile toggle */
+    .mobile-toggle {
+      display: none;
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 1100;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      box-shadow: var(--shadow-md);
+      cursor: pointer;
+    }
+
+    /* Custom Leaflet markers */
+    .marker-school {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .marker-school .pulse {
+      position: absolute;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(13, 122, 95, 0.24);
+      animation: pulseRing 2.2s ease-out infinite;
+    }
+
+    .marker-school .pin {
+      position: relative;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #0d7a5f 0%, #095944 100%);
+      border: 3px solid #ffffff;
+      box-shadow: 0 6px 16px rgba(13, 122, 95, 0.42);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 17px;
+      z-index: 2;
+    }
+
+    .marker-label {
+      position: absolute;
+      top: -28px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0d7a5f;
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+      box-shadow: 0 3px 10px rgba(13, 122, 95, 0.3);
+      border: 1.5px solid #fff;
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.75); opacity: 0.9; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+
+    .marker-community {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      background: #ffffff;
+      border: 2px solid #d97706;
+      border-radius: 999px;
+      padding: 3px 9px 3px 4px;
+      box-shadow: 0 4px 12px rgba(21, 33, 28, 0.18);
+      white-space: nowrap;
+      font-size: 12px;
+      font-weight: 700;
+      color: #1f2937;
+      transform: translate(-50%, -50%);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .marker-community:hover,
+    .marker-community.selected {
+      transform: translate(-50%, -50%) scale(1.08);
+      border-color: #b45309;
+      background: #fffbeb;
+      box-shadow: 0 6px 18px rgba(217, 119, 6, 0.32);
+      z-index: 900;
+    }
+
+    .marker-community .num {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #d97706;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .marker-metro {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: #eff6ff;
+      border: 2px solid #2563eb;
+      border-radius: 8px;
+      padding: 2px 7px 2px 4px;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.22);
+      white-space: nowrap;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #1d4ed8;
+      transform: translate(-50%, -50%);
+    }
+
+    .marker-metro .m-badge {
+      width: 17px;
+      height: 17px;
+      border-radius: 4px;
+      background: #2563eb;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dist-tag {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid rgba(13, 122, 95, 0.3);
+      color: #0d7a5f;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      transform: translate(-50%, -50%);
+    }
+
+    .ring-label {
+      color: rgba(13, 122, 95, 0.78);
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.78);
+      padding: 1px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transform: translate(-50%, -50%);
+      border: 1px solid rgba(13, 122, 95, 0.18);
+    }
+
+    /* Popup styling */
+    .leaflet-popup-content-wrapper {
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(15, 28, 22, 0.18);
+      border: 1px solid var(--border);
+      padding: 0;
+    }
+
+    .leaflet-popup-content {
+      margin: 14px 16px;
+      min-width: 220px;
+      font-family: inherit;
+    }
+
+    .popup-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .popup-addr {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      line-height: 1.4;
+    }
+
+    .popup-meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .popup-meta-item {
+      background: var(--surface-soft);
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+
+    .popup-meta-item span {
+      display: block;
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+
+    .popup-meta-item strong {
+      font-size: 12.5px;
+      color: var(--primary);
+    }
+
+    .popup-desc {
+      font-size: 12px;
+      color: var(--text-secondary);
+      line-height: 1.48;
+      margin-bottom: 8px;
+    }
+
+    .popup-coords {
+      font-size: 10.5px;
+      color: var(--text-muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      padding-top: 6px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #15211c;
+      color: #fff;
+      font-size: 12.5px;
+      font-weight: 500;
+      padding: 9px 16px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-md);
+      z-index: 2000;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: min(88vw, 370px);
+        min-width: auto;
+        transform: translateX(-100%);
+      }
+      .sidebar.open {
+        transform: translateX(0);
+      }
+      .mobile-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .map-legend {
+        bottom: 16px;
+        right: 12px;
+        font-size: 11px;
+        padding: 8px 10px;
+      }
+      .calib-banner {
+        top: 64px;
+        max-width: 92vw;
+        white-space: normal;
+        border-radius: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <button class="mobile-toggle" id="mobileToggle" aria-label="展开列表">
+      ☰ 学区列表
+    </button>
+
+    <aside class="sidebar open" id="sidebar">
+      <div class="sidebar-header">
+        <div class="badge-row">
+          <span class="chip chip-primary">福田区 · 香蜜湖片区</span>
+          <span class="chip chip-neutral">公办十二年一贯制</span>
+        </div>
+        <h1>深圳明德实验学校（香蜜校区）</h1>
+        <div class="school-subtitle">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          深圳市福田区香蜜湖路3010号（近香莲立交 / 侨香路）
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value">5 个</div>
+            <div class="stat-label">核心对口小区</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="avgDistStat">~420m</div>
+            <div class="stat-label">平均直线距离</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">480万起</div>
+            <div class="stat-label">参考总价门槛</div>
+          </div>
+        </div>
+        <button class="compare-cta" id="openCompareBtn">
+          📊 房价区间 & 户型对比
+        </button>
+      </div>
+
+      <div class="sidebar-controls">
+        <div class="search-box">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="搜索小区名称、户型或特点…" />
+          <button class="clear-btn" id="clearSearch" title="清除">✕</button>
+        </div>
+
+        <div class="budget-filter" id="budgetFilter">
+          <button class="budget-btn active" data-budget="all">全部预算</button>
+          <button class="budget-btn" data-budget="entry">1,000万内可看</button>
+          <button class="budget-btn" data-budget="mid">1,000–2,500万</button>
+          <button class="budget-btn" data-budget="luxury">2,500万+</button>
+        </div>
+
+        <div class="toggle-pills">
+          <button class="pill-btn active" id="toggleZonePolys" title="显示学校及各小区的独立圈选范围">
+            <span class="dot"></span>地块圈选
+          </button>
+          <button class="pill-btn active" id="toggleBoundary" title="显示学区整体外框">
+            <span class="dot"></span>整体范围
+          </button>
+          <button class="pill-btn" id="toggleRings" title="显示 500m / 800m 半径圈">
+            <span class="dot"></span>步行圈
+          </button>
+          <button class="pill-btn active" id="toggleLines" title="显示与学校的直线距离连线">
+            <span class="dot"></span>距离连线
+          </button>
+          <button class="pill-btn active" id="toggleMetro" title="显示地铁香蜜站">
+            <span class="dot"></span>地铁站
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar-list" id="poiList"></div>
+
+      <div class="sidebar-footer">
+        <strong>说明：</strong>学校及 4 个小区（熙园、新天国际名苑、香蜜湖豪庭、九号大院）使用 OpenStreetMap 实测多边形边界；香荟雅苑（侨香路1027号）暂按相邻 1025/1031 号街区间隙推算，可用右上角「校准位置」微调。最终学区红线请以福田区教育局当年公告为准。
+        <div class="footer-links">
+          <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAg0r1Kp4OMflGT2vccIBoH2I3gNHcQjKKYXaXcDBQvHQO-_dXrcl0bxXWSR6jlFG6eI2SrhX0nlJj_h8YxYoVtB4qyouEhmU8Ib0k5G8cGl_ijX-gmQRLYzpjU31I0tN3ztLWOxs=" target="_blank" rel="noopener">深圳本地宝</a>
+          <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKL32XhU3kZ-U333rLozUYmte4DGPI3caojC6wVqb2Dg1Wcfi0Gd7sY_m_EFgvouU40fWt5JUPx1QFgUc67IGLfuj9LtCwRmnp0mF5BfJaD3uvuzb7Ep8=" target="_blank" rel="noopener">深圳房网</a>
+          <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjB8O9XqdWBZfjhfQPY5_MIPnJ_w3ZxfKB6qfZU0k7xYT5rnRE55Qrf4ZGL4_ZvN9E3hyD2FXXXSJ6_szbVxHQZYrNFPfzQwRXDTESbJaF5MswWoICQj2IoEjeZxeRc81dsoi0N1Xt4KdGN3G27jnRdh0yqTSuWA==" target="_blank" rel="noopener">深圳市政府在线</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="map-wrap">
+      <div id="map"></div>
+
+      <div class="calib-banner" id="calibBanner">
+        <span>校准模式：拖动白色顶点可贴合小区边界，拖动中心标签可整体平移（自动保存）</span>
+        <button id="exportCoordsBtn">复制范围JSON</button>
+        <button class="secondary" id="resetCoordsBtn">恢复默认</button>
+        <button class="secondary" id="exitCalibBtn">完成</button>
+      </div>
+
+      <div class="map-toolbar">
+        <div class="layer-switcher" role="group" aria-label="地图底图切换">
+          <button class="layer-btn active" data-layer="amap">高德街道</button>
+          <button class="layer-btn" data-layer="amapSat">高德卫星</button>
+          <button class="layer-btn" data-layer="carto">简约浅色</button>
+        </div>
+        <div class="action-group">
+          <button class="fab-btn" id="openCompareBtnTop" title="查看5个学区小区房价区间与户型对比">
+            📊 房价/户型对比
+          </button>
+          <button class="fab-btn" id="recenterBtn" title="回到明德香蜜校区中心">
+            ◎ 回到中心
+          </button>
+          <button class="fab-btn" id="fitAllBtn" title="缩放查看全部学区小区">
+            ⊞ 总览学区
+          </button>
+          <button class="fab-btn" id="calibBtn" title="拖拽标记以精确校准位置">
+            ✎ 校准位置
+          </button>
+        </div>
+      </div>
+
+      <div class="map-legend">
+        <div class="legend-item">
+          <span class="legend-swatch" style="background:rgba(13,122,95,0.28); border:2px solid #0d7a5f;"></span>
+          <span>明德实验学校（校区范围）</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch" style="background:rgba(217,119,6,0.25); border:2px solid #d97706;"></span>
+          <span>对口学区小区（地块示意）</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch" style="background:rgba(16,185,129,0.08); border:1.5px dashed #0d7a5f;"></span>
+          <span>学区整体示意范围</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot" style="background:#2563eb; border-radius:3px;"></span>
+          <span>地铁参考站（香蜜站）</span>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="compareModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="compareTitle">明德香蜜校区 · 5 个对口小区房价区间 & 户型对比</h2>
+          <p>点击表格任意一行可关闭弹窗并定位至对应小区边界；点击表头可按单价、总价或距离排序</p>
+        </div>
+        <button class="modal-close" id="closeCompareBtn" aria-label="关闭">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="charts-grid">
+          <div class="chart-box">
+            <h3>参考单价区间 <span>单位：万元/㎡</span></h3>
+            <div id="unitPriceChart"></div>
+          </div>
+          <div class="chart-box">
+            <h3>参考总价区间 <span>单位：万元</span></h3>
+            <div id="totalPriceChart"></div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table" id="compareTable">
+            <thead>
+              <tr>
+                <th data-sort="number">小区名称 ↕</th>
+                <th data-sort="year">建成年份 ↕</th>
+                <th data-sort="unitMin">参考单价 ↕</th>
+                <th data-sort="totalMin">总价区间 ↕</th>
+                <th>主力户型 & 面积</th>
+                <th data-sort="dist">距学校 ↕</th>
+                <th>定位特点</th>
+              </tr>
+            </thead>
+            <tbody id="compareTableBody"></tbody>
+          </table>
+        </div>
+        <div class="modal-note">
+          <strong>数据说明：</strong>房价区间、建成年份及主力户型整理自安居客、房天下、中原地产及深圳房网等公开参考信息；实际成交价受楼层、景观、装修、户型稀缺度及市场波动影响会有差异，购房前请结合最新带看及成交记录核实。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script>
+    // =========================================================================
+    // Coordinate conversion helpers: GCJ-02 <-> WGS-84
+    // =========================================================================
+    const PI = Math.PI;
+    const A = 6378245.0;
+    const EE = 0.00669342162296594323;
+
+    function outOfChina(lng, lat) {
+      return lng < 72.004 || lng > 137.8347 || lat < 0.8293 || lat > 55.8271;
+    }
+
+    function transformLat(x, y) {
+      let ret = -100.0 + 2.0 * x + 3.0 * y + 0.2 * y * y + 0.1 * x * y + 0.2 * Math.sqrt(Math.abs(x));
+      ret += ((20.0 * Math.sin(6.0 * x * PI) + 20.0 * Math.sin(2.0 * x * PI)) * 2.0) / 3.0;
+      ret += ((20.0 * Math.sin(y * PI) + 40.0 * Math.sin((y / 3.0) * PI)) * 2.0) / 3.0;
+      ret += ((160.0 * Math.sin((y / 12.0) * PI) + 320 * Math.sin((y * PI) / 30.0)) * 2.0) / 3.0;
+      return ret;
+    }
+
+    function transformLng(x, y) {
+      let ret = 300.0 + x + 2.0 * y + 0.1 * x * x + 0.1 * x * y + 0.1 * Math.sqrt(Math.abs(x));
+      ret += ((20.0 * Math.sin(6.0 * x * PI) + 20.0 * Math.sin(2.0 * x * PI)) * 2.0) / 3.0;
+      ret += ((20.0 * Math.sin(x * PI) + 40.0 * Math.sin((x / 3.0) * PI)) * 2.0) / 3.0;
+      ret += ((150.0 * Math.sin((x / 12.0) * PI) + 300.0 * Math.sin((x / 30.0) * PI)) * 2.0) / 3.0;
+      return ret;
+    }
+
+    function gcj02ToWgs84(gcjLat, gcjLng) {
+      if (outOfChina(gcjLng, gcjLat)) return [gcjLat, gcjLng];
+      let dlat = transformLat(gcjLng - 105.0, gcjLat - 35.0);
+      let dlng = transformLng(gcjLng - 105.0, gcjLat - 35.0);
+      const radlat = (gcjLat / 180.0) * PI;
+      let magic = Math.sin(radlat);
+      magic = 1 - EE * magic * magic;
+      const sqrtmagic = Math.sqrt(magic);
+      dlat = (dlat * 180.0) / (((A * (1 - EE)) / (magic * sqrtmagic)) * PI);
+      dlng = (dlng * 180.0) / ((A / sqrtmagic) * Math.cos(radlat) * PI);
+      const mglat = gcjLat + dlat;
+      const mglng = gcjLng + dlng;
+      return [gcjLat * 2 - mglat, gcjLng * 2 - mglng];
+    }
+
+    function wgs84ToGcj02(wgsLat, wgsLng) {
+      if (outOfChina(wgsLng, wgsLat)) return [wgsLat, wgsLng];
+      let dlat = transformLat(wgsLng - 105.0, wgsLat - 35.0);
+      let dlng = transformLng(wgsLng - 105.0, wgsLat - 35.0);
+      const radlat = (wgsLat / 180.0) * PI;
+      let magic = Math.sin(radlat);
+      magic = 1 - EE * magic * magic;
+      const sqrtmagic = Math.sqrt(magic);
+      dlat = (dlat * 180.0) / (((A * (1 - EE)) / (magic * sqrtmagic)) * PI);
+      dlng = (dlng * 180.0) / ((A / sqrtmagic) * Math.cos(radlat) * PI);
+      return [wgsLat + dlat, wgsLng + dlng];
+    }
+
+    // Haversine distance in meters
+    function calcDistanceMeters(lat1, lng1, lat2, lng2) {
+      const R = 6371000;
+      const toRad = (deg) => (deg * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLng = toRad(lng2 - lng1);
+      const a =
+        Math.sin(dLat / 2) ** 2 +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+      return Math.round(2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)));
+    }
+
+    // Convex hull (for schematic school district polygon)
+    function computeConvexHull(points) {
+      if (points.length <= 3) return points;
+      const pts = [...points].sort((a, b) => (a[1] === b[1] ? a[0] - b[0] : a[1] - b[1]));
+      const cross = (o, a, b) => (a[1] - o[1]) * (b[0] - o[0]) - (a[0] - o[0]) * (b[1] - o[1]);
+      const lower = [];
+      for (const p of pts) {
+        while (lower.length >= 2 && cross(lower[lower.length - 2], lower[lower.length - 1], p) <= 0) {
+          lower.pop();
+        }
+        lower.push(p);
+      }
+      const upper = [];
+      for (let i = pts.length - 1; i >= 0; i--) {
+        const p = pts[i];
+        while (upper.length >= 2 && cross(upper[upper.length - 2], upper[upper.length - 1], p) <= 0) {
+          upper.pop();
+        }
+        upper.push(p);
+      }
+      lower.pop();
+      upper.pop();
+      return lower.concat(upper);
+    }
+
+    // Expand polygon slightly around centroid for visual padding
+    function expandPolygon(hull, paddingFactor = 0.22) {
+      const cLat = hull.reduce((s, p) => s + p[0], 0) / hull.length;
+      const cLng = hull.reduce((s, p) => s + p[1], 0) / hull.length;
+      return hull.map(([lat, lng]) => [
+        lat + (lat - cLat) * paddingFactor,
+        lng + (lng - cLng) * paddingFactor
+      ]);
+    }
+
+    // =========================================================================
+    // Default POI Data (Real OpenStreetMap surveyed boundaries, converted to GCJ-02)
+    // =========================================================================
+    const STORAGE_KEY = "mingde_xiangmi_school_district_polys_v3";
+
+    function getPolygonCentroid(poly) {
+      const lat = poly.reduce((s, p) => s + p[0], 0) / poly.length;
+      const lng = poly.reduce((s, p) => s + p[1], 0) / poly.length;
+      return [lat, lng];
+    }
+
+    const DEFAULT_POIS = [
+      {
+        id: "school",
+        type: "school",
+        name: "深圳明德实验学校（香蜜校区）",
+        shortName: "明德香蜜校区",
+        address: "福田区香蜜湖路3010号（近侨香路 / 香莲立交）",
+        desc: "福田区政府与腾讯公益慈善基金会合作举办的公办十二年一贯制改革示范校，小学部与初中部对口招收香蜜湖核心片区5个住宅小区。",
+        tags: ["中心学校", "十二年一贯制", "实测边界"],
+        source: "OpenStreetMap way 698490477（9顶点）",
+        color: "#0d7a5f",
+        lat: 22.548056,
+        lng: 114.025783,
+        polygon: [
+          [22.547672, 114.02458],
+          [22.546553, 114.025371],
+          [22.547598, 114.027101],
+          [22.548779, 114.026371],
+          [22.54871, 114.02626],
+          [22.548352, 114.025679],
+          [22.548344, 114.025667],
+          [22.548278, 114.025559],
+          [22.548217, 114.025461]
+        ]
+      },
+      {
+        id: "xiyuan",
+        number: 1,
+        type: "community",
+        name: "熙园",
+        shortName: "熙园",
+        address: "福田区香蜜湖路3012号",
+        desc: "香蜜湖片区代表性低密度高端社区，涵盖别墅及高层大宅，与明德香蜜校区仅一路之隔，步行上学非常便捷。",
+        tags: ["低密度", "大宅/别墅", "实测边界"],
+        source: "OpenStreetMap way 1431884278（11顶点）",
+        color: "#d97706",
+        market: {
+          year: 2003,
+          yearLabel: "2003–2004年",
+          unitMin: 17.0,
+          unitMax: 21.6,
+          totalMin: 2500,
+          totalMax: 6000,
+          totalLabel: "2,500–4,500万+",
+          layouts: "高层3–5房 / 联排别墅",
+          areaRange: "高层152–273㎡ · 别墅240–389㎡",
+          positioning: "低密度顶豪 / 终极改善"
+        },
+        lat: 22.549449,
+        lng: 114.025395,
+        polygon: [
+          [22.550884, 114.02233],
+          [22.547736, 114.024534],
+          [22.548332, 114.025501],
+          [22.548342, 114.025517],
+          [22.548752, 114.026181],
+          [22.549106, 114.025928],
+          [22.549277, 114.026185],
+          [22.549277, 114.026518],
+          [22.549362, 114.026519],
+          [22.55148, 114.026495],
+          [22.551395, 114.023639]
+        ]
+      },
+      {
+        id: "xintian",
+        number: 2,
+        type: "community",
+        name: "新天国际名苑",
+        shortName: "新天国际名苑",
+        address: "福田区侨香路1025号",
+        desc: "成熟品牌商品房社区，位于熙园正北侧、侨香路南侧，紧邻香蜜地铁站，兼具便利交通与优质居住环境。",
+        tags: ["地铁旁", "成熟社区", "实测边界"],
+        source: "OpenStreetMap way 712071000（4顶点）",
+        color: "#ea580c",
+        market: {
+          year: 2002,
+          yearLabel: "2002年",
+          unitMin: 11.5,
+          unitMax: 12.4,
+          totalMin: 1200,
+          totalMax: 3500,
+          totalLabel: "1,200–3,500万",
+          layouts: "纯板式3–4房 / 大户型",
+          areaRange: "主力130–190㎡（整盘94–337㎡）",
+          positioning: "地铁旁板楼 / 居家改善"
+        },
+        lat: 22.551911,
+        lng: 114.02561,
+        polygon: [
+          [22.552246, 114.024764],
+          [22.551546, 114.024776],
+          [22.551575, 114.026457],
+          [22.552276, 114.026445]
+        ]
+      },
+      {
+        id: "haoting",
+        number: 3,
+        type: "community",
+        name: "香蜜湖豪庭",
+        shortName: "香蜜湖豪庭",
+        address: "福田区侨香路1031号",
+        desc: "位于香蜜湖核心生活圈，周边商业与社区配套齐全，紧邻香蜜地铁站，步行可达明德香蜜校区。",
+        tags: ["配套成熟", "生活氛围浓", "实测边界"],
+        source: "OpenStreetMap way 712071001（5顶点）",
+        color: "#ca8a04",
+        market: {
+          year: 2001,
+          yearLabel: "2001年",
+          unitMin: 10.5,
+          unitMax: 11.5,
+          totalMin: 720,
+          totalMax: 1300,
+          totalLabel: "720–1,300万",
+          layouts: "2房 / 3房 / 4房",
+          areaRange: "2房54–68㎡ · 3房68–70㎡ · 4房78–175㎡",
+          positioning: "中小户型多 / 上车友好"
+        },
+        lat: 22.551744,
+        lng: 114.024104,
+        polygon: [
+          [22.551875, 114.023572],
+          [22.551525, 114.023578],
+          [22.551543, 114.024643],
+          [22.551893, 114.024637],
+          [22.551884, 114.024091]
+        ]
+      },
+      {
+        id: "xianghui",
+        number: 4,
+        type: "community",
+        name: "香荟雅苑",
+        shortName: "香荟雅苑",
+        address: "福田区侨香路1027号",
+        desc: "位于新天国际名苑（1025号）与香蜜湖豪庭（1031号）之间的侨香路南侧精巧品质社区，户型较灵活。",
+        tags: ["户型灵活", "高关注度", "街区推算可微调"],
+        source: "依据侨香路1025/1031号邻近街区推算（可校准微调）",
+        color: "#b45309",
+        market: {
+          year: 2003,
+          yearLabel: "2003年",
+          unitMin: 11.2,
+          unitMax: 13.7,
+          totalMin: 480,
+          totalMax: 1350,
+          totalLabel: "480–1,350万",
+          layouts: "1–2房 / 3–4房",
+          areaRange: "小户52–60㎡ · 大户58–150㎡",
+          positioning: "总价门槛最低 / 学位优选"
+        },
+        lat: 22.55207,
+        lng: 114.024105,
+        polygon: [
+          [22.55224, 114.023572],
+          [22.551908, 114.023572],
+          [22.551925, 114.024637],
+          [22.55225, 114.024637]
+        ]
+      },
+      {
+        id: "jiuhao",
+        number: 5,
+        type: "community",
+        name: "九号大院（香蜜湖·九号大院）",
+        shortName: "九号大院",
+        address: "福田区侨香路与香蜜湖路交汇处",
+        desc: "香蜜湖片区标志性纯大户改善型社区，紧邻香蜜湖豪庭西侧，绿化率高、景观开阔。",
+        tags: ["改善大户", "高绿化率", "实测边界"],
+        source: "OpenStreetMap way 554701467（7顶点）",
+        color: "#c2410c",
+        market: {
+          year: 2014,
+          yearLabel: "2014年",
+          unitMin: 8.8,
+          unitMax: 11.0,
+          totalMin: 2500,
+          totalMax: 4000,
+          totalLabel: "2,500–4,000万+",
+          layouts: "2梯2户大平层4–5房",
+          areaRange: "主力250–315㎡（最大500㎡+）",
+          positioning: "最次新社区 / 纯大户"
+        },
+        lat: 22.551621,
+        lng: 114.022464,
+        polygon: [
+          [22.552023, 114.021581],
+          [22.551097, 114.022165],
+          [22.551145, 114.022283],
+          [22.551154, 114.022578],
+          [22.55148, 114.023459],
+          [22.552237, 114.023444],
+          [22.552214, 114.021737]
+        ]
+      },
+      {
+        id: "metro_xiangmi",
+        type: "metro",
+        name: "地铁香蜜站（2/8号线）",
+        shortName: "香蜜站",
+        address: "福田区侨香路（香蜜湖九号大院北侧）",
+        desc: "深圳地铁2号线/8号线站点，方便快速通达福田中心区及南山方向。",
+        tags: ["参考地标", "地铁2/8号线"],
+        source: "OpenStreetMap way 1311279289",
+        color: "#2563eb",
+        lat: 22.552818,
+        lng: 114.023891
+      }
+    ];
+
+    function clonePois(list) {
+      return list.map((p) => ({
+        ...p,
+        polygon: p.polygon ? p.polygon.map((pt) => [pt[0], pt[1]]) : undefined
+      }));
+    }
+
+    function loadPois() {
+      const cloned = clonePois(DEFAULT_POIS);
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (!saved) return cloned;
+        const map = JSON.parse(saved);
+        cloned.forEach((p) => {
+          const entry = map[p.id];
+          if (!entry) return;
+          if (typeof entry.lat === "number" && typeof entry.lng === "number") {
+            p.lat = entry.lat;
+            p.lng = entry.lng;
+          }
+          if (Array.isArray(entry.polygon) && entry.polygon.length >= 3) {
+            p.polygon = entry.polygon.map((pt) => [Number(pt[0]), Number(pt[1])]);
+          }
+        });
+      } catch (e) {
+        console.warn("Failed to load saved coordinates:", e);
+      }
+      return cloned;
+    }
+
+    function savePois(list) {
+      const obj = {};
+      list.forEach((p) => {
+        obj[p.id] = {
+          lat: Number(p.lat.toFixed(6)),
+          lng: Number(p.lng.toFixed(6)),
+          polygon: p.polygon
+            ? p.polygon.map((pt) => [Number(pt[0].toFixed(6)), Number(pt[1].toFixed(6))])
+            : undefined
+        };
+      });
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(obj));
+    }
+
+    let pois = loadPois();
+    let currentLayerKey = "amap";
+    let selectedId = "school";
+    let calibrationMode = false;
+    let activeBudget = "all";
+    let compareSort = { key: "totalMin", dir: "asc" };
+
+    const layerState = {
+      zonePolys: true,
+      boundary: true,
+      rings: false,
+      lines: true,
+      metro: true
+    };
+
+    // Convert stored GCJ-02 coordinate to active map CRS coordinate
+    function toDisplayCoords(gcjLat, gcjLng) {
+      if (currentLayerKey === "carto") {
+        return gcj02ToWgs84(gcjLat, gcjLng);
+      }
+      return [gcjLat, gcjLng];
+    }
+
+    // Convert dragged marker coordinate back to GCJ-02
+    function fromDisplayCoords(dispLat, dispLng) {
+      if (currentLayerKey === "carto") {
+        return wgs84ToGcj02(dispLat, dispLng);
+      }
+      return [dispLat, dispLng];
+    }
+
+    // =========================================================================
+    // Initialize Leaflet Map & Tile Layers
+    // =========================================================================
+    const tileLayers = {
+      amap: L.tileLayer("https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}", {
+        subdomains: ["1", "2", "3", "4"],
+        maxZoom: 19,
+        minZoom: 12,
+        attribution: "&copy; 高德地图 AutoNavi"
+      }),
+      amapSat: L.layerGroup([
+        L.tileLayer("https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}", {
+          subdomains: ["1", "2", "3", "4"],
+          maxZoom: 18,
+          minZoom: 12,
+          attribution: "&copy; 高德卫星影像"
+        }),
+        L.tileLayer("https://webst0{s}.is.autonavi.com/appmaptile?style=8&x={x}&y={y}&z={z}", {
+          subdomains: ["1", "2", "3", "4"],
+          maxZoom: 18,
+          minZoom: 12
+        })
+      ]),
+      carto: L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+        subdomains: "abcd",
+        maxZoom: 19,
+        minZoom: 12,
+        attribution: "&copy; OpenStreetMap &copy; CARTO"
+      })
+    };
+
+    const schoolInit = pois.find((p) => p.id === "school");
+    const map = L.map("map", {
+      center: [schoolInit.lat, schoolInit.lng],
+      zoom: 16,
+      zoomControl: false,
+      layers: [tileLayers.amap]
+    });
+
+    L.control.zoom({ position: "bottomleft" }).addTo(map);
+    L.control.scale({ position: "bottomleft", imperial: false }).addTo(map);
+
+    // Feature groups
+    const boundaryGroup = L.layerGroup().addTo(map);
+    const ringsGroup = L.layerGroup().addTo(map);
+    const zonePolysGroup = L.layerGroup().addTo(map);
+    const linesGroup = L.layerGroup().addTo(map);
+    const markersGroup = L.layerGroup().addTo(map);
+    const verticesGroup = L.layerGroup().addTo(map);
+    const metroGroup = L.layerGroup().addTo(map);
+
+    const markerMap = {};
+    const polygonMap = {};
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._timer);
+      el._timer = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+
+    // =========================================================================
+    // Rendering
+    // =========================================================================
+    function buildListingLinksHtml(poi, compact = false) {
+      if (poi.type !== "community") return "";
+      const kw = poi.searchName || poi.shortName;
+      const enc = encodeURIComponent(kw);
+      const links = [
+        { label: "链家/贝壳", url: `https://sz.ke.com/ershoufang/rs${enc}/` },
+        { label: "房天下", url: `https://sz.esf.fang.com/house/kw${enc}/` },
+        { label: "安居客", url: `https://shenzhen.anjuke.com/sale/?q=${enc}` }
+      ];
+      const cls = compact ? "listing-links" : "listing-links";
+      return `
+        <div class="${cls}">
+          ${links
+            .map(
+              (l) =>
+                `<a class="listing-link" href="${l.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${l.label} ↗</a>`
+            )
+            .join("")}
+        </div>
+      `;
+    }
+
+    function createPopupHtml(poi, distMeters) {
+      const walkMin = Math.max(1, Math.round(distMeters / 75));
+      const isSchool = poi.type === "school";
+      const iconText = isSchool ? "🏫" : poi.type === "metro" ? "🚇" : `${poi.number}.`;
+      const metaHtml = isSchool
+        ? `<div class="popup-meta">
+             <div class="popup-meta-item"><span>招生范围</span><strong>5 个核心小区</strong></div>
+             <div class="popup-meta-item"><span>办学性质</span><strong>公办十二年制</strong></div>
+           </div>`
+        : `<div class="popup-meta">
+             <div class="popup-meta-item"><span>距学校直线</span><strong>约 ${distMeters} m</strong></div>
+             <div class="popup-meta-item"><span>步行估算</span><strong>约 ${walkMin}–${walkMin + 2} 分钟</strong></div>
+           </div>`;
+
+      const marketHtml = poi.market
+        ? `<div class="popup-meta">
+             <div class="popup-meta-item"><span>参考单价</span><strong style="color:#c2410c;">${poi.market.unitMin}–${poi.market.unitMax} 万/㎡</strong></div>
+             <div class="popup-meta-item"><span>总价区间</span><strong style="color:#15803d;">${poi.market.totalLabel}</strong></div>
+           </div>
+           <div class="popup-desc" style="margin-bottom:6px;">
+             <strong>主力户型：</strong>${poi.market.layouts}（${poi.market.areaRange}）<br/>
+             <strong>建成年份：</strong>${poi.market.yearLabel}
+           </div>`
+        : "";
+
+      return `
+        <div class="popup-title">${iconText} ${poi.name}</div>
+        <div class="popup-addr">${poi.address}</div>
+        ${metaHtml}
+        ${marketHtml}
+        <div class="popup-desc">${poi.desc}</div>
+        ${buildListingLinksHtml(poi, true)}
+        <div class="popup-coords">来源: ${poi.source || "OpenStreetMap"}<br/>GCJ-02: ${poi.lat.toFixed(5)}, ${poi.lng.toFixed(5)}</div>
+      `;
+    }
+
+    function renderMapOverlays() {
+      boundaryGroup.clearLayers();
+      ringsGroup.clearLayers();
+      zonePolysGroup.clearLayers();
+      linesGroup.clearLayers();
+      markersGroup.clearLayers();
+      verticesGroup.clearLayers();
+      metroGroup.clearLayers();
+      Object.keys(markerMap).forEach((k) => delete markerMap[k]);
+      Object.keys(polygonMap).forEach((k) => delete polygonMap[k]);
+
+      const school = pois.find((p) => p.id === "school");
+      const schoolDisp = toDisplayCoords(school.lat, school.lng);
+      const communities = pois.filter((p) => p.type === "community");
+
+      // 1. Walking radius rings (500m & 800m)
+      if (layerState.rings) {
+        [
+          { radius: 500, label: "500m 步行圈", color: "#0d7a5f", fillOpacity: 0.05 },
+          { radius: 800, label: "800m 生活圈", color: "#64748b", fillOpacity: 0.025 }
+        ].forEach((r) => {
+          L.circle(schoolDisp, {
+            radius: r.radius,
+            color: r.color,
+            weight: 1.5,
+            opacity: 0.55,
+            dashArray: "5 5",
+            fillColor: r.color,
+            fillOpacity: r.fillOpacity,
+            interactive: false
+          }).addTo(ringsGroup);
+
+          const latOffset = r.radius / 111320;
+          L.marker([schoolDisp[0] - latOffset, schoolDisp[1]], {
+            interactive: false,
+            icon: L.divIcon({
+              className: "",
+              html: `<div class="ring-label">${r.label}</div>`,
+              iconSize: [0, 0]
+            })
+          }).addTo(ringsGroup);
+        });
+      }
+
+      // 2. Overall schematic school district polygon (wrapping all compound vertices)
+      if (layerState.boundary && communities.length >= 3) {
+        const allPts = [];
+        [school, ...communities].forEach((p) => {
+          if (p.polygon && p.polygon.length >= 3) {
+            p.polygon.forEach((pt) => allPts.push(toDisplayCoords(pt[0], pt[1])));
+          } else {
+            allPts.push(toDisplayCoords(p.lat, p.lng));
+          }
+        });
+        const hull = computeConvexHull(allPts);
+        const expanded = expandPolygon(hull, 0.12);
+        L.polygon(expanded, {
+          color: "#0d7a5f",
+          weight: 2.2,
+          opacity: 0.72,
+          dashArray: "8 6",
+          fillColor: "#10b981",
+          fillOpacity: 0.06,
+          interactive: false
+        }).addTo(boundaryGroup);
+      }
+
+      // 3. Individual outlined polygons for the school & each community
+      if (layerState.zonePolys) {
+        [school, ...communities].forEach((poi) => {
+          if (!poi.polygon || poi.polygon.length < 3) return;
+          const isSchool = poi.type === "school";
+          const isSelected = poi.id === selectedId;
+          const dist = isSchool ? 0 : calcDistanceMeters(school.lat, school.lng, poi.lat, poi.lng);
+          const dispPoly = poi.polygon.map((pt) => toDisplayCoords(pt[0], pt[1]));
+          const strokeColor = poi.color || (isSchool ? "#0d7a5f" : "#d97706");
+
+          const poly = L.polygon(dispPoly, {
+            color: strokeColor,
+            weight: isSelected ? 3.5 : isSchool ? 3 : 2.2,
+            opacity: isSelected ? 1 : 0.9,
+            fillColor: strokeColor,
+            fillOpacity: isSelected ? 0.3 : isSchool ? 0.24 : 0.18,
+            lineJoin: "round"
+          }).addTo(zonePolysGroup);
+
+          poly.on("mouseover", () => {
+            poly.setStyle({ weight: 3.5, fillOpacity: isSchool ? 0.34 : 0.28 });
+          });
+          poly.on("mouseout", () => {
+            if (poi.id !== selectedId) {
+              poly.setStyle({ weight: isSchool ? 3 : 2.2, fillOpacity: isSchool ? 0.24 : 0.18 });
+            }
+          });
+          poly.on("click", () => {
+            selectedId = poi.id;
+            highlightSidebarCard(poi.id);
+            renderMapOverlays();
+            if (markerMap[poi.id]) markerMap[poi.id].openPopup();
+          });
+
+          polygonMap[poi.id] = poly;
+
+          // Draggable vertex handles when in calibration mode
+          if (calibrationMode) {
+            poi.polygon.forEach((pt, vIdx) => {
+              const vDisp = toDisplayCoords(pt[0], pt[1]);
+              const handle = L.marker(vDisp, {
+                draggable: true,
+                zIndexOffset: 1200,
+                icon: L.divIcon({
+                  className: "",
+                  html: `<div class="vertex-handle ${isSchool ? "school-vertex" : ""}"></div>`,
+                  iconSize: [0, 0]
+                })
+              }).addTo(verticesGroup);
+
+              handle.on("drag", (e) => {
+                const ll = e.target.getLatLng();
+                const [gLat, gLng] = fromDisplayCoords(ll.lat, ll.lng);
+                poi.polygon[vIdx] = [gLat, gLng];
+                const newDisp = poi.polygon.map((p) => toDisplayCoords(p[0], p[1]));
+                poly.setLatLngs(newDisp);
+              });
+
+              handle.on("dragend", () => {
+                const [cLat, cLng] = getPolygonCentroid(poi.polygon);
+                poi.lat = cLat;
+                poi.lng = cLng;
+                savePois(pois);
+                renderMapOverlays();
+                renderSidebar();
+                showToast(`已更新「${poi.shortName}」边界顶点`);
+              });
+            });
+          }
+        });
+      }
+
+      // 4. Distance lines from school to each community
+      if (layerState.lines) {
+        communities.forEach((c) => {
+          const cDisp = toDisplayCoords(c.lat, c.lng);
+          const dist = calcDistanceMeters(school.lat, school.lng, c.lat, c.lng);
+          L.polyline([schoolDisp, cDisp], {
+            color: "#0d7a5f",
+            weight: 1.6,
+            opacity: 0.55,
+            dashArray: "4 5",
+            interactive: false
+          }).addTo(linesGroup);
+
+          const midLat = (schoolDisp[0] + cDisp[0]) / 2;
+          const midLng = (schoolDisp[1] + cDisp[1]) / 2;
+          L.marker([midLat, midLng], {
+            interactive: false,
+            icon: L.divIcon({
+              className: "",
+              html: `<div class="dist-tag">${dist}m</div>`,
+              iconSize: [0, 0]
+            })
+          }).addTo(linesGroup);
+        });
+      }
+
+      // 5. Area center labels / markers
+      pois.forEach((poi) => {
+        if (poi.type === "metro" && !layerState.metro) return;
+
+        const disp = toDisplayCoords(poi.lat, poi.lng);
+        const dist = poi.type === "school" ? 0 : calcDistanceMeters(school.lat, school.lng, poi.lat, poi.lng);
+        let icon;
+        let zIndex = 500;
+
+        if (poi.type === "school") {
+          zIndex = 1000;
+          icon = L.divIcon({
+            className: "",
+            html: `<div class="area-label school-label">🏫 ${poi.shortName}</div>`,
+            iconSize: [0, 0],
+            popupAnchor: [0, -14]
+          });
+        } else if (poi.type === "metro") {
+          zIndex = 400;
+          icon = L.divIcon({
+            className: "",
+            html: `<div class="marker-metro"><span class="m-badge">M</span>${poi.shortName}</div>`,
+            iconSize: [0, 0],
+            popupAnchor: [0, -14]
+          });
+        } else {
+          zIndex = poi.id === selectedId ? 850 : 650;
+          const c = poi.color || "#d97706";
+          icon = L.divIcon({
+            className: "",
+            html: `
+              <div class="area-label ${poi.id === selectedId ? "selected" : ""}" style="border-color:${c};">
+                <span class="num" style="background:${c};">${poi.number}</span>
+                <span>${poi.shortName}</span>
+              </div>`,
+            iconSize: [0, 0],
+            popupAnchor: [0, -14]
+          });
+        }
+
+        const marker = L.marker(disp, {
+          icon,
+          zIndexOffset: zIndex,
+          draggable: calibrationMode
+        });
+
+        marker.bindPopup(createPopupHtml(poi, dist), { maxWidth: 290 });
+
+        marker.on("click", () => {
+          selectedId = poi.id;
+          highlightSidebarCard(poi.id);
+        });
+
+        marker.on("dragend", (e) => {
+          const latLng = e.target.getLatLng();
+          const [newGcjLat, newGcjLng] = fromDisplayCoords(latLng.lat, latLng.lng);
+          const dLat = newGcjLat - poi.lat;
+          const dLng = newGcjLng - poi.lng;
+          poi.lat = newGcjLat;
+          poi.lng = newGcjLng;
+          // Shift entire polygon along with center drag
+          if (poi.polygon && poi.polygon.length >= 3) {
+            poi.polygon = poi.polygon.map(([pLat, pLng]) => [pLat + dLat, pLng + dLng]);
+          }
+          savePois(pois);
+          renderMapOverlays();
+          renderSidebar();
+          showToast(`已平移「${poi.shortName}」及范围`);
+        });
+
+        if (poi.type === "metro") {
+          marker.addTo(metroGroup);
+        } else {
+          marker.addTo(markersGroup);
+        }
+        markerMap[poi.id] = marker;
+      });
+    }
+
+    function renderSidebar() {
+      const container = document.getElementById("poiList");
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+      const school = pois.find((p) => p.id === "school");
+      const communities = pois.filter((p) => p.type === "community");
+
+      // Update average distance stat
+      const avgDist = Math.round(
+        communities.reduce((sum, c) => sum + calcDistanceMeters(school.lat, school.lng, c.lat, c.lng), 0) /
+          communities.length
+      );
+      document.getElementById("avgDistStat").textContent = `~${avgDist}m`;
+
+      const matchBudget = (p) => {
+        if (!p.market || activeBudget === "all") return true;
+        if (activeBudget === "entry") return p.market.totalMin <= 1000;
+        if (activeBudget === "mid") return p.market.totalMin <= 2500 && p.market.totalMax >= 1000;
+        if (activeBudget === "luxury") return p.market.totalMax >= 2500;
+        return true;
+      };
+
+      const matchQuery = (p) => {
+        if (!query) return true;
+        const mText = p.market
+          ? `${p.market.layouts} ${p.market.areaRange} ${p.market.positioning} ${p.market.yearLabel}`
+          : "";
+        return (
+          p.name.toLowerCase().includes(query) ||
+          p.address.toLowerCase().includes(query) ||
+          p.desc.toLowerCase().includes(query) ||
+          mText.toLowerCase().includes(query) ||
+          p.tags.some((t) => t.toLowerCase().includes(query))
+        );
+      };
+
+      let html = "";
+
+      if (matchQuery(school) && activeBudget === "all") {
+        html += `<div class="section-title"><span>中心学校</span></div>`;
+        html += renderCardHtml(school, 0);
+      }
+
+      const filteredComm = communities.filter((c) => matchQuery(c) && matchBudget(c));
+      if (filteredComm.length > 0) {
+        html += `<div class="section-title"><span>对口学区小区</span><span>${filteredComm.length} / ${communities.length}</span></div>`;
+        filteredComm.forEach((c) => {
+          const dist = calcDistanceMeters(school.lat, school.lng, c.lat, c.lng);
+          html += renderCardHtml(c, dist);
+        });
+      }
+
+      const metro = pois.find((p) => p.type === "metro");
+      if (metro && layerState.metro && matchQuery(metro)) {
+        html += `<div class="section-title"><span>交通参考地标</span></div>`;
+        const dist = calcDistanceMeters(school.lat, school.lng, metro.lat, metro.lng);
+        html += renderCardHtml(metro, dist);
+      }
+
+      if (!html) {
+        html = `<div style="text-align:center; padding:36px 16px; color:var(--text-muted); font-size:13px;">未找到匹配的地点</div>`;
+      }
+
+      container.innerHTML = html;
+
+      container.querySelectorAll(".poi-card").forEach((el) => {
+        el.addEventListener("click", () => {
+          const id = el.dataset.id;
+          focusPoi(id);
+          if (window.innerWidth <= 820) {
+            document.getElementById("sidebar").classList.remove("open");
+          }
+        });
+      });
+    }
+
+    function renderCardHtml(poi, dist) {
+      const isSchool = poi.type === "school";
+      const isMetro = poi.type === "metro";
+      const walkMin = Math.max(1, Math.round(dist / 75));
+      const iconCls = isSchool ? "school" : isMetro ? "metro" : "community";
+      const iconTxt = isSchool ? "校" : isMetro ? "M" : poi.number;
+      const distBadge = isSchool ? "中心点" : `约 ${dist}m · ${walkMin}分钟`;
+
+      const cStyle = !isSchool && !isMetro && poi.color ? `style="background:${poi.color}; color:#fff; border:none;"` : "";
+      const priceRowHtml = poi.market
+        ? `<div class="poi-price-row">
+             <span class="price-chip">${poi.market.unitMin}–${poi.market.unitMax} 万/㎡</span>
+             <span class="total-chip">总价 ${poi.market.totalLabel}</span>
+           </div>
+           <div class="layout-line">
+             <span>🏠 ${poi.market.layouts}</span>
+             <span style="color:var(--text-muted);">· ${poi.market.yearLabel}</span>
+           </div>`
+        : "";
+
+      return `
+        <div class="poi-card ${isSchool ? "center-card" : ""} ${poi.id === selectedId ? "active" : ""}" data-id="${poi.id}">
+          <div class="poi-icon ${iconCls}" ${cStyle}>${iconTxt}</div>
+          <div class="poi-body">
+            <div class="poi-top">
+              <div class="poi-name">${poi.name}</div>
+              <div class="poi-dist">${distBadge}</div>
+            </div>
+            <div class="poi-addr">${poi.address}</div>
+            ${priceRowHtml}
+            <div class="poi-desc">${poi.desc}</div>
+            <div class="poi-tags">
+              ${poi.tags.map((t) => `<span class="mini-tag">${t}</span>`).join("")}
+            </div>
+            ${buildListingLinksHtml(poi)}
+          </div>
+        </div>
+      `;
+    }
+
+    function highlightSidebarCard(id) {
+      document.querySelectorAll(".poi-card").forEach((card) => {
+        card.classList.toggle("active", card.dataset.id === id);
+      });
+    }
+
+    function focusPoi(id) {
+      const poi = pois.find((p) => p.id === id);
+      if (!poi) return;
+      selectedId = id;
+      highlightSidebarCard(id);
+      renderMapOverlays();
+      if (polygonMap[id]) {
+        map.fitBounds(polygonMap[id].getBounds(), { padding: [120, 120], maxZoom: 17 });
+      } else {
+        const disp = toDisplayCoords(poi.lat, poi.lng);
+        map.flyTo(disp, 16.5, { duration: 0.6 });
+      }
+      setTimeout(() => {
+        if (markerMap[id]) markerMap[id].openPopup();
+      }, 320);
+    }
+
+    function fitAllBounds() {
+      const pts = [];
+      pois
+        .filter((p) => p.type !== "metro" || layerState.metro)
+        .forEach((p) => {
+          if (p.polygon && p.polygon.length >= 3) {
+            p.polygon.forEach((pt) => pts.push(toDisplayCoords(pt[0], pt[1])));
+          } else {
+            pts.push(toDisplayCoords(p.lat, p.lng));
+          }
+        });
+      const bounds = L.latLngBounds(pts);
+      map.fitBounds(bounds, { padding: [70, 70], maxZoom: 16.5 });
+    }
+
+    // =========================================================================
+    // Event Listeners
+    // =========================================================================
+    // Search input
+    const searchInput = document.getElementById("searchInput");
+    const clearSearch = document.getElementById("clearSearch");
+    searchInput.addEventListener("input", () => {
+      clearSearch.classList.toggle("visible", searchInput.value.length > 0);
+      renderSidebar();
+    });
+    clearSearch.addEventListener("click", () => {
+      searchInput.value = "";
+      clearSearch.classList.remove("visible");
+      renderSidebar();
+      searchInput.focus();
+    });
+
+    // Layer pills
+    function bindTogglePill(btnId, key) {
+      const btn = document.getElementById(btnId);
+      btn.addEventListener("click", () => {
+        layerState[key] = !layerState[key];
+        btn.classList.toggle("active", layerState[key]);
+        renderMapOverlays();
+        renderSidebar();
+      });
+    }
+    bindTogglePill("toggleZonePolys", "zonePolys");
+    bindTogglePill("toggleBoundary", "boundary");
+    bindTogglePill("toggleRings", "rings");
+    bindTogglePill("toggleLines", "lines");
+    bindTogglePill("toggleMetro", "metro");
+
+    // Base map switcher (with automatic GCJ-02 <-> WGS-84 realignment!)
+    document.querySelectorAll(".layer-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextKey = btn.dataset.layer;
+        if (nextKey === currentLayerKey) return;
+
+        const oldCenter = map.getCenter();
+        const [gcjLat, gcjLng] = fromDisplayCoords(oldCenter.lat, oldCenter.lng);
+        const currentZoom = map.getZoom();
+
+        map.removeLayer(tileLayers[currentLayerKey]);
+        currentLayerKey = nextKey;
+        map.addLayer(tileLayers[currentLayerKey]);
+
+        document.querySelectorAll(".layer-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.layer === nextKey);
+        });
+
+        const [newLat, newLng] = toDisplayCoords(gcjLat, gcjLng);
+        map.setView([newLat, newLng], currentZoom, { animate: false });
+        renderMapOverlays();
+      });
+    });
+
+    // Toolbar actions
+    document.getElementById("recenterBtn").addEventListener("click", () => focusPoi("school"));
+    document.getElementById("fitAllBtn").addEventListener("click", fitAllBounds);
+
+    function setCalibrationMode(enabled) {
+      calibrationMode = enabled;
+      document.getElementById("calibBtn").classList.toggle("active", enabled);
+      document.getElementById("calibBanner").classList.toggle("visible", enabled);
+      renderMapOverlays();
+      if (enabled) {
+        showToast("已开启校准模式，可直接拖动标记点");
+      }
+    }
+
+    document.getElementById("calibBtn").addEventListener("click", () => setCalibrationMode(!calibrationMode));
+    document.getElementById("exitCalibBtn").addEventListener("click", () => setCalibrationMode(false));
+
+    document.getElementById("resetCoordsBtn").addEventListener("click", () => {
+      localStorage.removeItem(STORAGE_KEY);
+      pois = clonePois(DEFAULT_POIS);
+      renderMapOverlays();
+      renderSidebar();
+      fitAllBounds();
+      showToast("已恢复默认参考范围");
+    });
+
+    document.getElementById("exportCoordsBtn").addEventListener("click", async () => {
+      const data = pois.map((p) => ({
+        id: p.id,
+        name: p.name,
+        lat_gcj02: Number(p.lat.toFixed(6)),
+        lng_gcj02: Number(p.lng.toFixed(6)),
+        polygon_gcj02: p.polygon
+          ? p.polygon.map((pt) => [Number(pt[0].toFixed(6)), Number(pt[1].toFixed(6))])
+          : undefined
+      }));
+      const text = JSON.stringify(data, null, 2);
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("范围与坐标 JSON 已复制到剪贴板");
+      } catch {
+        console.log(text);
+        showToast("已输出到控制台（浏览器限制了剪贴板）");
+      }
+    });
+
+    // Mobile drawer toggle
+    document.getElementById("mobileToggle").addEventListener("click", () => {
+      document.getElementById("sidebar").classList.toggle("open");
+    });
+
+    // Budget filter pills
+    document.querySelectorAll("#budgetFilter .budget-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeBudget = btn.dataset.budget;
+        document.querySelectorAll("#budgetFilter .budget-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.budget === activeBudget);
+        });
+        renderSidebar();
+      });
+    });
+
+    // =========================================================================
+    // Housing Price & Floor-Plan Comparison Modal
+    // =========================================================================
+    const compareModal = document.getElementById("compareModal");
+
+    function renderCompareModal() {
+      const school = pois.find((p) => p.id === "school");
+      const rows = pois
+        .filter((p) => p.type === "community" && p.market)
+        .map((p) => ({
+          ...p,
+          dist: calcDistanceMeters(school.lat, school.lng, p.lat, p.lng),
+          year: p.market.year,
+          unitMin: p.market.unitMin,
+          totalMin: p.market.totalMin
+        }));
+
+      // Unit price range chart (scale 6 ~ 23 万/㎡)
+      const unitMinScale = 6;
+      const unitMaxScale = 23;
+      const unitHtml = [...rows]
+        .sort((a, b) => a.market.unitMin - b.market.unitMin)
+        .map((r) => {
+          const left = ((r.market.unitMin - unitMinScale) / (unitMaxScale - unitMinScale)) * 100;
+          const width = Math.max(4, ((r.market.unitMax - r.market.unitMin) / (unitMaxScale - unitMinScale)) * 100);
+          return `
+            <div class="range-row">
+              <div class="range-name">${r.shortName}</div>
+              <div class="range-track">
+                <div class="range-fill" style="left:${left}%; width:${width}%; background:${r.color};"></div>
+              </div>
+              <div class="range-val">${r.market.unitMin}–${r.market.unitMax}</div>
+            </div>`;
+        })
+        .join("");
+      document.getElementById("unitPriceChart").innerHTML = unitHtml;
+
+      // Total price range chart (scale 0 ~ 6200 万元)
+      const totalMaxScale = 6200;
+      const totalHtml = [...rows]
+        .sort((a, b) => a.market.totalMin - b.market.totalMin)
+        .map((r) => {
+          const left = (r.market.totalMin / totalMaxScale) * 100;
+          const width = Math.max(5, ((r.market.totalMax - r.market.totalMin) / totalMaxScale) * 100);
+          return `
+            <div class="range-row">
+              <div class="range-name">${r.shortName}</div>
+              <div class="range-track">
+                <div class="range-fill" style="left:${left}%; width:${width}%; background:${r.color};"></div>
+              </div>
+              <div class="range-val">${r.market.totalMin}–${r.market.totalMax === 6000 ? "6000+" : r.market.totalMax}</div>
+            </div>`;
+        })
+        .join("");
+      document.getElementById("totalPriceChart").innerHTML = totalHtml;
+
+      // Sortable table
+      const sorted = [...rows].sort((a, b) => {
+        const va = a[compareSort.key];
+        const vb = b[compareSort.key];
+        return compareSort.dir === "asc" ? va - vb : vb - va;
+      });
+
+      const tbody = document.getElementById("compareTableBody");
+      tbody.innerHTML = sorted
+        .map(
+          (r) => `
+          <tr data-id="${r.id}">
+            <td>
+              <div class="tbl-name">
+                <span class="tbl-dot" style="background:${r.color};"></span>
+                <span>${r.shortName}</span>
+              </div>
+            </td>
+            <td style="white-space:nowrap;">${r.market.yearLabel}</td>
+            <td style="white-space:nowrap; font-weight:700; color:#c2410c;">${r.market.unitMin}–${r.market.unitMax} 万/㎡</td>
+            <td style="white-space:nowrap; font-weight:700; color:#15803d;">${r.market.totalLabel}</td>
+            <td>
+              <div style="font-weight:600;">${r.market.layouts}</div>
+              <div style="font-size:11px; color:var(--text-muted);">${r.market.areaRange}</div>
+            </td>
+            <td style="white-space:nowrap;">约 ${r.dist} m</td>
+            <td style="white-space:nowrap; color:var(--text-secondary);">${r.market.positioning}</td>
+          </tr>`
+        )
+        .join("");
+
+      tbody.querySelectorAll("tr").forEach((tr) => {
+        tr.addEventListener("click", () => {
+          closeCompareModal();
+          focusPoi(tr.dataset.id);
+        });
+      });
+    }
+
+    function openCompareModal() {
+      renderCompareModal();
+      compareModal.classList.add("open");
+      compareModal.setAttribute("aria-hidden", "false");
+    }
+
+    function closeCompareModal() {
+      compareModal.classList.remove("open");
+      compareModal.setAttribute("aria-hidden", "true");
+    }
+
+    document.getElementById("openCompareBtn").addEventListener("click", openCompareModal);
+    document.getElementById("openCompareBtnTop").addEventListener("click", openCompareModal);
+    document.getElementById("closeCompareBtn").addEventListener("click", closeCompareModal);
+    compareModal.addEventListener("click", (e) => {
+      if (e.target === compareModal) closeCompareModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && compareModal.classList.contains("open")) {
+        closeCompareModal();
+      }
+    });
+
+    document.querySelectorAll("#compareTable th[data-sort]").forEach((th) => {
+      th.addEventListener("click", () => {
+        const key = th.dataset.sort;
+        if (compareSort.key === key) {
+          compareSort.dir = compareSort.dir === "asc" ? "desc" : "asc";
+        } else {
+          compareSort.key = key;
+          compareSort.dir = "asc";
+        }
+        renderCompareModal();
+      });
+    });
+
+    // Initial render
+    renderMapOverlays();
+    renderSidebar();
+    fitAllBounds();
+  </script>
+</body>
+</html>
