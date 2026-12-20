@@ -10323,5 +10323,11374 @@ window.FUTIAN_SCHOOLS = [
         "source": "OpenStreetMap way 1244599908（12顶点）"
       }
     ]
+  },
+  {
+    "id": "dh_zhuyuan",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "东海实验小学（竹园）",
+    "shortName": "东海竹园",
+    "area": "农林/竹园",
+    "group": "东海实验教育集团",
+    "color": "#d97706",
+    "address": "福田区农林路17号",
+    "desc": "原竹园小学并入东海实验小学，覆盖农林及建业片区。",
+    "tags": [
+      "二梯队",
+      "东海实验教育集团"
+    ],
+    "lat": 22.5425,
+    "lng": 114.0098,
+    "polygon": [
+      [
+        22.543,
+        114.0092
+      ],
+      [
+        22.543,
+        114.0104
+      ],
+      [
+        22.542,
+        114.0104
+      ],
+      [
+        22.542,
+        114.0092
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "dh_zhuyuan_c0",
+        "number": 1,
+        "name": "建业小区",
+        "shortName": "建业小区",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5419,
+        "lng": 114.0093,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c1",
+        "number": 2,
+        "name": "香山美树苑",
+        "shortName": "香山美树苑",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5423,
+        "lng": 114.0093,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c2",
+        "number": 3,
+        "name": "宝能公馆",
+        "shortName": "宝能公馆",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5427,
+        "lng": 114.0093,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c3",
+        "number": 4,
+        "name": "风临左岸",
+        "shortName": "风临左岸",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5431,
+        "lng": 114.0093,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c4",
+        "number": 5,
+        "name": "佳泰兴苑",
+        "shortName": "佳泰兴苑",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5419,
+        "lng": 114.0098,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c5",
+        "number": 6,
+        "name": "明福居",
+        "shortName": "明福居",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5423,
+        "lng": 114.0098,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c6",
+        "number": 7,
+        "name": "鑫竹苑",
+        "shortName": "鑫竹苑",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5427,
+        "lng": 114.0098,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c7",
+        "number": 8,
+        "name": "竹园小区",
+        "shortName": "竹园小区",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5431,
+        "lng": 114.0098,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "dh_zhuyuan_c8",
+        "number": 9,
+        "name": "建业大厦",
+        "shortName": "建业大厦",
+        "color": "#d97706",
+        "address": "福田区农林/竹园（对口东海竹园）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 东海竹园）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "1995–2016年",
+          "unitMin": 9.0,
+          "unitMax": 14.5,
+          "totalMin": 580,
+          "totalMax": 2600,
+          "totalLabel": "580–2,600万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "农林/竹园片区参考"
+        },
+        "lat": 22.5419,
+        "lng": 114.0103,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "lywy_tj",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "荔园外国语小学（天骄）",
+    "shortName": "荔外天骄",
+    "area": "景田/天健",
+    "group": "荔园外国语教育集团",
+    "color": "#ea580c",
+    "address": "福田区商报路13号",
+    "desc": "与荔外狮岭校区同片区共享，紧邻天健天骄等次新楼盘。",
+    "tags": [
+      "二梯队",
+      "荔园外国语教育集团"
+    ],
+    "lat": 22.5535,
+    "lng": 114.0355,
+    "polygon": [
+      [
+        22.554,
+        114.0349
+      ],
+      [
+        22.554,
+        114.0361
+      ],
+      [
+        22.553,
+        114.0361
+      ],
+      [
+        22.553,
+        114.0349
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "lywy_tj_c0",
+        "number": 1,
+        "name": "天健天骄",
+        "shortName": "天健天骄",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5529,
+        "lng": 114.035,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c1",
+        "number": 2,
+        "name": "缔梦园",
+        "shortName": "缔梦园",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5533,
+        "lng": 114.035,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c2",
+        "number": 3,
+        "name": "万托家园",
+        "shortName": "万托家园",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5537,
+        "lng": 114.035,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c3",
+        "number": 4,
+        "name": "碧景园",
+        "shortName": "碧景园",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5541,
+        "lng": 114.035,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c4",
+        "number": 5,
+        "name": "景田翠景园",
+        "shortName": "景田翠景园",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5529,
+        "lng": 114.0355,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c5",
+        "number": 6,
+        "name": "擎天华庭",
+        "shortName": "擎天华庭",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5533,
+        "lng": 114.0355,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c6",
+        "number": 7,
+        "name": "香丽大厦",
+        "shortName": "香丽大厦",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5537,
+        "lng": 114.0355,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c7",
+        "number": 8,
+        "name": "景发花园",
+        "shortName": "景发花园",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5541,
+        "lng": 114.0355,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c8",
+        "number": 9,
+        "name": "机场小区",
+        "shortName": "机场小区",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5529,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c9",
+        "number": 10,
+        "name": "巴士集团龙塘住宅区",
+        "shortName": "巴士集团龙塘住宅区",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5533,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c10",
+        "number": 11,
+        "name": "香蜜新村西区",
+        "shortName": "香蜜新村西区",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5537,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_tj_c11",
+        "number": 12,
+        "name": "市政大院小区",
+        "shortName": "市政大院小区",
+        "color": "#ea580c",
+        "address": "福田区景田/天健（对口荔外天骄）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外天骄）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田/天健片区参考"
+        },
+        "lat": 22.5541,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "lywy_sl",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "荔园外国语小学（狮岭）",
+    "shortName": "荔外狮岭",
+    "area": "景田片区",
+    "group": "荔园外国语教育集团",
+    "color": "#c2410c",
+    "address": "福田区商报路11号",
+    "desc": "荔园外国语教育集团成员校，与天骄校区共享片区学区。",
+    "tags": [
+      "二梯队",
+      "荔园外国语教育集团"
+    ],
+    "lat": 22.553,
+    "lng": 114.0365,
+    "polygon": [
+      [
+        22.5535,
+        114.0359
+      ],
+      [
+        22.5535,
+        114.0371
+      ],
+      [
+        22.5525,
+        114.0371
+      ],
+      [
+        22.5525,
+        114.0359
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "lywy_sl_c0",
+        "number": 1,
+        "name": "缔梦园",
+        "shortName": "缔梦园",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5524,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c1",
+        "number": 2,
+        "name": "万托家园",
+        "shortName": "万托家园",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5528,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c2",
+        "number": 3,
+        "name": "碧景园",
+        "shortName": "碧景园",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5532,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c3",
+        "number": 4,
+        "name": "景田翠景园",
+        "shortName": "景田翠景园",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5536,
+        "lng": 114.036,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c4",
+        "number": 5,
+        "name": "擎天华庭",
+        "shortName": "擎天华庭",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5524,
+        "lng": 114.0365,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c5",
+        "number": 6,
+        "name": "天健天骄",
+        "shortName": "天健天骄",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5528,
+        "lng": 114.0365,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c6",
+        "number": 7,
+        "name": "香丽大厦",
+        "shortName": "香丽大厦",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5532,
+        "lng": 114.0365,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c7",
+        "number": 8,
+        "name": "景发花园",
+        "shortName": "景发花园",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5536,
+        "lng": 114.0365,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c8",
+        "number": 9,
+        "name": "机场小区",
+        "shortName": "机场小区",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5524,
+        "lng": 114.037,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c9",
+        "number": 10,
+        "name": "巴士集团龙塘住宅区",
+        "shortName": "巴士集团龙塘住宅区",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5528,
+        "lng": 114.037,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c10",
+        "number": 11,
+        "name": "香蜜新村西区",
+        "shortName": "香蜜新村西区",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5532,
+        "lng": 114.037,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lywy_sl_c11",
+        "number": 12,
+        "name": "市政大院小区",
+        "shortName": "市政大院小区",
+        "color": "#c2410c",
+        "address": "福田区景田片区（对口荔外狮岭）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 荔外狮岭）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2008,
+          "yearLabel": "2000–2020年",
+          "unitMin": 8.0,
+          "unitMax": 13.0,
+          "totalMin": 520,
+          "totalMax": 1850,
+          "totalLabel": "520–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田片区片区参考"
+        },
+        "lat": 22.5536,
+        "lng": 114.037,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "ftwy_xm",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "福田区外国语学校（香蜜）小学部",
+    "shortName": "福外香蜜小学部",
+    "area": "香蜜/安托山",
+    "group": "福外教育集团",
+    "color": "#b45309",
+    "address": "福田区香水二街",
+    "desc": "与侨香学校、福外小学等在香蜜北/安托山片区形成联动或共享。",
+    "tags": [
+      "二梯队",
+      "福外教育集团"
+    ],
+    "lat": 22.5542,
+    "lng": 114.016,
+    "polygon": [
+      [
+        22.5547,
+        114.0154
+      ],
+      [
+        22.5547,
+        114.0166
+      ],
+      [
+        22.5537,
+        114.0166
+      ],
+      [
+        22.5537,
+        114.0154
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "ftwy_xm_c0",
+        "number": 1,
+        "name": "雅福居",
+        "shortName": "雅福居",
+        "color": "#b45309",
+        "address": "福田区香蜜/安托山（对口福外香蜜小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外香蜜小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 9.5,
+          "unitMax": 13.5,
+          "totalMin": 750,
+          "totalMax": 2100,
+          "totalLabel": "750–2,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "香蜜/安托山片区参考"
+        },
+        "lat": 22.5536,
+        "lng": 114.0155,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_xm_c1",
+        "number": 2,
+        "name": "枫丹雅苑",
+        "shortName": "枫丹雅苑",
+        "color": "#b45309",
+        "address": "福田区香蜜/安托山（对口福外香蜜小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外香蜜小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 9.5,
+          "unitMax": 13.5,
+          "totalMin": 750,
+          "totalMax": 2100,
+          "totalLabel": "750–2,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "香蜜/安托山片区参考"
+        },
+        "lat": 22.554,
+        "lng": 114.0155,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_xm_c2",
+        "number": 3,
+        "name": "嘉园",
+        "shortName": "嘉园",
+        "color": "#b45309",
+        "address": "福田区香蜜/安托山（对口福外香蜜小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外香蜜小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 9.5,
+          "unitMax": 13.5,
+          "totalMin": 750,
+          "totalMax": 2100,
+          "totalLabel": "750–2,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "香蜜/安托山片区参考"
+        },
+        "lat": 22.5544,
+        "lng": 114.0155,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_xm_c3",
+        "number": 4,
+        "name": "香格丽苑",
+        "shortName": "香格丽苑",
+        "color": "#b45309",
+        "address": "福田区香蜜/安托山（对口福外香蜜小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外香蜜小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 9.5,
+          "unitMax": 13.5,
+          "totalMin": 750,
+          "totalMax": 2100,
+          "totalLabel": "750–2,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "香蜜/安托山片区参考"
+        },
+        "lat": 22.5548,
+        "lng": 114.0155,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_xm_c4",
+        "number": 5,
+        "name": "听泉居",
+        "shortName": "听泉居",
+        "color": "#b45309",
+        "address": "福田区香蜜/安托山（对口福外香蜜小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外香蜜小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 9.5,
+          "unitMax": 13.5,
+          "totalMin": 750,
+          "totalMax": 2100,
+          "totalLabel": "750–2,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "香蜜/安托山片区参考"
+        },
+        "lat": 22.5536,
+        "lng": 114.016,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_xm_c5",
+        "number": 6,
+        "name": "鸣泉居",
+        "shortName": "鸣泉居",
+        "color": "#b45309",
+        "address": "福田区香蜜/安托山（对口福外香蜜小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外香蜜小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 9.5,
+          "unitMax": 13.5,
+          "totalMin": 750,
+          "totalMax": 2100,
+          "totalLabel": "750–2,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "香蜜/安托山片区参考"
+        },
+        "lat": 22.554,
+        "lng": 114.016,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "ftwy_fb",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "福田区外国语学校（福保）小学部",
+    "shortName": "福外福保小学部",
+    "area": "福田保税区",
+    "group": "福外教育集团",
+    "color": "#92400e",
+    "address": "福田区保税区绒花路",
+    "desc": "福保片区外语特色优质学校，涵盖桂花苑、红树福苑等。",
+    "tags": [
+      "二梯队",
+      "福外教育集团"
+    ],
+    "lat": 22.5125,
+    "lng": 114.0545,
+    "polygon": [
+      [
+        22.513,
+        114.0539
+      ],
+      [
+        22.513,
+        114.0551
+      ],
+      [
+        22.512,
+        114.0551
+      ],
+      [
+        22.512,
+        114.0539
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "ftwy_fb_c0",
+        "number": 1,
+        "name": "福保桂花苑",
+        "shortName": "福保桂花苑",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5119,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c1",
+        "number": 2,
+        "name": "红树福苑",
+        "shortName": "红树福苑",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5123,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c2",
+        "number": 3,
+        "name": "红树绿洲",
+        "shortName": "红树绿洲",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5127,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c3",
+        "number": 4,
+        "name": "福源花园",
+        "shortName": "福源花园",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5131,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c4",
+        "number": 5,
+        "name": "帝港海湾豪园",
+        "shortName": "帝港海湾豪园",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5119,
+        "lng": 114.0545,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c5",
+        "number": 6,
+        "name": "自由港湾公寓",
+        "shortName": "自由港湾公寓",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5123,
+        "lng": 114.0545,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c6",
+        "number": 7,
+        "name": "城市3米6公寓",
+        "shortName": "城市3米6公寓",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5127,
+        "lng": 114.0545,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "ftwy_fb_c7",
+        "number": 8,
+        "name": "天健时尚名苑",
+        "shortName": "天健时尚名苑",
+        "color": "#92400e",
+        "address": "福田区福田保税区（对口福外福保小学部）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福外福保小学部）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1150,
+          "totalLabel": "420–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田保税区片区参考"
+        },
+        "lat": 22.5131,
+        "lng": 114.0545,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "fuqiang",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "福强小学",
+    "shortName": "福强小学",
+    "area": "益田村片区",
+    "group": "福田大学区试点",
+    "color": "#ca8a04",
+    "address": "福田区益田村",
+    "desc": "与益田小学、全海小学实行益田村大学区招生制度。",
+    "tags": [
+      "二梯队",
+      "福田大学区试点"
+    ],
+    "lat": 22.5162,
+    "lng": 114.051,
+    "polygon": [
+      [
+        22.5167,
+        114.0504
+      ],
+      [
+        22.5167,
+        114.0516
+      ],
+      [
+        22.5157,
+        114.0516
+      ],
+      [
+        22.5157,
+        114.0504
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "fuqiang_c0",
+        "number": 1,
+        "name": "益田村（1–121栋）",
+        "shortName": "益田村",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5156,
+        "lng": 114.0505,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c1",
+        "number": 2,
+        "name": "益强居",
+        "shortName": "益强居",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.516,
+        "lng": 114.0505,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c2",
+        "number": 3,
+        "name": "益荣居",
+        "shortName": "益荣居",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5164,
+        "lng": 114.0505,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c3",
+        "number": 4,
+        "name": "益田大厦",
+        "shortName": "益田大厦",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5168,
+        "lng": 114.0505,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c4",
+        "number": 5,
+        "name": "高发佳苑",
+        "shortName": "高发佳苑",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5156,
+        "lng": 114.051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c5",
+        "number": 6,
+        "name": "福田花园",
+        "shortName": "福田花园",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.516,
+        "lng": 114.051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c6",
+        "number": 7,
+        "name": "全海花园",
+        "shortName": "全海花园",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5164,
+        "lng": 114.051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c7",
+        "number": 8,
+        "name": "绿景蓝湾半岛",
+        "shortName": "绿景蓝湾半岛",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5168,
+        "lng": 114.051,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c8",
+        "number": 9,
+        "name": "金地海景花园",
+        "shortName": "金地海景花园",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5156,
+        "lng": 114.0515,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c9",
+        "number": 10,
+        "name": "金地翠堤湾",
+        "shortName": "金地翠堤湾",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.516,
+        "lng": 114.0515,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuqiang_c10",
+        "number": 11,
+        "name": "金海丽名居",
+        "shortName": "金海丽名居",
+        "color": "#ca8a04",
+        "address": "福田区益田村片区（对口福强小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福强小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5164,
+        "lng": 114.0515,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "fumin",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "福民小学",
+    "shortName": "福民小学",
+    "area": "福民/口岸",
+    "group": "福民共享片区",
+    "color": "#a16207",
+    "address": "福田区福强路福民新村",
+    "desc": "福民片区成熟老牌公办小学，周边楼盘密集、口岸通勤便利。",
+    "tags": [
+      "二梯队",
+      "福民共享片区"
+    ],
+    "lat": 22.5198,
+    "lng": 114.0608,
+    "polygon": [
+      [
+        22.5203,
+        114.0602
+      ],
+      [
+        22.5203,
+        114.0614
+      ],
+      [
+        22.5193,
+        114.0614
+      ],
+      [
+        22.5193,
+        114.0602
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "fumin_c0",
+        "number": 1,
+        "name": "福民新村",
+        "shortName": "福民新村",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5192,
+        "lng": 114.0603,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c1",
+        "number": 2,
+        "name": "海滨广场",
+        "shortName": "海滨广场",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5196,
+        "lng": 114.0603,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c2",
+        "number": 3,
+        "name": "深荣大厦",
+        "shortName": "深荣大厦",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.52,
+        "lng": 114.0603,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c3",
+        "number": 4,
+        "name": "天泽花园",
+        "shortName": "天泽花园",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5204,
+        "lng": 114.0603,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c4",
+        "number": 5,
+        "name": "渔农村",
+        "shortName": "渔农村",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5192,
+        "lng": 114.0608,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c5",
+        "number": 6,
+        "name": "海悦华城",
+        "shortName": "海悦华城",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5196,
+        "lng": 114.0608,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c6",
+        "number": 7,
+        "name": "金地名津",
+        "shortName": "金地名津",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.52,
+        "lng": 114.0608,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c7",
+        "number": 8,
+        "name": "裕亨花园",
+        "shortName": "裕亨花园",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5204,
+        "lng": 114.0608,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c8",
+        "number": 9,
+        "name": "港田花园",
+        "shortName": "港田花园",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5192,
+        "lng": 114.0613,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c9",
+        "number": 10,
+        "name": "水立方",
+        "shortName": "水立方",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5196,
+        "lng": 114.0613,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c10",
+        "number": 11,
+        "name": "港城华庭",
+        "shortName": "港城华庭",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.52,
+        "lng": 114.0613,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c11",
+        "number": 12,
+        "name": "福民大厦",
+        "shortName": "福民大厦",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5204,
+        "lng": 114.0613,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c12",
+        "number": 13,
+        "name": "福昌大厦",
+        "shortName": "福昌大厦",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5192,
+        "lng": 114.0618,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c13",
+        "number": 14,
+        "name": "星河华居",
+        "shortName": "星河华居",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5196,
+        "lng": 114.0618,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c14",
+        "number": 15,
+        "name": "阳光城市",
+        "shortName": "阳光城市",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.52,
+        "lng": 114.0618,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c15",
+        "number": 16,
+        "name": "皇庭居",
+        "shortName": "皇庭居",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5204,
+        "lng": 114.0618,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c16",
+        "number": 17,
+        "name": "紫光名苑",
+        "shortName": "紫光名苑",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5192,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c17",
+        "number": 18,
+        "name": "景源华庭",
+        "shortName": "景源华庭",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5196,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c18",
+        "number": 19,
+        "name": "辛盛苑",
+        "shortName": "辛盛苑",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.52,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c19",
+        "number": 20,
+        "name": "爱地大厦",
+        "shortName": "爱地大厦",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5204,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c20",
+        "number": 21,
+        "name": "富强花园",
+        "shortName": "富强花园",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5192,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c21",
+        "number": 22,
+        "name": "阑亭居",
+        "shortName": "阑亭居",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5196,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c22",
+        "number": 23,
+        "name": "皇御苑",
+        "shortName": "皇御苑",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.52,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fumin_c23",
+        "number": 24,
+        "name": "深港1号",
+        "shortName": "深港1号",
+        "color": "#a16207",
+        "address": "福田区福民/口岸（对口福民小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福民小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2008年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福民/口岸片区参考"
+        },
+        "lat": 22.5204,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "fuhua",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "福华小学",
+    "shortName": "福华小学",
+    "area": "福田CBD",
+    "group": "福田中心区",
+    "color": "#d97706",
+    "address": "福田区彩田南路福华新村",
+    "desc": "地处福田CBD核心生活圈，多地铁环绕、总价选择丰富。",
+    "tags": [
+      "二梯队",
+      "福田中心区"
+    ],
+    "lat": 22.5322,
+    "lng": 114.0725,
+    "polygon": [
+      [
+        22.5327,
+        114.0719
+      ],
+      [
+        22.5327,
+        114.0731
+      ],
+      [
+        22.5317,
+        114.0731
+      ],
+      [
+        22.5317,
+        114.0719
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "fuhua_c0",
+        "number": 1,
+        "name": "福华新村",
+        "shortName": "福华新村",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5316,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c1",
+        "number": 2,
+        "name": "福田新村",
+        "shortName": "福田新村",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.532,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c2",
+        "number": 3,
+        "name": "皇洲花园",
+        "shortName": "皇洲花园",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5324,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c3",
+        "number": 4,
+        "name": "华厦新居",
+        "shortName": "华厦新居",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5328,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c4",
+        "number": 5,
+        "name": "万景花园",
+        "shortName": "万景花园",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5316,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c5",
+        "number": 6,
+        "name": "福源大厦",
+        "shortName": "福源大厦",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.532,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c6",
+        "number": 7,
+        "name": "东怡大厦",
+        "shortName": "东怡大厦",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5324,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c7",
+        "number": 8,
+        "name": "福建大厦",
+        "shortName": "福建大厦",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5328,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c8",
+        "number": 9,
+        "name": "润恒大厦",
+        "shortName": "润恒大厦",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5316,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c9",
+        "number": 10,
+        "name": "华景花园",
+        "shortName": "华景花园",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.532,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c10",
+        "number": 11,
+        "name": "东华大厦",
+        "shortName": "东华大厦",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5324,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c11",
+        "number": 12,
+        "name": "海天大厦",
+        "shortName": "海天大厦",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5328,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c12",
+        "number": 13,
+        "name": "国际村",
+        "shortName": "国际村",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.5316,
+        "lng": 114.0735,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuhua_c13",
+        "number": 14,
+        "name": "中深花园",
+        "shortName": "中深花园",
+        "color": "#d97706",
+        "address": "福田区福田CBD（对口福华小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 福华小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1993–2006年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田CBD片区参考"
+        },
+        "lat": 22.532,
+        "lng": 114.0735,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "yitian_xx",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "益田小学",
+    "shortName": "益田小学",
+    "area": "益田村片区",
+    "group": "福田大学区试点",
+    "color": "#b45309",
+    "address": "福田区益田村",
+    "desc": "与福强小学、全海小学实行益田村大学区招生制度。",
+    "tags": [
+      "二梯队",
+      "福田大学区试点"
+    ],
+    "lat": 22.515,
+    "lng": 114.0492,
+    "polygon": [
+      [
+        22.5155,
+        114.0486
+      ],
+      [
+        22.5155,
+        114.0498
+      ],
+      [
+        22.5145,
+        114.0498
+      ],
+      [
+        22.5145,
+        114.0486
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "yitian_xx_c0",
+        "number": 1,
+        "name": "益田村（1–121栋）",
+        "shortName": "益田村",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5144,
+        "lng": 114.0487,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c1",
+        "number": 2,
+        "name": "益强居",
+        "shortName": "益强居",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5148,
+        "lng": 114.0487,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c2",
+        "number": 3,
+        "name": "益荣居",
+        "shortName": "益荣居",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5152,
+        "lng": 114.0487,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c3",
+        "number": 4,
+        "name": "益田大厦",
+        "shortName": "益田大厦",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5156,
+        "lng": 114.0487,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c4",
+        "number": 5,
+        "name": "高发佳苑",
+        "shortName": "高发佳苑",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5144,
+        "lng": 114.0492,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c5",
+        "number": 6,
+        "name": "福田花园",
+        "shortName": "福田花园",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5148,
+        "lng": 114.0492,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c6",
+        "number": 7,
+        "name": "全海花园",
+        "shortName": "全海花园",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5152,
+        "lng": 114.0492,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c7",
+        "number": 8,
+        "name": "绿景蓝湾半岛",
+        "shortName": "绿景蓝湾半岛",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5156,
+        "lng": 114.0492,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c8",
+        "number": 9,
+        "name": "金地海景花园",
+        "shortName": "金地海景花园",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5144,
+        "lng": 114.0497,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c9",
+        "number": 10,
+        "name": "金地翠堤湾",
+        "shortName": "金地翠堤湾",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5148,
+        "lng": 114.0497,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yitian_xx_c10",
+        "number": 11,
+        "name": "金海丽名居",
+        "shortName": "金海丽名居",
+        "color": "#b45309",
+        "address": "福田区益田村片区（对口益田小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 益田小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2004年",
+          "unitMin": 6.5,
+          "unitMax": 9.2,
+          "totalMin": 460,
+          "totalMax": 1150,
+          "totalLabel": "460–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "益田村片区片区参考"
+        },
+        "lat": 22.5152,
+        "lng": 114.0497,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "wentianxiang",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "文天祥小学（岗厦）",
+    "shortName": "文天祥小学",
+    "area": "岗厦/CBD",
+    "group": "福田中心区",
+    "color": "#ea580c",
+    "address": "福田区岗厦一路9号",
+    "desc": "位于福田CBD岗厦核心地段，紧邻岗厦北交通枢纽。",
+    "tags": [
+      "二梯队",
+      "福田中心区"
+    ],
+    "lat": 22.5372,
+    "lng": 114.0695,
+    "polygon": [
+      [
+        22.5377,
+        114.0689
+      ],
+      [
+        22.5377,
+        114.0701
+      ],
+      [
+        22.5367,
+        114.0701
+      ],
+      [
+        22.5367,
+        114.0689
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "wentianxiang_c0",
+        "number": 1,
+        "name": "嘉麟豪庭",
+        "shortName": "嘉麟豪庭",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.069,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c1",
+        "number": 2,
+        "name": "星河世纪大厦",
+        "shortName": "星河世纪大厦",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.069,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c2",
+        "number": 3,
+        "name": "福岗园",
+        "shortName": "福岗园",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5374,
+        "lng": 114.069,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c3",
+        "number": 4,
+        "name": "岗厦天元花园",
+        "shortName": "岗厦天元花园",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5378,
+        "lng": 114.069,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c4",
+        "number": 5,
+        "name": "中心天元",
+        "shortName": "中心天元",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.0695,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c5",
+        "number": 6,
+        "name": "彩福大厦",
+        "shortName": "彩福大厦",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.0695,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c6",
+        "number": 7,
+        "name": "恒运豪庭",
+        "shortName": "恒运豪庭",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5374,
+        "lng": 114.0695,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c7",
+        "number": 8,
+        "name": "辛城花园",
+        "shortName": "辛城花园",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5378,
+        "lng": 114.0695,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c8",
+        "number": 9,
+        "name": "港丽豪园",
+        "shortName": "港丽豪园",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.07,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "wentianxiang_c9",
+        "number": 10,
+        "name": "金田新村",
+        "shortName": "金田新村",
+        "color": "#ea580c",
+        "address": "福田区岗厦/CBD（对口文天祥小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 文天祥小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2006,
+          "yearLabel": "2000–2016年",
+          "unitMin": 7.0,
+          "unitMax": 11.5,
+          "totalMin": 480,
+          "totalMax": 1800,
+          "totalLabel": "480–1,800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "岗厦/CBD片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.07,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "lianhua",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "莲花小学",
+    "shortName": "莲花小学",
+    "area": "莲花三村",
+    "group": "莲花片区",
+    "color": "#f59e0b",
+    "address": "福田区红荔西路莲花三村",
+    "desc": "紧邻莲花山公园，老牌品质社区集中、居住氛围好。",
+    "tags": [
+      "二梯队",
+      "莲花片区"
+    ],
+    "lat": 22.5485,
+    "lng": 114.0725,
+    "polygon": [
+      [
+        22.549,
+        114.0719
+      ],
+      [
+        22.549,
+        114.0731
+      ],
+      [
+        22.548,
+        114.0731
+      ],
+      [
+        22.548,
+        114.0719
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "lianhua_c0",
+        "number": 1,
+        "name": "莲花三村",
+        "shortName": "莲花三村",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5479,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c1",
+        "number": 2,
+        "name": "振业花园",
+        "shortName": "振业花园",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5483,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c2",
+        "number": 3,
+        "name": "福莲花园",
+        "shortName": "福莲花园",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5487,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c3",
+        "number": 4,
+        "name": "长福花园",
+        "shortName": "长福花园",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5491,
+        "lng": 114.072,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c4",
+        "number": 5,
+        "name": "紫玉花园",
+        "shortName": "紫玉花园",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5479,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c5",
+        "number": 6,
+        "name": "现代苑",
+        "shortName": "现代苑",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5483,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c6",
+        "number": 7,
+        "name": "集福居",
+        "shortName": "集福居",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5487,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c7",
+        "number": 8,
+        "name": "皇家翠苑",
+        "shortName": "皇家翠苑",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5491,
+        "lng": 114.0725,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c8",
+        "number": 9,
+        "name": "福景大厦",
+        "shortName": "福景大厦",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5479,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c9",
+        "number": 10,
+        "name": "海连大厦",
+        "shortName": "海连大厦",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5483,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c10",
+        "number": 11,
+        "name": "橄榄鹏苑",
+        "shortName": "橄榄鹏苑",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5487,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c11",
+        "number": 12,
+        "name": "春晖苑",
+        "shortName": "春晖苑",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5491,
+        "lng": 114.073,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "lianhua_c12",
+        "number": 13,
+        "name": "国际人才大厦",
+        "shortName": "国际人才大厦",
+        "color": "#f59e0b",
+        "address": "福田区莲花三村（对口莲花小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 莲花小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2005年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1300,
+          "totalLabel": "520–1,300万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花三村片区参考"
+        },
+        "lat": 22.5479,
+        "lng": 114.0735,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "jinglian",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "景莲小学",
+    "shortName": "景莲小学",
+    "area": "莲花北村",
+    "group": "莲花北片区",
+    "color": "#d97706",
+    "address": "福田区莲花北村西侧",
+    "desc": "莲花山北麓经典社区，生活及公园配套极佳。",
+    "tags": [
+      "二梯队",
+      "莲花北片区"
+    ],
+    "lat": 22.5562,
+    "lng": 114.0588,
+    "polygon": [
+      [
+        22.5567,
+        114.0582
+      ],
+      [
+        22.5567,
+        114.0594
+      ],
+      [
+        22.5557,
+        114.0594
+      ],
+      [
+        22.5557,
+        114.0582
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "jinglian_c0",
+        "number": 1,
+        "name": "莲花北村（1–36栋）",
+        "shortName": "莲花北村",
+        "color": "#d97706",
+        "address": "福田区莲花北村（对口景莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 景莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.5556,
+        "lng": 114.0583,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jinglian_c1",
+        "number": 2,
+        "name": "吉莲大厦",
+        "shortName": "吉莲大厦",
+        "color": "#d97706",
+        "address": "福田区莲花北村（对口景莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 景莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.556,
+        "lng": 114.0583,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jinglian_c2",
+        "number": 3,
+        "name": "宝莲大厦",
+        "shortName": "宝莲大厦",
+        "color": "#d97706",
+        "address": "福田区莲花北村（对口景莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 景莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.5564,
+        "lng": 114.0583,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jinglian_c3",
+        "number": 4,
+        "name": "莲花北村电话机房宿舍",
+        "shortName": "莲花北村电话机房宿舍",
+        "color": "#d97706",
+        "address": "福田区莲花北村（对口景莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 景莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.5568,
+        "lng": 114.0583,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "xinlian",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "新莲小学",
+    "shortName": "新莲小学",
+    "area": "莲花北村",
+    "group": "莲花北片区",
+    "color": "#ca8a04",
+    "address": "福田区莲花北村东侧",
+    "desc": "与景莲小学相邻，对应莲花北村东侧楼栋。",
+    "tags": [
+      "二梯队",
+      "莲花北片区"
+    ],
+    "lat": 22.5565,
+    "lng": 114.0628,
+    "polygon": [
+      [
+        22.557,
+        114.0622
+      ],
+      [
+        22.557,
+        114.0634
+      ],
+      [
+        22.556,
+        114.0634
+      ],
+      [
+        22.556,
+        114.0622
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "xinlian_c0",
+        "number": 1,
+        "name": "莲花北村（37–75栋）",
+        "shortName": "莲花北村",
+        "color": "#ca8a04",
+        "address": "福田区莲花北村（对口新莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 新莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.5559,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xinlian_c1",
+        "number": 2,
+        "name": "新莲大厦",
+        "shortName": "新莲大厦",
+        "color": "#ca8a04",
+        "address": "福田区莲花北村（对口新莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 新莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.5563,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xinlian_c2",
+        "number": 3,
+        "name": "富莲大厦",
+        "shortName": "富莲大厦",
+        "color": "#ca8a04",
+        "address": "福田区莲花北村（对口新莲小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 新莲小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1994–2000年",
+          "unitMin": 7.5,
+          "unitMax": 9.8,
+          "totalMin": 500,
+          "totalMax": 1050,
+          "totalLabel": "500–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "莲花北村片区参考"
+        },
+        "lat": 22.5567,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "huaxin",
+    "tier": "tier2",
+    "tierLabel": "二梯队",
+    "name": "华新小学",
+    "shortName": "华新小学",
+    "area": "华富/笔架山",
+    "group": "笔架山片区",
+    "color": "#b45309",
+    "address": "福田区梅岗路5号",
+    "desc": "紧邻笔架山公园，覆盖华富北村与山庄社区。",
+    "tags": [
+      "二梯队",
+      "笔架山片区"
+    ],
+    "lat": 22.5578,
+    "lng": 114.0785,
+    "polygon": [
+      [
+        22.5583,
+        114.0779
+      ],
+      [
+        22.5583,
+        114.0791
+      ],
+      [
+        22.5573,
+        114.0791
+      ],
+      [
+        22.5573,
+        114.0779
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "huaxin_c0",
+        "number": 1,
+        "name": "华富北村",
+        "shortName": "华富北村",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.078,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c1",
+        "number": 2,
+        "name": "笔架山庄",
+        "shortName": "笔架山庄",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.078,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c2",
+        "number": 3,
+        "name": "阳明山庄",
+        "shortName": "阳明山庄",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.558,
+        "lng": 114.078,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c3",
+        "number": 4,
+        "name": "依山居",
+        "shortName": "依山居",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5584,
+        "lng": 114.078,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c4",
+        "number": 5,
+        "name": "依岚居",
+        "shortName": "依岚居",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.0785,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c5",
+        "number": 6,
+        "name": "乐山居",
+        "shortName": "乐山居",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.0785,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c6",
+        "number": 7,
+        "name": "静逸居",
+        "shortName": "静逸居",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.558,
+        "lng": 114.0785,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c7",
+        "number": 8,
+        "name": "市二医院宿舍",
+        "shortName": "市二医院宿舍",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5584,
+        "lng": 114.0785,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c8",
+        "number": 9,
+        "name": "梅岗园林公司宿舍",
+        "shortName": "梅岗园林公司宿舍",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.079,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huaxin_c9",
+        "number": 10,
+        "name": "五环新村",
+        "shortName": "五环新村",
+        "color": "#b45309",
+        "address": "福田区华富/笔架山（对口华新小学）",
+        "desc": "公开学区名单收录楼盘（二梯队 · 华新小学）。",
+        "tags": [
+          "二梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1990–2005年",
+          "unitMin": 7.0,
+          "unitMax": 10.2,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "华富/笔架山片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.079,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "hanlin",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "翰林实验学校（小学部）",
+    "shortName": "翰林实验小学部",
+    "area": "梅林/彩田",
+    "group": "福田实验教育集团",
+    "color": "#15803d",
+    "address": "福田区梅东三路4号",
+    "desc": "福田实验教育集团九年一贯制学校，梅林/彩田片区熟知校。",
+    "tags": [
+      "三梯队",
+      "福田实验教育集团"
+    ],
+    "lat": 22.5675,
+    "lng": 114.0628,
+    "polygon": [
+      [
+        22.568,
+        114.0622
+      ],
+      [
+        22.568,
+        114.0634
+      ],
+      [
+        22.567,
+        114.0634
+      ],
+      [
+        22.567,
+        114.0622
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "hanlin_c0",
+        "number": 1,
+        "name": "翰岭院",
+        "shortName": "翰岭院",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5669,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c1",
+        "number": 2,
+        "name": "碧华庭居",
+        "shortName": "碧华庭居",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5673,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c2",
+        "number": 3,
+        "name": "合正园",
+        "shortName": "合正园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5677,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c3",
+        "number": 4,
+        "name": "深华公寓",
+        "shortName": "深华公寓",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5681,
+        "lng": 114.0623,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c4",
+        "number": 5,
+        "name": "长城盛世",
+        "shortName": "长城盛世",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5669,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c5",
+        "number": 6,
+        "name": "翡翠名园",
+        "shortName": "翡翠名园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5673,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c6",
+        "number": 7,
+        "name": "彩天怡色",
+        "shortName": "彩天怡色",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5677,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c7",
+        "number": 8,
+        "name": "彩田村",
+        "shortName": "彩田村",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5681,
+        "lng": 114.0628,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c8",
+        "number": 9,
+        "name": "彩田居",
+        "shortName": "彩田居",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5669,
+        "lng": 114.0633,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c9",
+        "number": 10,
+        "name": "润鹏花园",
+        "shortName": "润鹏花园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5673,
+        "lng": 114.0633,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c10",
+        "number": 11,
+        "name": "民宁园",
+        "shortName": "民宁园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5677,
+        "lng": 114.0633,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c11",
+        "number": 12,
+        "name": "凯伦花园",
+        "shortName": "凯伦花园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5681,
+        "lng": 114.0633,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c12",
+        "number": 13,
+        "name": "先科花园",
+        "shortName": "先科花园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5669,
+        "lng": 114.0638,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c13",
+        "number": 14,
+        "name": "奥仕达花园",
+        "shortName": "奥仕达花园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5673,
+        "lng": 114.0638,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c14",
+        "number": 15,
+        "name": "山月居",
+        "shortName": "山月居",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5677,
+        "lng": 114.0638,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c15",
+        "number": 16,
+        "name": "宏威花园",
+        "shortName": "宏威花园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5681,
+        "lng": 114.0638,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c16",
+        "number": 17,
+        "name": "莲丰花园",
+        "shortName": "莲丰花园",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5669,
+        "lng": 114.0643,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c17",
+        "number": 18,
+        "name": "莲丰雅苑",
+        "shortName": "莲丰雅苑",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5673,
+        "lng": 114.0643,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c18",
+        "number": 19,
+        "name": "青莲公寓",
+        "shortName": "青莲公寓",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5677,
+        "lng": 114.0643,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "hanlin_c19",
+        "number": 20,
+        "name": "岭秀名苑",
+        "shortName": "岭秀名苑",
+        "color": "#15803d",
+        "address": "福田区梅林/彩田（对口翰林实验小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 翰林实验小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2010年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1100,
+          "totalLabel": "420–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "梅林/彩田片区参考"
+        },
+        "lat": 22.5681,
+        "lng": 114.0643,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "caitian",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "彩田学校（小学部）",
+    "shortName": "彩田学校小学部",
+    "area": "彩田村",
+    "group": "彩田九年一贯制",
+    "color": "#16a34a",
+    "address": "福田区彩田村内",
+    "desc": "老牌九年一贯制公办学校，与翰林学校周边相邻。",
+    "tags": [
+      "三梯队",
+      "彩田九年一贯制"
+    ],
+    "lat": 22.5632,
+    "lng": 114.0615,
+    "polygon": [
+      [
+        22.5637,
+        114.0609
+      ],
+      [
+        22.5637,
+        114.0621
+      ],
+      [
+        22.5627,
+        114.0621
+      ],
+      [
+        22.5627,
+        114.0609
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "caitian_c0",
+        "number": 1,
+        "name": "彩田村",
+        "shortName": "彩田村",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5626,
+        "lng": 114.061,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c1",
+        "number": 2,
+        "name": "彩田居",
+        "shortName": "彩田居",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.563,
+        "lng": 114.061,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c2",
+        "number": 3,
+        "name": "润鹏花园",
+        "shortName": "润鹏花园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5634,
+        "lng": 114.061,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c3",
+        "number": 4,
+        "name": "民宁园",
+        "shortName": "民宁园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5638,
+        "lng": 114.061,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c4",
+        "number": 5,
+        "name": "长城盛世",
+        "shortName": "长城盛世",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5626,
+        "lng": 114.0615,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c5",
+        "number": 6,
+        "name": "翡翠名园",
+        "shortName": "翡翠名园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.563,
+        "lng": 114.0615,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c6",
+        "number": 7,
+        "name": "彩天怡色",
+        "shortName": "彩天怡色",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5634,
+        "lng": 114.0615,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c7",
+        "number": 8,
+        "name": "碧华庭居",
+        "shortName": "碧华庭居",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5638,
+        "lng": 114.0615,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c8",
+        "number": 9,
+        "name": "合正园",
+        "shortName": "合正园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5626,
+        "lng": 114.062,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c9",
+        "number": 10,
+        "name": "深华公寓",
+        "shortName": "深华公寓",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.563,
+        "lng": 114.062,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c10",
+        "number": 11,
+        "name": "雨田村",
+        "shortName": "雨田村",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5634,
+        "lng": 114.062,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c11",
+        "number": 12,
+        "name": "莲丰花园",
+        "shortName": "莲丰花园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5638,
+        "lng": 114.062,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c12",
+        "number": 13,
+        "name": "莲丰雅苑",
+        "shortName": "莲丰雅苑",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5626,
+        "lng": 114.0625,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c13",
+        "number": 14,
+        "name": "青莲公寓",
+        "shortName": "青莲公寓",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.563,
+        "lng": 114.0625,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c14",
+        "number": 15,
+        "name": "岭秀名苑",
+        "shortName": "岭秀名苑",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5634,
+        "lng": 114.0625,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c15",
+        "number": 16,
+        "name": "宏威花园",
+        "shortName": "宏威花园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5638,
+        "lng": 114.0625,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c16",
+        "number": 17,
+        "name": "山月居",
+        "shortName": "山月居",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5626,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c17",
+        "number": 18,
+        "name": "奥仕达花园",
+        "shortName": "奥仕达花园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.563,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c18",
+        "number": 19,
+        "name": "先科花园",
+        "shortName": "先科花园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5634,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "caitian_c19",
+        "number": 20,
+        "name": "凯伦花园",
+        "shortName": "凯伦花园",
+        "color": "#16a34a",
+        "address": "福田区彩田村（对口彩田学校小学部）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 彩田学校小学部）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 8.8,
+          "totalMin": 420,
+          "totalMax": 1050,
+          "totalLabel": "420–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "彩田村片区参考"
+        },
+        "lat": 22.5638,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "meishan",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "梅山小学",
+    "shortName": "梅山小学",
+    "area": "下梅林",
+    "group": "梅林片区",
+    "color": "#059669",
+    "address": "福田区梅山街3号",
+    "desc": "下梅林成熟片区公办小学，对应梅山中学。",
+    "tags": [
+      "三梯队",
+      "梅林片区"
+    ],
+    "lat": 22.5665,
+    "lng": 114.0415,
+    "polygon": [
+      [
+        22.567,
+        114.0409
+      ],
+      [
+        22.567,
+        114.0421
+      ],
+      [
+        22.566,
+        114.0421
+      ],
+      [
+        22.566,
+        114.0409
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "meishan_c0",
+        "number": 1,
+        "name": "下梅林村",
+        "shortName": "下梅林村",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5659,
+        "lng": 114.041,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c1",
+        "number": 2,
+        "name": "梅山苑（一/二期）",
+        "shortName": "梅山苑",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5663,
+        "lng": 114.041,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c2",
+        "number": 3,
+        "name": "林海山庄",
+        "shortName": "林海山庄",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5667,
+        "lng": 114.041,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c3",
+        "number": 4,
+        "name": "锦林新居",
+        "shortName": "锦林新居",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5671,
+        "lng": 114.041,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c4",
+        "number": 5,
+        "name": "尚书苑",
+        "shortName": "尚书苑",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5659,
+        "lng": 114.0415,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c5",
+        "number": 6,
+        "name": "高达苑",
+        "shortName": "高达苑",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5663,
+        "lng": 114.0415,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c6",
+        "number": 7,
+        "name": "鸿达苑",
+        "shortName": "鸿达苑",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5667,
+        "lng": 114.0415,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c7",
+        "number": 8,
+        "name": "碧云天",
+        "shortName": "碧云天",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5671,
+        "lng": 114.0415,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c8",
+        "number": 9,
+        "name": "通业花园",
+        "shortName": "通业花园",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5659,
+        "lng": 114.042,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meishan_c9",
+        "number": 10,
+        "name": "颂德国际",
+        "shortName": "颂德国际",
+        "color": "#059669",
+        "address": "福田区下梅林（对口梅山小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅山小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2012年",
+          "unitMin": 5.5,
+          "unitMax": 8.2,
+          "totalMin": 350,
+          "totalMax": 950,
+          "totalLabel": "350–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5663,
+        "lng": 114.042,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "meilin",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "梅林小学",
+    "shortName": "梅林小学",
+    "area": "下梅林",
+    "group": "梅林片区",
+    "color": "#10b981",
+    "address": "福田区梅星路8号",
+    "desc": "位于梅林二村内，部分片区与梅香/梅园试点分享学区。",
+    "tags": [
+      "三梯队",
+      "梅林片区"
+    ],
+    "lat": 22.5678,
+    "lng": 114.0495,
+    "polygon": [
+      [
+        22.5683,
+        114.0489
+      ],
+      [
+        22.5683,
+        114.0501
+      ],
+      [
+        22.5673,
+        114.0501
+      ],
+      [
+        22.5673,
+        114.0489
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "meilin_c0",
+        "number": 1,
+        "name": "梅林二村",
+        "shortName": "梅林二村",
+        "color": "#10b981",
+        "address": "福田区下梅林（对口梅林小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅林小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1995–2006年",
+          "unitMin": 5.8,
+          "unitMax": 8.5,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5672,
+        "lng": 114.049,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meilin_c1",
+        "number": 2,
+        "name": "梅林片区分享学区住宅",
+        "shortName": "梅林片区分享学区住宅",
+        "color": "#10b981",
+        "address": "福田区下梅林（对口梅林小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅林小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1995–2006年",
+          "unitMin": 5.8,
+          "unitMax": 8.5,
+          "totalMin": 380,
+          "totalMax": 980,
+          "totalLabel": "380–980万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下梅林片区参考"
+        },
+        "lat": 22.5676,
+        "lng": 114.049,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "meihua",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "梅华小学",
+    "shortName": "梅华小学",
+    "area": "上梅林",
+    "group": "梅林片区",
+    "color": "#0d9488",
+    "address": "福田区凯丰路北",
+    "desc": "上梅林核心生活圈，与梅丽小学等实行分享学区。",
+    "tags": [
+      "三梯队",
+      "梅林片区"
+    ],
+    "lat": 22.5702,
+    "lng": 114.0602,
+    "polygon": [
+      [
+        22.5707,
+        114.0596
+      ],
+      [
+        22.5707,
+        114.0608
+      ],
+      [
+        22.5697,
+        114.0608
+      ],
+      [
+        22.5697,
+        114.0596
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "meihua_c0",
+        "number": 1,
+        "name": "凯丰路北住宅小区",
+        "shortName": "凯丰路北住宅小区",
+        "color": "#0d9488",
+        "address": "福田区上梅林（对口梅华小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅华小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2010年",
+          "unitMin": 5.8,
+          "unitMax": 8.5,
+          "totalMin": 360,
+          "totalMax": 950,
+          "totalLabel": "360–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "上梅林片区参考"
+        },
+        "lat": 22.5696,
+        "lng": 114.0597,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meihua_c1",
+        "number": 2,
+        "name": "上梅林分享学区片区",
+        "shortName": "上梅林分享学区片区",
+        "color": "#0d9488",
+        "address": "福田区上梅林（对口梅华小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅华小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2010年",
+          "unitMin": 5.8,
+          "unitMax": 8.5,
+          "totalMin": 360,
+          "totalMax": 950,
+          "totalLabel": "360–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "上梅林片区参考"
+        },
+        "lat": 22.57,
+        "lng": 114.0597,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "meili",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "梅丽小学",
+    "shortName": "梅丽小学",
+    "area": "上梅林",
+    "group": "梅林片区",
+    "color": "#047857",
+    "address": "福田区中康路黄祠巷85号",
+    "desc": "紧邻上梅林地铁与卓悦汇商圈，与梅华小学分享学区。",
+    "tags": [
+      "三梯队",
+      "梅林片区"
+    ],
+    "lat": 22.5695,
+    "lng": 114.0558,
+    "polygon": [
+      [
+        22.57,
+        114.0552
+      ],
+      [
+        22.57,
+        114.0564
+      ],
+      [
+        22.569,
+        114.0564
+      ],
+      [
+        22.569,
+        114.0552
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "meili_c0",
+        "number": 1,
+        "name": "中康路/梅丽路周边小区",
+        "shortName": "中康路/梅丽路周边小区",
+        "color": "#047857",
+        "address": "福田区上梅林（对口梅丽小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅丽小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2010年",
+          "unitMin": 5.8,
+          "unitMax": 8.5,
+          "totalMin": 360,
+          "totalMax": 950,
+          "totalLabel": "360–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "上梅林片区参考"
+        },
+        "lat": 22.5689,
+        "lng": 114.0553,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "meili_c1",
+        "number": 2,
+        "name": "上梅林分享学区片区",
+        "shortName": "上梅林分享学区片区",
+        "color": "#047857",
+        "address": "福田区上梅林（对口梅丽小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 梅丽小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2001,
+          "yearLabel": "1995–2010年",
+          "unitMin": 5.8,
+          "unitMax": 8.5,
+          "totalMin": 360,
+          "totalMax": 950,
+          "totalLabel": "360–950万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "上梅林片区参考"
+        },
+        "lat": 22.5693,
+        "lng": 114.0553,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "jingpeng",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "景鹏小学",
+    "shortName": "景鹏小学",
+    "area": "景田南",
+    "group": "景田南共享学区",
+    "color": "#0f766e",
+    "address": "福田区景田南二街8号",
+    "desc": "与荔园外国语小学（景田）在景田南片区实行共享学区。",
+    "tags": [
+      "三梯队",
+      "景田南共享学区"
+    ],
+    "lat": 22.5512,
+    "lng": 114.0392,
+    "polygon": [
+      [
+        22.5517,
+        114.0386
+      ],
+      [
+        22.5517,
+        114.0398
+      ],
+      [
+        22.5507,
+        114.0398
+      ],
+      [
+        22.5507,
+        114.0386
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "jingpeng_c0",
+        "number": 1,
+        "name": "香蜜三村",
+        "shortName": "香蜜三村",
+        "color": "#0f766e",
+        "address": "福田区景田南（对口景鹏小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景鹏小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2006年",
+          "unitMin": 7.0,
+          "unitMax": 9.5,
+          "totalMin": 480,
+          "totalMax": 1150,
+          "totalLabel": "480–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田南片区参考"
+        },
+        "lat": 22.5506,
+        "lng": 114.0387,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingpeng_c1",
+        "number": 2,
+        "name": "景鹏综合楼",
+        "shortName": "景鹏综合楼",
+        "color": "#0f766e",
+        "address": "福田区景田南（对口景鹏小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景鹏小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2006年",
+          "unitMin": 7.0,
+          "unitMax": 9.5,
+          "totalMin": 480,
+          "totalMax": 1150,
+          "totalLabel": "480–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田南片区参考"
+        },
+        "lat": 22.551,
+        "lng": 114.0387,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingpeng_c2",
+        "number": 3,
+        "name": "景田南共享片区住宅",
+        "shortName": "景田南共享片区住宅",
+        "color": "#0f766e",
+        "address": "福田区景田南（对口景鹏小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景鹏小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1996–2006年",
+          "unitMin": 7.0,
+          "unitMax": 9.5,
+          "totalMin": 480,
+          "totalMax": 1150,
+          "totalLabel": "480–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田南片区参考"
+        },
+        "lat": 22.5514,
+        "lng": 114.0387,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "jingxiu_t3",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "景秀小学",
+    "shortName": "景秀小学",
+    "area": "景田北",
+    "group": "福外教育集团",
+    "color": "#14b8a6",
+    "address": "福田区景田北一街28号",
+    "desc": "原景秀小学（纳入福外集团），周边成熟社区密集。",
+    "tags": [
+      "三梯队",
+      "福外教育集团"
+    ],
+    "lat": 22.5578,
+    "lng": 114.0318,
+    "polygon": [
+      [
+        22.5583,
+        114.0312
+      ],
+      [
+        22.5583,
+        114.0324
+      ],
+      [
+        22.5573,
+        114.0324
+      ],
+      [
+        22.5573,
+        114.0312
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "jingxiu_t3_c0",
+        "number": 1,
+        "name": "俊景豪园",
+        "shortName": "俊景豪园",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.0313,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c1",
+        "number": 2,
+        "name": "香景大厦",
+        "shortName": "香景大厦",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.0313,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c2",
+        "number": 3,
+        "name": "赛格景苑",
+        "shortName": "赛格景苑",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.558,
+        "lng": 114.0313,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c3",
+        "number": 4,
+        "name": "宏浩花园",
+        "shortName": "宏浩花园",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5584,
+        "lng": 114.0313,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c4",
+        "number": 5,
+        "name": "康欣园",
+        "shortName": "康欣园",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.0318,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c5",
+        "number": 6,
+        "name": "翔名苑",
+        "shortName": "翔名苑",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.0318,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c6",
+        "number": 7,
+        "name": "景蜜村",
+        "shortName": "景蜜村",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.558,
+        "lng": 114.0318,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c7",
+        "number": 8,
+        "name": "景雅居",
+        "shortName": "景雅居",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5584,
+        "lng": 114.0318,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c8",
+        "number": 9,
+        "name": "天健时尚新天地",
+        "shortName": "天健时尚新天地",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.0323,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c9",
+        "number": 10,
+        "name": "布尾村（1–67栋）",
+        "shortName": "布尾村",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.0323,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c10",
+        "number": 11,
+        "name": "景新花园",
+        "shortName": "景新花园",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.558,
+        "lng": 114.0323,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c11",
+        "number": 12,
+        "name": "景林花园",
+        "shortName": "景林花园",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5584,
+        "lng": 114.0323,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c12",
+        "number": 13,
+        "name": "天一名居",
+        "shortName": "天一名居",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.0328,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c13",
+        "number": 14,
+        "name": "景鹏大厦",
+        "shortName": "景鹏大厦",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.0328,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c14",
+        "number": 15,
+        "name": "金色家园",
+        "shortName": "金色家园",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.558,
+        "lng": 114.0328,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c15",
+        "number": 16,
+        "name": "茗香苑",
+        "shortName": "茗香苑",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5584,
+        "lng": 114.0328,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c16",
+        "number": 17,
+        "name": "景茗苑",
+        "shortName": "景茗苑",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5572,
+        "lng": 114.0333,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "jingxiu_t3_c17",
+        "number": 18,
+        "name": "景诚园综合楼",
+        "shortName": "景诚园综合楼",
+        "color": "#14b8a6",
+        "address": "福田区景田北（对口景秀小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 景秀小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.2,
+          "unitMax": 9.8,
+          "totalMin": 480,
+          "totalMax": 1250,
+          "totalLabel": "480–1,250万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "景田北片区参考"
+        },
+        "lat": 22.5576,
+        "lng": 114.0333,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "yiqiang",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "益强小学",
+    "shortName": "益强小学",
+    "area": "石厦北",
+    "group": "石厦片区",
+    "color": "#15803d",
+    "address": "福田区石厦北片区",
+    "desc": "临近石厦学校与红岭中学石厦初中部，品质商品房较多。",
+    "tags": [
+      "三梯队",
+      "石厦片区"
+    ],
+    "lat": 22.5238,
+    "lng": 114.0545,
+    "polygon": [
+      [
+        22.5243,
+        114.0539
+      ],
+      [
+        22.5243,
+        114.0551
+      ],
+      [
+        22.5233,
+        114.0551
+      ],
+      [
+        22.5233,
+        114.0539
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "yiqiang_c0",
+        "number": 1,
+        "name": "皇庭世纪",
+        "shortName": "皇庭世纪",
+        "color": "#15803d",
+        "address": "福田区石厦北（对口益强小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 益强小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2012年",
+          "unitMin": 6.8,
+          "unitMax": 9.2,
+          "totalMin": 520,
+          "totalMax": 1200,
+          "totalLabel": "520–1,200万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "石厦北片区参考"
+        },
+        "lat": 22.5232,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yiqiang_c1",
+        "number": 2,
+        "name": "新天石厦铭苑",
+        "shortName": "新天石厦铭苑",
+        "color": "#15803d",
+        "address": "福田区石厦北（对口益强小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 益强小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2012年",
+          "unitMin": 6.8,
+          "unitMax": 9.2,
+          "totalMin": 520,
+          "totalMax": 1200,
+          "totalLabel": "520–1,200万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "石厦北片区参考"
+        },
+        "lat": 22.5236,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "yiqiang_c2",
+        "number": 3,
+        "name": "石厦北周边住宅",
+        "shortName": "石厦北周边住宅",
+        "color": "#15803d",
+        "address": "福田区石厦北（对口益强小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 益强小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2000–2012年",
+          "unitMin": 6.8,
+          "unitMax": 9.2,
+          "totalMin": 520,
+          "totalMax": 1200,
+          "totalLabel": "520–1,200万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "石厦北片区参考"
+        },
+        "lat": 22.524,
+        "lng": 114.054,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "fuxin",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "福新小学",
+    "shortName": "福新小学",
+    "area": "福田中心区",
+    "group": "CBD片区",
+    "color": "#16a34a",
+    "address": "福田区福华三路与中心一路交汇处",
+    "desc": "地处福田CBD核心区，涵盖星河国际、中海华庭等标杆盘。",
+    "tags": [
+      "三梯队",
+      "CBD片区"
+    ],
+    "lat": 22.5335,
+    "lng": 114.0565,
+    "polygon": [
+      [
+        22.534,
+        114.0559
+      ],
+      [
+        22.534,
+        114.0571
+      ],
+      [
+        22.533,
+        114.0571
+      ],
+      [
+        22.533,
+        114.0559
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "fuxin_c0",
+        "number": 1,
+        "name": "星河国际",
+        "shortName": "星河国际",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5329,
+        "lng": 114.056,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c1",
+        "number": 2,
+        "name": "中海华庭",
+        "shortName": "中海华庭",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5333,
+        "lng": 114.056,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c2",
+        "number": 3,
+        "name": "城中雅苑",
+        "shortName": "城中雅苑",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5337,
+        "lng": 114.056,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c3",
+        "number": 4,
+        "name": "都市花园",
+        "shortName": "都市花园",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5341,
+        "lng": 114.056,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c4",
+        "number": 5,
+        "name": "东山小区",
+        "shortName": "东山小区",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5329,
+        "lng": 114.0565,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c5",
+        "number": 6,
+        "name": "发展兴苑",
+        "shortName": "发展兴苑",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5333,
+        "lng": 114.0565,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c6",
+        "number": 7,
+        "name": "揽翠阁",
+        "shortName": "揽翠阁",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5337,
+        "lng": 114.0565,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c7",
+        "number": 8,
+        "name": "新光活力小区",
+        "shortName": "新光活力小区",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5341,
+        "lng": 114.0565,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c8",
+        "number": 9,
+        "name": "天安高尔夫花园",
+        "shortName": "天安高尔夫花园",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5329,
+        "lng": 114.057,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c9",
+        "number": 10,
+        "name": "华海小区",
+        "shortName": "华海小区",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5333,
+        "lng": 114.057,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c10",
+        "number": 11,
+        "name": "福宇轩",
+        "shortName": "福宇轩",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5337,
+        "lng": 114.057,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c11",
+        "number": 12,
+        "name": "国都高尔夫花园",
+        "shortName": "国都高尔夫花园",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5341,
+        "lng": 114.057,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c12",
+        "number": 13,
+        "name": "君临天下",
+        "shortName": "君临天下",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5329,
+        "lng": 114.0575,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "fuxin_c13",
+        "number": 14,
+        "name": "嘉洲华苑",
+        "shortName": "嘉洲华苑",
+        "color": "#16a34a",
+        "address": "福田区福田中心区（对口福新小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福新小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2012年",
+          "unitMin": 8.0,
+          "unitMax": 12.0,
+          "totalMin": 580,
+          "totalMax": 1850,
+          "totalLabel": "580–1,850万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田中心区片区参考"
+        },
+        "lat": 22.5333,
+        "lng": 114.0575,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "funan",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "福南小学",
+    "shortName": "福南小学",
+    "area": "福田南",
+    "group": "福田南共享学区",
+    "color": "#059669",
+    "address": "福田区福星路附近",
+    "desc": "与福田小学、第二实验学校小学部实行福田南共享学区。",
+    "tags": [
+      "三梯队",
+      "福田南共享学区"
+    ],
+    "lat": 22.5345,
+    "lng": 114.0815,
+    "polygon": [
+      [
+        22.535,
+        114.0809
+      ],
+      [
+        22.535,
+        114.0821
+      ],
+      [
+        22.534,
+        114.0821
+      ],
+      [
+        22.534,
+        114.0809
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "funan_c0",
+        "number": 1,
+        "name": "福南小学综合楼",
+        "shortName": "福南小学综合楼",
+        "color": "#059669",
+        "address": "福田区福田南（对口福南小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福南小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2004年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 750,
+          "totalLabel": "320–750万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5339,
+        "lng": 114.081,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "funan_c1",
+        "number": 2,
+        "name": "福田村（大门坊/牛巷坊/西头坊/岗边坊）",
+        "shortName": "福田村",
+        "color": "#059669",
+        "address": "福田区福田南（对口福南小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福南小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2004年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 750,
+          "totalLabel": "320–750万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5343,
+        "lng": 114.081,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "funan_c2",
+        "number": 3,
+        "name": "福星路赤尾坊",
+        "shortName": "福星路赤尾坊",
+        "color": "#059669",
+        "address": "福田区福田南（对口福南小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福南小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2004年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 750,
+          "totalLabel": "320–750万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5347,
+        "lng": 114.081,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "funan_c3",
+        "number": 4,
+        "name": "环庆大厦",
+        "shortName": "环庆大厦",
+        "color": "#059669",
+        "address": "福田区福田南（对口福南小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福南小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2004年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 750,
+          "totalLabel": "320–750万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5351,
+        "lng": 114.081,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "funan_c4",
+        "number": 5,
+        "name": "福群楼（1–13座）",
+        "shortName": "福群楼",
+        "color": "#059669",
+        "address": "福田区福田南（对口福南小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福南小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2004年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 750,
+          "totalLabel": "320–750万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5339,
+        "lng": 114.0815,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "shangbu",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "上步小学",
+    "shortName": "上步小学",
+    "area": "南园/上步",
+    "group": "南园片区",
+    "color": "#10b981",
+    "address": "福田区南园街道巴登村",
+    "desc": "南园/东园路成熟生活片区，交通便利、门槛亲民。",
+    "tags": [
+      "三梯队",
+      "南园片区"
+    ],
+    "lat": 22.5362,
+    "lng": 114.0958,
+    "polygon": [
+      [
+        22.5367,
+        114.0952
+      ],
+      [
+        22.5367,
+        114.0964
+      ],
+      [
+        22.5357,
+        114.0964
+      ],
+      [
+        22.5357,
+        114.0952
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "shangbu_c0",
+        "number": 1,
+        "name": "巴登村",
+        "shortName": "巴登村",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5356,
+        "lng": 114.0953,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c1",
+        "number": 2,
+        "name": "向东围东",
+        "shortName": "向东围东",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.536,
+        "lng": 114.0953,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c2",
+        "number": 3,
+        "name": "东园新村",
+        "shortName": "东园新村",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5364,
+        "lng": 114.0953,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c3",
+        "number": 4,
+        "name": "埔尾村",
+        "shortName": "埔尾村",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5368,
+        "lng": 114.0953,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c4",
+        "number": 5,
+        "name": "红岭大厦",
+        "shortName": "红岭大厦",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5356,
+        "lng": 114.0958,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c5",
+        "number": 6,
+        "name": "台湾花园",
+        "shortName": "台湾花园",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.536,
+        "lng": 114.0958,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c6",
+        "number": 7,
+        "name": "滨江新村",
+        "shortName": "滨江新村",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5364,
+        "lng": 114.0958,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c7",
+        "number": 8,
+        "name": "富豪花园",
+        "shortName": "富豪花园",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5368,
+        "lng": 114.0958,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c8",
+        "number": 9,
+        "name": "佳兆业中心",
+        "shortName": "佳兆业中心",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5356,
+        "lng": 114.0963,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c9",
+        "number": 10,
+        "name": "国企大厦",
+        "shortName": "国企大厦",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.536,
+        "lng": 114.0963,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c10",
+        "number": 11,
+        "name": "中信广场",
+        "shortName": "中信广场",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5364,
+        "lng": 114.0963,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c11",
+        "number": 12,
+        "name": "明苑大厦",
+        "shortName": "明苑大厦",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5368,
+        "lng": 114.0963,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c12",
+        "number": 13,
+        "name": "红岭南苑",
+        "shortName": "红岭南苑",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5356,
+        "lng": 114.0968,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c13",
+        "number": 14,
+        "name": "万德居",
+        "shortName": "万德居",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.536,
+        "lng": 114.0968,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shangbu_c14",
+        "number": 15,
+        "name": "御河堤花园",
+        "shortName": "御河堤花园",
+        "color": "#10b981",
+        "address": "福田区南园/上步（对口上步小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 上步小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2008年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 820,
+          "totalLabel": "320–820万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/上步片区参考"
+        },
+        "lat": 22.5364,
+        "lng": 114.0968,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "futian_xx",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "福田小学",
+    "shortName": "福田小学",
+    "area": "福田南",
+    "group": "福田中学教育集团",
+    "color": "#0d9488",
+    "address": "福田区福田南",
+    "desc": "历史悠久，与福南小学、第二实验学校小学部共享学区。",
+    "tags": [
+      "三梯队",
+      "福田中学教育集团"
+    ],
+    "lat": 22.5332,
+    "lng": 114.0842,
+    "polygon": [
+      [
+        22.5337,
+        114.0836
+      ],
+      [
+        22.5337,
+        114.0848
+      ],
+      [
+        22.5327,
+        114.0848
+      ],
+      [
+        22.5327,
+        114.0836
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "futian_xx_c0",
+        "number": 1,
+        "name": "彩云居",
+        "shortName": "彩云居",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5326,
+        "lng": 114.0837,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c1",
+        "number": 2,
+        "name": "祠堂坊",
+        "shortName": "祠堂坊",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.533,
+        "lng": 114.0837,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c2",
+        "number": 3,
+        "name": "福安街",
+        "shortName": "福安街",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5334,
+        "lng": 114.0837,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c3",
+        "number": 4,
+        "name": "漾福居",
+        "shortName": "漾福居",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5338,
+        "lng": 114.0837,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c4",
+        "number": 5,
+        "name": "聚福楼",
+        "shortName": "聚福楼",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5326,
+        "lng": 114.0842,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c5",
+        "number": 6,
+        "name": "文化楼",
+        "shortName": "文化楼",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.533,
+        "lng": 114.0842,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c6",
+        "number": 7,
+        "name": "鸿图大厦",
+        "shortName": "鸿图大厦",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5334,
+        "lng": 114.0842,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c7",
+        "number": 8,
+        "name": "京海花园",
+        "shortName": "京海花园",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5338,
+        "lng": 114.0842,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c8",
+        "number": 9,
+        "name": "庆福园",
+        "shortName": "庆福园",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5326,
+        "lng": 114.0847,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c9",
+        "number": 10,
+        "name": "福星路教育新苑",
+        "shortName": "福星路教育新苑",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.533,
+        "lng": 114.0847,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c10",
+        "number": 11,
+        "name": "城市春天",
+        "shortName": "城市春天",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5334,
+        "lng": 114.0847,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c11",
+        "number": 12,
+        "name": "福学楼",
+        "shortName": "福学楼",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5338,
+        "lng": 114.0847,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c12",
+        "number": 13,
+        "name": "福星大厦",
+        "shortName": "福星大厦",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5326,
+        "lng": 114.0852,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c13",
+        "number": 14,
+        "name": "边防大厦",
+        "shortName": "边防大厦",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.533,
+        "lng": 114.0852,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c14",
+        "number": 15,
+        "name": "建行宿舍",
+        "shortName": "建行宿舍",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5334,
+        "lng": 114.0852,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c15",
+        "number": 16,
+        "name": "武警大院",
+        "shortName": "武警大院",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5338,
+        "lng": 114.0852,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "futian_xx_c16",
+        "number": 17,
+        "name": "福侨大厦",
+        "shortName": "福侨大厦",
+        "color": "#0d9488",
+        "address": "福田区福田南（对口福田小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 福田小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 8.0,
+          "totalMin": 320,
+          "totalMax": 800,
+          "totalLabel": "320–800万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "福田南片区参考"
+        },
+        "lat": 22.5326,
+        "lng": 114.0857,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "shuiwei",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "水围小学",
+    "shortName": "水围小学",
+    "area": "水围/福民",
+    "group": "荔园外国语教育集团",
+    "color": "#047857",
+    "address": "福田区水围片区",
+    "desc": "已纳入荔园外国语教育集团（水围校区），口岸交通方便。",
+    "tags": [
+      "三梯队",
+      "荔园外国语教育集团"
+    ],
+    "lat": 22.5182,
+    "lng": 114.0572,
+    "polygon": [
+      [
+        22.5187,
+        114.0566
+      ],
+      [
+        22.5187,
+        114.0578
+      ],
+      [
+        22.5177,
+        114.0578
+      ],
+      [
+        22.5177,
+        114.0566
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "shuiwei_c0",
+        "number": 1,
+        "name": "水围村",
+        "shortName": "水围村",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5176,
+        "lng": 114.0567,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c1",
+        "number": 2,
+        "name": "金怡华庭",
+        "shortName": "金怡华庭",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.518,
+        "lng": 114.0567,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c2",
+        "number": 3,
+        "name": "时代星居",
+        "shortName": "时代星居",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5184,
+        "lng": 114.0567,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c3",
+        "number": 4,
+        "name": "福民佳园",
+        "shortName": "福民佳园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5188,
+        "lng": 114.0567,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c4",
+        "number": 5,
+        "name": "福雅园",
+        "shortName": "福雅园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5176,
+        "lng": 114.0572,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c5",
+        "number": 6,
+        "name": "萱嘉华庭",
+        "shortName": "萱嘉华庭",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.518,
+        "lng": 114.0572,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c6",
+        "number": 7,
+        "name": "福涛东园",
+        "shortName": "福涛东园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5184,
+        "lng": 114.0572,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c7",
+        "number": 8,
+        "name": "绿茵阁",
+        "shortName": "绿茵阁",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5188,
+        "lng": 114.0572,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c8",
+        "number": 9,
+        "name": "金港豪庭",
+        "shortName": "金港豪庭",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5176,
+        "lng": 114.0577,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c9",
+        "number": 10,
+        "name": "晨晖家园",
+        "shortName": "晨晖家园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.518,
+        "lng": 114.0577,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c10",
+        "number": 11,
+        "name": "水围新家园",
+        "shortName": "水围新家园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5184,
+        "lng": 114.0577,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c11",
+        "number": 12,
+        "name": "御庭园",
+        "shortName": "御庭园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5188,
+        "lng": 114.0577,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c12",
+        "number": 13,
+        "name": "福昇楼",
+        "shortName": "福昇楼",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5176,
+        "lng": 114.0582,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c13",
+        "number": 14,
+        "name": "嘉意台",
+        "shortName": "嘉意台",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.518,
+        "lng": 114.0582,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c14",
+        "number": 15,
+        "name": "银庄大厦",
+        "shortName": "银庄大厦",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5184,
+        "lng": 114.0582,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c15",
+        "number": 16,
+        "name": "高发城驰",
+        "shortName": "高发城驰",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5188,
+        "lng": 114.0582,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c16",
+        "number": 17,
+        "name": "龙轩豪庭",
+        "shortName": "龙轩豪庭",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5176,
+        "lng": 114.0587,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c17",
+        "number": 18,
+        "name": "华嵘榕公馆",
+        "shortName": "华嵘榕公馆",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.518,
+        "lng": 114.0587,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c18",
+        "number": 19,
+        "name": "云顶翠峰",
+        "shortName": "云顶翠峰",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5184,
+        "lng": 114.0587,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c19",
+        "number": 20,
+        "name": "共和世家",
+        "shortName": "共和世家",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5188,
+        "lng": 114.0587,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "shuiwei_c20",
+        "number": 21,
+        "name": "皇庭彩园",
+        "shortName": "皇庭彩园",
+        "color": "#047857",
+        "address": "福田区水围/福民（对口水围小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 水围小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.0,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1050,
+          "totalLabel": "380–1,050万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "水围/福民片区参考"
+        },
+        "lat": 22.5176,
+        "lng": 114.0592,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "huanggang",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "皇岗小学",
+    "shortName": "皇岗小学",
+    "area": "皇岗/口岸",
+    "group": "福田实验教育集团",
+    "color": "#0f766e",
+    "address": "福田区皇岗村片区",
+    "desc": "已纳入福田实验教育集团，覆盖皇岗及渔农村大片社区。",
+    "tags": [
+      "三梯队",
+      "福田实验教育集团"
+    ],
+    "lat": 22.5218,
+    "lng": 114.0635,
+    "polygon": [
+      [
+        22.5223,
+        114.0629
+      ],
+      [
+        22.5223,
+        114.0641
+      ],
+      [
+        22.5213,
+        114.0641
+      ],
+      [
+        22.5213,
+        114.0629
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "huanggang_c0",
+        "number": 1,
+        "name": "皇岗村（上围/下围/吉龙）",
+        "shortName": "皇岗村",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5212,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c1",
+        "number": 2,
+        "name": "皇岗新村（一/二期）",
+        "shortName": "皇岗新村",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5216,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c2",
+        "number": 3,
+        "name": "皇都花园",
+        "shortName": "皇都花园",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.522,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c3",
+        "number": 4,
+        "name": "皇庭世纪",
+        "shortName": "皇庭世纪",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5224,
+        "lng": 114.063,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c4",
+        "number": 5,
+        "name": "东方雅苑",
+        "shortName": "东方雅苑",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5212,
+        "lng": 114.0635,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c5",
+        "number": 6,
+        "name": "国皇大厦",
+        "shortName": "国皇大厦",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5216,
+        "lng": 114.0635,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c6",
+        "number": 7,
+        "name": "渔农村",
+        "shortName": "渔农村",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.522,
+        "lng": 114.0635,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c7",
+        "number": 8,
+        "name": "天泽花园",
+        "shortName": "天泽花园",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5224,
+        "lng": 114.0635,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c8",
+        "number": 9,
+        "name": "海悦华城",
+        "shortName": "海悦华城",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5212,
+        "lng": 114.064,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c9",
+        "number": 10,
+        "name": "裕亨花园",
+        "shortName": "裕亨花园",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5216,
+        "lng": 114.064,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c10",
+        "number": 11,
+        "name": "港田花园",
+        "shortName": "港田花园",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.522,
+        "lng": 114.064,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c11",
+        "number": 12,
+        "name": "金地名津",
+        "shortName": "金地名津",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5224,
+        "lng": 114.064,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c12",
+        "number": 13,
+        "name": "港城华庭",
+        "shortName": "港城华庭",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5212,
+        "lng": 114.0645,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c13",
+        "number": 14,
+        "name": "云顶翠峰",
+        "shortName": "云顶翠峰",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5216,
+        "lng": 114.0645,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c14",
+        "number": 15,
+        "name": "共和世家",
+        "shortName": "共和世家",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.522,
+        "lng": 114.0645,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c15",
+        "number": 16,
+        "name": "皇庭彩园",
+        "shortName": "皇庭彩园",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5224,
+        "lng": 114.0645,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c16",
+        "number": 17,
+        "name": "高发城驰",
+        "shortName": "高发城驰",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5212,
+        "lng": 114.065,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "huanggang_c17",
+        "number": 18,
+        "name": "皇都广场",
+        "shortName": "皇都广场",
+        "color": "#0f766e",
+        "address": "福田区皇岗/口岸（对口皇岗小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 皇岗小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2012年",
+          "unitMin": 6.0,
+          "unitMax": 9.0,
+          "totalMin": 380,
+          "totalMax": 1100,
+          "totalLabel": "380–1,100万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "皇岗/口岸片区参考"
+        },
+        "lat": 22.5216,
+        "lng": 114.065,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "nanyuan",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "南园小学",
+    "shortName": "南园小学",
+    "area": "南园/华强南",
+    "group": "南园片区",
+    "color": "#14b8a6",
+    "address": "福田区南园路片区",
+    "desc": "华强南/南园成熟居住片区，多地铁直达。",
+    "tags": [
+      "三梯队",
+      "南园片区"
+    ],
+    "lat": 22.5368,
+    "lng": 114.0885,
+    "polygon": [
+      [
+        22.5373,
+        114.0879
+      ],
+      [
+        22.5373,
+        114.0891
+      ],
+      [
+        22.5363,
+        114.0891
+      ],
+      [
+        22.5363,
+        114.0879
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "nanyuan_c0",
+        "number": 1,
+        "name": "南园新村",
+        "shortName": "南园新村",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5362,
+        "lng": 114.088,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c1",
+        "number": 2,
+        "name": "爱华大院",
+        "shortName": "爱华大院",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.088,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c2",
+        "number": 3,
+        "name": "沙埔头村",
+        "shortName": "沙埔头村",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.088,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c3",
+        "number": 4,
+        "name": "沙埔头大厦",
+        "shortName": "沙埔头大厦",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5374,
+        "lng": 114.088,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c4",
+        "number": 5,
+        "name": "动力小区",
+        "shortName": "动力小区",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5362,
+        "lng": 114.0885,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c5",
+        "number": 6,
+        "name": "旧圩村",
+        "shortName": "旧圩村",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.0885,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c6",
+        "number": 7,
+        "name": "上步祠堂村",
+        "shortName": "上步祠堂村",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.0885,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c7",
+        "number": 8,
+        "name": "中电大院",
+        "shortName": "中电大院",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5374,
+        "lng": 114.0885,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c8",
+        "number": 9,
+        "name": "锦峰大厦",
+        "shortName": "锦峰大厦",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5362,
+        "lng": 114.089,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c9",
+        "number": 10,
+        "name": "五邑大厦",
+        "shortName": "五邑大厦",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.089,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c10",
+        "number": 11,
+        "name": "燃气集团住宅楼",
+        "shortName": "燃气集团住宅楼",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.089,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c11",
+        "number": 12,
+        "name": "赛格苑",
+        "shortName": "赛格苑",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5374,
+        "lng": 114.089,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c12",
+        "number": 13,
+        "name": "金宝城大厦",
+        "shortName": "金宝城大厦",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5362,
+        "lng": 114.0895,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c13",
+        "number": 14,
+        "name": "飞扬时代",
+        "shortName": "飞扬时代",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5366,
+        "lng": 114.0895,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c14",
+        "number": 15,
+        "name": "锦龙新村",
+        "shortName": "锦龙新村",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.537,
+        "lng": 114.0895,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c15",
+        "number": 16,
+        "name": "长虹楼",
+        "shortName": "长虹楼",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5374,
+        "lng": 114.0895,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "nanyuan_c16",
+        "number": 17,
+        "name": "锦绣新居",
+        "shortName": "锦绣新居",
+        "color": "#14b8a6",
+        "address": "福田区南园/华强南（对口南园小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 南园小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 1997,
+          "yearLabel": "1992–2005年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "南园/华强南片区参考"
+        },
+        "lat": 22.5362,
+        "lng": 114.09,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "xinsha",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "新沙小学",
+    "shortName": "新沙小学",
+    "area": "新洲片区",
+    "group": "新洲片区",
+    "color": "#15803d",
+    "address": "福田区新洲片区",
+    "desc": "新洲核心居住片区，社区体量适中、配套成熟。",
+    "tags": [
+      "三梯队",
+      "新洲片区"
+    ],
+    "lat": 22.5248,
+    "lng": 114.0385,
+    "polygon": [
+      [
+        22.5253,
+        114.0379
+      ],
+      [
+        22.5253,
+        114.0391
+      ],
+      [
+        22.5243,
+        114.0391
+      ],
+      [
+        22.5243,
+        114.0379
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "xinsha_c0",
+        "number": 1,
+        "name": "朗晴馨洲",
+        "shortName": "朗晴馨洲",
+        "color": "#15803d",
+        "address": "福田区新洲片区（对口新沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 新沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 450,
+          "totalMax": 1150,
+          "totalLabel": "450–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "新洲片区片区参考"
+        },
+        "lat": 22.5242,
+        "lng": 114.038,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xinsha_c1",
+        "number": 2,
+        "name": "嘉洲豪园",
+        "shortName": "嘉洲豪园",
+        "color": "#15803d",
+        "address": "福田区新洲片区（对口新沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 新沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 450,
+          "totalMax": 1150,
+          "totalLabel": "450–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "新洲片区片区参考"
+        },
+        "lat": 22.5246,
+        "lng": 114.038,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xinsha_c2",
+        "number": 3,
+        "name": "嘉洲富苑",
+        "shortName": "嘉洲富苑",
+        "color": "#15803d",
+        "address": "福田区新洲片区（对口新沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 新沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 450,
+          "totalMax": 1150,
+          "totalLabel": "450–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "新洲片区片区参考"
+        },
+        "lat": 22.525,
+        "lng": 114.038,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xinsha_c3",
+        "number": 4,
+        "name": "绿景新洋房",
+        "shortName": "绿景新洋房",
+        "color": "#15803d",
+        "address": "福田区新洲片区（对口新沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 新沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 450,
+          "totalMax": 1150,
+          "totalLabel": "450–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "新洲片区片区参考"
+        },
+        "lat": 22.5254,
+        "lng": 114.038,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xinsha_c4",
+        "number": 5,
+        "name": "锦洲花园",
+        "shortName": "锦洲花园",
+        "color": "#15803d",
+        "address": "福田区新洲片区（对口新沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 新沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2008年",
+          "unitMin": 6.5,
+          "unitMax": 9.0,
+          "totalMin": 450,
+          "totalMax": 1150,
+          "totalLabel": "450–1,150万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "新洲片区片区参考"
+        },
+        "lat": 22.5242,
+        "lng": 114.0385,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "xiasha",
+    "tier": "tier3",
+    "tierLabel": "三梯队",
+    "name": "下沙小学",
+    "shortName": "下沙小学",
+    "area": "下沙/红树林",
+    "group": "红树林片区",
+    "color": "#16a34a",
+    "address": "福田区下沙片区",
+    "desc": "近红树林与京基滨河时代，涵盖金域蓝湾等海景品质盘。",
+    "tags": [
+      "三梯队",
+      "红树林片区"
+    ],
+    "lat": 22.5285,
+    "lng": 114.0272,
+    "polygon": [
+      [
+        22.529,
+        114.0266
+      ],
+      [
+        22.529,
+        114.0278
+      ],
+      [
+        22.528,
+        114.0278
+      ],
+      [
+        22.528,
+        114.0266
+      ]
+    ],
+    "source": "参考示意位置（表格筛选为主）",
+    "communities": [
+      {
+        "id": "xiasha_c0",
+        "number": 1,
+        "name": "金域蓝湾",
+        "shortName": "金域蓝湾",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5279,
+        "lng": 114.0267,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c1",
+        "number": 2,
+        "name": "碧海红树园",
+        "shortName": "碧海红树园",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5283,
+        "lng": 114.0267,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c2",
+        "number": 3,
+        "name": "花好园",
+        "shortName": "花好园",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5287,
+        "lng": 114.0267,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c3",
+        "number": 4,
+        "name": "红树家邻",
+        "shortName": "红树家邻",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5291,
+        "lng": 114.0267,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c4",
+        "number": 5,
+        "name": "鸿景湾名苑",
+        "shortName": "鸿景湾名苑",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5279,
+        "lng": 114.0272,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c5",
+        "number": 6,
+        "name": "泰然广场",
+        "shortName": "泰然广场",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5283,
+        "lng": 114.0272,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c6",
+        "number": 7,
+        "name": "泰康轩公寓",
+        "shortName": "泰康轩公寓",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5287,
+        "lng": 114.0272,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c7",
+        "number": 8,
+        "name": "天安数码城顺泰公寓",
+        "shortName": "天安数码城顺泰公寓",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5291,
+        "lng": 114.0272,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c8",
+        "number": 9,
+        "name": "高尔夫花园",
+        "shortName": "高尔夫花园",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5279,
+        "lng": 114.0277,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      },
+      {
+        "id": "xiasha_c9",
+        "number": 10,
+        "name": "下沙村",
+        "shortName": "下沙村",
+        "color": "#16a34a",
+        "address": "福田区下沙/红树林（对口下沙小学）",
+        "desc": "公开学区名单收录楼盘（三梯队 · 下沙小学）。",
+        "tags": [
+          "三梯队",
+          "表格收录"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1999–2012年",
+          "unitMin": 6.5,
+          "unitMax": 10.5,
+          "totalMin": 420,
+          "totalMax": 1450,
+          "totalLabel": "420–1,450万",
+          "layouts": "2–3房（参考）",
+          "areaRange": "约60–120㎡（参考）",
+          "positioning": "下沙/红树林片区参考"
+        },
+        "lat": 22.5283,
+        "lng": 114.0277,
+        "polygon": null,
+        "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ]
   }
 ];

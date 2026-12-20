@@ -149,6 +149,8 @@
     .pill.active { background: #15211c; border-color: #15211c; color: #fff; }
     .pill.active.top { background: #b91c1c; border-color: #b91c1c; }
     .pill.active.tier1 { background: #1d4ed8; border-color: #1d4ed8; }
+    .pill.active.tier2 { background: #c2410c; border-color: #c2410c; }
+    .pill.active.tier3 { background: #15803d; border-color: #15803d; }
 
     .range-inline {
       display: inline-flex;
@@ -217,6 +219,8 @@
     }
     .badge.top { background: var(--top-bg); color: var(--top-text); border: 1px solid rgba(185, 28, 28, 0.25); }
     .badge.tier1 { background: var(--t1-bg); color: var(--t1-text); border: 1px solid rgba(29, 78, 216, 0.22); }
+    .badge.tier2 { background: #fff7ed; color: #c2410c; border: 1px solid rgba(194, 65, 12, 0.22); }
+    .badge.tier3 { background: #f0fdf4; color: #15803d; border: 1px solid rgba(21, 128, 61, 0.22); }
     .unit-price { font-weight: 700; color: #c2410c; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .total-price { font-weight: 700; color: #15803d; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
@@ -261,7 +265,7 @@
     <header class="topbar">
       <div>
         <h1>福田区热门小学 · 学区房筛选速查表</h1>
-        <p>覆盖 TOP学校（9 所）+ 一梯队（11 所），支持按总价、单价、梯队、片区、建成年份与户型即时筛选和排序</p>
+        <p>覆盖全部 52 所小学（TOP 9 所 + 一梯队 11 所 + 二梯队 14 所 + 三梯队 18 所），支持按总价、单价、梯队、片区、建成年份与户型即时筛选和排序</p>
       </div>
       <div class="nav-actions">
         <a class="btn" href="index.html">🗺 切换到地图视图</a>
@@ -305,9 +309,11 @@
       <div class="filter-row-2">
         <div class="pill-group" id="tierPills">
           <span class="group-label">梯队：</span>
-          <button class="pill active" data-tier="all">全部</button>
-          <button class="pill top" data-tier="top">TOP学校</button>
-          <button class="pill tier1" data-tier="tier1">一梯队</button>
+          <button class="pill active" data-tier="all">全部 (52)</button>
+          <button class="pill top" data-tier="top">TOP学校 (9)</button>
+          <button class="pill tier1" data-tier="tier1">一梯队 (11)</button>
+          <button class="pill tier2" data-tier="tier2">二梯队 (14)</button>
+          <button class="pill tier3" data-tier="tier3">三梯队 (18)</button>
         </div>
 
         <div class="pill-group" id="budgetPresets">
@@ -499,7 +505,7 @@
       empty.style.display = "none";
       tbody.innerHTML = filtered.map((r) => {
         const enc = encodeURIComponent(r.shortName);
-        const tierCls = r.tier === "top" ? "top" : "tier1";
+        const tierCls = r.tier === "top" ? "top" : r.tier === "tier1" ? "tier1" : r.tier === "tier2" ? "tier2" : "tier3";
         return `
           <tr>
             <td>
