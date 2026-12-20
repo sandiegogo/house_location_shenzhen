@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>福田区热门公办小学 · 学区地图（8校30盘）</title>
+  <title>福田区热门小学 · 学区地图（TOP + 一梯队 20所）</title>
   <link
     rel="stylesheet"
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -82,6 +82,49 @@
     }
     .chip-primary { background: var(--primary-soft); color: var(--primary); }
     .chip-neutral { background: var(--surface-soft); color: var(--text-secondary); }
+    .tier-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 5px;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    .tier-badge.top {
+      background: #fef2f2;
+      color: #b91c1c;
+      border: 1px solid rgba(185, 28, 28, 0.28);
+    }
+    .tier-badge.tier1 {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid rgba(29, 78, 216, 0.25);
+    }
+
+    .tier-filter {
+      display: flex;
+      gap: 6px;
+      padding: 9px 18px 0;
+      background: #fafcfb;
+    }
+    .tier-btn {
+      flex: 1;
+      height: 30px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .tier-btn:hover { border-color: #aac3b8; color: var(--text); }
+    .tier-btn.active[data-tier="all"] { background: #15211c; border-color: #15211c; color: #fff; }
+    .tier-btn.active[data-tier="top"] { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+    .tier-btn.active[data-tier="tier1"] { background: #1d4ed8; border-color: #1d4ed8; color: #fff; }
 
     .sidebar-header h1 {
       font-size: 18px;
@@ -745,17 +788,17 @@
       <div class="sidebar-header">
         <div class="badge-row">
           <span class="chip chip-primary">深圳市福田区</span>
-          <span class="chip chip-neutral">8 所热门公办小学</span>
+          <span class="chip chip-neutral">TOP 9所 + 一梯队 11所</span>
         </div>
         <h1 id="headerTitle">福田区热门小学 · 学区地图</h1>
-        <div class="school-subtitle" id="headerSubtitle">点击下方标签切换单校详图，或查看全区 8 校 30 个核心学区小区</div>
+        <div class="school-subtitle" id="headerSubtitle">按梯队或单校切换，查看全部 20 所热门公办小学与 50 个核心学区盘</div>
         <div class="stats-grid">
           <div class="stat-card">
-            <div class="stat-value" id="statSchools">8 所</div>
+            <div class="stat-value" id="statSchools">20 所</div>
             <div class="stat-label">覆盖学校</div>
           </div>
           <div class="stat-card">
-            <div class="stat-value" id="statCommunities">30 个</div>
+            <div class="stat-value" id="statCommunities">50 个</div>
             <div class="stat-label">核心学区盘</div>
           </div>
           <div class="stat-card">
@@ -764,6 +807,12 @@
           </div>
         </div>
         <button class="compare-cta" id="openCompareBtn">📊 房价区间 & 户型横向对比</button>
+      </div>
+
+      <div class="tier-filter" id="tierFilter">
+        <button class="tier-btn active" data-tier="all">全部 (20)</button>
+        <button class="tier-btn" data-tier="top">TOP学校 (9)</button>
+        <button class="tier-btn" data-tier="tier1">一梯队 (11)</button>
       </div>
 
       <div class="school-switcher" id="schoolSwitcher"></div>
@@ -869,6 +918,7 @@
               <tr>
                 <th data-sort="name">小区名称 ↕</th>
                 <th data-sort="schoolName">所属学校 ↕</th>
+                <th data-sort="tier">梯队 ↕</th>
                 <th data-sort="year">年份 ↕</th>
                 <th data-sort="unitMin">参考单价 ↕</th>
                 <th data-sort="totalMin">总价区间 ↕</th>
@@ -972,7 +1022,7 @@
     // =========================================================================
     // State & Persistence
     // =========================================================================
-    const STORAGE_KEY = "futian_schools_polys_v4";
+    const STORAGE_KEY = "futian_schools_polys_v5";
     const cloneSchools = (list) => JSON.parse(JSON.stringify(list));
 
     function loadSchools() {
@@ -1022,6 +1072,7 @@
     }
 
     let schools = loadSchools();
+    let activeTier = "all"; // "all" | "top" | "tier1"
     let activeSchoolId = "all"; // "all" or school.id
     let selectedItemId = null;
     let currentLayerKey = "amap";
@@ -1082,8 +1133,19 @@
       el._t = setTimeout(() => el.classList.remove("show"), 2300);
     }
 
+    function tierSchools() {
+      return activeTier === "all" ? schools : schools.filter((s) => s.tier === activeTier);
+    }
+
     function visibleSchools() {
-      return activeSchoolId === "all" ? schools : schools.filter((s) => s.id === activeSchoolId);
+      const ts = tierSchools();
+      return activeSchoolId === "all" ? ts : ts.filter((s) => s.id === activeSchoolId);
+    }
+
+    function tierBadgeHtml(tier, label) {
+      const cls = tier === "top" ? "top" : "tier1";
+      const txt = label || (tier === "top" ? "TOP学校" : "一梯队");
+      return `<span class="tier-badge ${cls}">${txt}</span>`;
     }
 
     function buildListingLinksHtml(name) {
@@ -1098,7 +1160,7 @@
 
     function createSchoolPopup(s) {
       return `
-        <div class="popup-title">🏫 ${s.name}</div>
+        <div class="popup-title">🏫 ${s.name} ${tierBadgeHtml(s.tier, s.tierLabel)}</div>
         <div class="popup-addr">${s.address}</div>
         <div class="popup-meta">
           <div class="popup-meta-item"><span>所属集团/类型</span><strong style="color:${s.color};">${s.group}</strong></div>
@@ -1135,8 +1197,10 @@
     // =========================================================================
     function renderSchoolSwitcher() {
       const el = document.getElementById("schoolSwitcher");
-      const allBtn = `<button class="school-tab ${activeSchoolId === "all" ? "active" : ""}" data-sid="all">全部 8 校</button>`;
-      const tabs = schools
+      const ts = tierSchools();
+      const tierTxt = activeTier === "all" ? "全部" : activeTier === "top" ? "TOP" : "一梯队";
+      const allBtn = `<button class="school-tab ${activeSchoolId === "all" ? "active" : ""}" data-sid="all">${tierTxt} ${ts.length} 校</button>`;
+      const tabs = ts
         .map(
           (s) =>
             `<button class="school-tab ${activeSchoolId === s.id ? "active" : ""}" data-sid="${s.id}">
@@ -1158,14 +1222,15 @@
     function updateHeader() {
       const list = visibleSchools();
       const allComms = list.flatMap((s) => s.communities);
-      const minTotal = Math.min(...allComms.map((c) => c.market.totalMin));
+      const minTotal = allComms.length ? Math.min(...allComms.map((c) => c.market.totalMin)) : 0;
       if (activeSchoolId === "all") {
-        document.getElementById("headerTitle").textContent = "福田区热门小学 · 学区地图";
-        document.getElementById("headerSubtitle").textContent = "点击下方标签切换单校详图，或查看全区 8 校 30 个核心学区小区";
+        const tierLabel = activeTier === "all" ? "TOP + 一梯队" : activeTier === "top" ? "TOP学校" : "一梯队";
+        document.getElementById("headerTitle").textContent = `福田区热门小学 · ${tierLabel}`;
+        document.getElementById("headerSubtitle").textContent = `当前筛选 ${list.length} 所学校、${allComms.length} 个核心学区盘，点击校名查看详图`;
       } else {
         const s = list[0];
         document.getElementById("headerTitle").textContent = s.name;
-        document.getElementById("headerSubtitle").textContent = `${s.area} · ${s.group} · ${s.address}`;
+        document.getElementById("headerSubtitle").textContent = `${s.tierLabel} · ${s.area} · ${s.group}`;
       }
       document.getElementById("statSchools").textContent = `${list.length} 所`;
       document.getElementById("statCommunities").textContent = `${allComms.length} 个`;
@@ -1409,7 +1474,7 @@
         });
         if (!comms.length && (!matchS || activeBudget !== "all")) return;
 
-        html += `<div class="section-title"><span>${s.area} · ${s.shortName}</span><span>${comms.length} 个小区</span></div>`;
+        html += `<div class="section-title"><span>${s.area} · ${s.shortName} ${tierBadgeHtml(s.tier, s.tierLabel)}</span><span>${comms.length} 个小区</span></div>`;
         html += `
           <div class="poi-card center-card ${selectedItemId === s.id ? "active" : ""}" data-uid="${s.id}" data-type="school" data-sid="${s.id}">
             <div class="poi-icon" style="background:${s.color};">校</div>
@@ -1506,10 +1571,11 @@
     const compareModal = document.getElementById("compareModal");
 
     function renderCompareModal() {
-      const scopeSchools = modalScope === "all" || activeSchoolId === "all" ? schools : visibleSchools();
+      const scopeSchools = modalScope === "all" ? schools : activeSchoolId === "all" ? tierSchools() : visibleSchools();
       document.getElementById("modalScopeBar").innerHTML = `
         <button class="budget-btn ${modalScope === "current" && activeSchoolId !== "all" ? "active" : ""}" data-scope="current" ${activeSchoolId === "all" ? "disabled style='opacity:0.45'" : ""}>仅看当前学校</button>
-        <button class="budget-btn ${modalScope === "all" || activeSchoolId === "all" ? "active" : ""}" data-scope="all">全部 8 校（30 个小区）</button>`;
+        <button class="budget-btn ${modalScope === "tier" ? "active" : ""}" data-scope="tier">当前梯队（${tierSchools().length} 校）</button>
+        <button class="budget-btn ${modalScope === "all" ? "active" : ""}" data-scope="all">全部 20 校</button>`;
       document.querySelectorAll("#modalScopeBar .budget-btn").forEach((b) => {
         b.addEventListener("click", () => {
           modalScope = b.dataset.scope;
@@ -1525,6 +1591,8 @@
             sid: s.id,
             name: c.shortName,
             schoolName: s.shortName,
+            tier: s.tier,
+            tierLabel: s.tierLabel,
             color: c.color,
             year: c.market.year,
             yearLabel: c.market.yearLabel,
@@ -1578,6 +1646,7 @@
           <tr data-uid="${r.uid}" data-sid="${r.sid}">
             <td><div class="tbl-name"><span class="tbl-dot" style="background:${r.color};"></span>${r.name}</div></td>
             <td style="white-space:nowrap; color:var(--text-secondary);">${r.schoolName}</td>
+            <td style="white-space:nowrap;">${tierBadgeHtml(r.tier, r.tierLabel)}</td>
             <td style="white-space:nowrap;">${r.yearLabel}</td>
             <td style="white-space:nowrap; font-weight:700; color:#c2410c;">${r.unitMin}–${r.unitMax} 万/㎡</td>
             <td style="white-space:nowrap; font-weight:700; color:#15803d;">${r.totalLabel}</td>
@@ -1610,6 +1679,17 @@
       clearSearch.classList.remove("visible");
       renderSidebar();
       searchInput.focus();
+    });
+
+    document.querySelectorAll("#tierFilter .tier-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeTier = btn.dataset.tier;
+        activeSchoolId = "all";
+        selectedItemId = null;
+        document.querySelectorAll("#tierFilter .tier-btn").forEach((b) => b.classList.toggle("active", b.dataset.tier === activeTier));
+        renderAll();
+        fitCurrentBounds();
+      });
     });
 
     document.querySelectorAll("#budgetFilter .budget-btn").forEach((btn) => {
