@@ -433,6 +433,60 @@
     .policy-box .p-lbl { font-size: 11px; color: var(--text-muted); font-weight: 600; margin-bottom: 3px; }
     .policy-box .p-val { font-size: 13px; color: var(--text); font-weight: 700; line-height: 1.4; }
 
+    .score-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      font-size: 11.5px;
+    }
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .score-pill b { color: #b91c1c; font-weight: 700; }
+    .score-pill.latest { background: #fef2f2; border-color: rgba(185, 28, 28, 0.3); }
+
+    .top-score-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .top-score-head {
+      padding: 9px 15px;
+      background: #fffafa;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 700;
+      color: #991b1b;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .top-score-head span.sub { font-size: 11px; font-weight: 500; color: var(--text-muted); }
+    .top-score-table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 720px; }
+    .top-score-table th { background: #f8faf9; padding: 7px 10px; font-size: 11px; text-align: center; }
+    .top-score-table th:first-child, .top-score-table td:first-child { text-align: left; }
+    .top-score-table td { padding: 8px 10px; border-bottom: 1px solid #edf2ef; text-align: center; font-variant-numeric: tabular-nums; }
+    .top-score-table tr:last-child td { border-bottom: none; }
+    .score-hi { font-weight: 700; color: #b91c1c; }
+    .score-lo { font-weight: 700; color: #047857; }
+
     .j-tier-group { margin-bottom: 16px; }
     .j-tier-banner {
       display: flex;
@@ -1255,6 +1309,81 @@
       }
     };
 
+    const TOP_JUNIOR_SCORES_HTML = `
+      <div class="top-score-card">
+        <div class="top-score-head">
+          <span>📊 TOP 5 初中近五年录取积分对比（2021–2026 参考）</span>
+          <span class="sub">注：公开/升学档案整理，深中/深外/百外无统一公开分数线，最终以各区教育局当年公告为准</span>
+        </div>
+        <div class="table-scroll">
+          <table class="top-score-table">
+            <thead>
+              <tr>
+                <th style="min-width:170px;">初中名称</th>
+                <th>2021</th>
+                <th>2022</th>
+                <th>2023</th>
+                <th>2024</th>
+                <th>2025</th>
+                <th>2026</th>
+                <th style="min-width:180px;">录取说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>${distBadgeHtml("福田区")}<strong>深圳实验学校初中部</strong></td>
+                <td class="score-hi">91</td>
+                <td class="score-lo">79.3</td>
+                <td class="score-hi">90</td>
+                <td class="score-hi">90</td>
+                <td class="score-lo">78.2</td>
+                <td class="score-hi">~90</td>
+                <td style="text-align:left;color:var(--text-secondary);">多数年份 90 分左右，建议按 A 类提前落户留足安全垫</td>
+              </tr>
+              <tr>
+                <td>${distBadgeHtml("福田区")}<strong>深高南初中部</strong></td>
+                <td class="score-hi">92.8</td>
+                <td class="score-hi">93.6</td>
+                <td class="score-hi">94.5</td>
+                <td class="score-hi">94.9</td>
+                <td class="score-hi">95.0–95.5</td>
+                <td class="score-hi">96.3</td>
+                <td style="text-align:left;color:var(--text-secondary);">逐年走高，2026 年需 A 类 + 提前约 5 年购房</td>
+              </tr>
+              <tr>
+                <td>${distBadgeHtml("罗湖区")}<strong>深圳中学初中部</strong></td>
+                <td colspan="6" style="color:#881337;font-weight:600;">官方不公布统一精确分数线（持续仅受理地段内 A/B 类，实际多在 A 类高分段录满）</td>
+                <td style="text-align:left;color:var(--text-secondary);">未录取或其它类别分流至东湖中学等</td>
+              </tr>
+              <tr>
+                <td>${distBadgeHtml("福田区")}${distBadgeHtml("罗湖区")}<strong>深圳外国语初中部</strong></td>
+                <td colspan="5" style="color:var(--text-muted);">过往为英语/综合素养选拔（无学区积分线）</td>
+                <td style="color:#0369a1;font-weight:700;">摇号</td>
+                <td style="text-align:left;color:var(--text-secondary);">2026 起 100 小语种 + 530 摇号（福田 305/罗湖 225）⚠ 需观察</td>
+              </tr>
+              <tr>
+                <td>${distBadgeHtml("龙岗区")}<strong>百合外国语学校</strong></td>
+                <td colspan="6" style="color:#92400e;font-weight:600;">无学区积分线（龙岗区内民办，公民同招 + 超额电脑随机摇号）</td>
+                <td style="text-align:left;color:var(--text-secondary);">已取消跨区招生 ⚠ 需观察</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+
+    const SCHOOL_SCORE_STRIPS = {
+      sxsy: `<div class="score-strip"><strong>近五年录取积分：</strong>
+        <span class="score-pill">2021 <b>91</b></span><span class="score-pill">2022 <b style="color:#047857;">79.3</b></span>
+        <span class="score-pill">2023 <b>90</b></span><span class="score-pill">2024 <b>90</b></span>
+        <span class="score-pill">2025 <b style="color:#047857;">78.2</b></span><span class="score-pill latest">2026 <b>~90</b></span></div>`,
+      sgn: `<div class="score-strip"><strong>近五年录取积分：</strong>
+        <span class="score-pill">2021 <b>92.8</b></span><span class="score-pill">2022 <b>93.6</b></span>
+        <span class="score-pill">2023 <b>94.5</b></span><span class="score-pill">2024 <b>94.9</b></span>
+        <span class="score-pill">2025 <b>95.0–95.5</b></span><span class="score-pill latest">2026 <b>96.3</b></span></div>`,
+      szm: `<div class="score-strip"><strong>近五年录取门槛：</strong>
+        <span class="score-pill latest">2021–2026 <b>无统一公开分数线 · 仅受理 A/B 类，实际多在 A 类高分段录满</b></span></div>`
+    };
+
     function renderLinkedJuniorSection(secKey, title, district, ids, note, bySchool, cls) {
       const groups = ids.filter((id) => bySchool.has(id)).map((id) => ({
         school: schools.find((s) => s.id === id),
@@ -1278,6 +1407,7 @@
             </div>
           </div>
           ${note ? `<div class="sxsy-note" style="background:var(--surface-soft);color:var(--text-secondary);border-bottom-color:var(--border);">${note}</div>` : ""}
+          ${SCHOOL_SCORE_STRIPS[secKey] || ""}
           <div class="tier-body">
             <div class="table-scroll">
               <table>
@@ -1316,7 +1446,7 @@
         const sgnOrder = ["donghai_sy", "shenwai_xx", "liyuan_wy_xm", "liyuan_wy_e", "hongling_sy", "qiaoxiang_xx"];
         const szmOrder = ["lh_jintian", "lh_cuibei", "lh_shuitian"];
         const topCollapsed = collapsedTiers.has("j-top");
-        let topInner = "";
+        let topInner = (!sxsyOnly && !sgnOnly && !szmOnly) ? TOP_JUNIOR_SCORES_HTML : "";
         topInner += renderLinkedJuniorSection("sxsy", "深圳实验学校初中部 · 对口小学（百花片区）", "福田区", sxsyOrder, "深圳小升初按<strong>房产所在地段</strong>入学（非按毕业小学直升）；以下 3 所小学对应的百花片区住宅，初中均主要对口<strong>深圳实验学校初中部</strong>。", bySchool, "sxsy");
         topInner += renderLinkedJuniorSection("sgn", "深圳高级中学南校区初中部 · 主要重合小学", "福田区", sgnOrder, "⚠️ <strong>同校不同盘，初中可能不同</strong>（如红岭实验小学中：万科臻山府/天健公馆偏深高南，而雅福居对口侨香学校初中部）。请以<strong>福田教育网</strong>房屋编码查询为准。", bySchool, "sgn");
         topInner += renderLinkedJuniorSection("szm", "深圳中学初中部 · 对口小学（罗湖区）", "罗湖区", szmOrder, "⚠️ 深圳中学初中部（市属）地段内主要受理 <strong>A、B 类</strong>毕业生申请；未录取或其它类别通常分流至<strong>东湖中学</strong>等周边公办校。", bySchool, "szm");
