@@ -336,7 +336,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "top",
-    "tierLabel": "TOP学校"
+    "tierLabel": "TOP学校",
+    "district": "福田区"
   },
   {
     "id": "sz_shiyan_xx",
@@ -570,7 +571,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "liyuan_txl",
@@ -1305,7 +1307,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "liyuan_bh",
@@ -1659,7 +1662,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "top",
-    "tierLabel": "TOP学校"
+    "tierLabel": "TOP学校",
+    "district": "福田区"
   },
   {
     "id": "shenwai_xx",
@@ -2145,7 +2149,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "yuanling_xx",
@@ -2434,7 +2439,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "baihua",
@@ -3051,7 +3057,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "top",
-    "tierLabel": "TOP学校"
+    "tierLabel": "TOP学校",
+    "district": "福田区"
   },
   {
     "id": "liyuan_wy_xm",
@@ -3295,7 +3302,8 @@ window.FUTIAN_SCHOOLS = [
         ],
         "source": "OpenStreetMap way 397339268（15顶点）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "donghai_sy",
@@ -4215,7 +4223,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "top",
-    "tierLabel": "TOP学校"
+    "tierLabel": "TOP学校",
+    "district": "福田区"
   },
   {
     "id": "liyuan_wp",
@@ -4558,7 +4567,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "liyuan_zf",
@@ -5077,7 +5087,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "liyuan_wy_hq",
@@ -5221,7 +5232,8 @@ window.FUTIAN_SCHOOLS = [
         ],
         "source": "OpenStreetMap way 1429863083（6顶点）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "liyuan_wy_jt",
@@ -5394,7 +5406,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "liyuan_wy_e",
@@ -5739,7 +5752,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "tier1",
-    "tierLabel": "一梯队"
+    "tierLabel": "一梯队",
+    "district": "福田区"
   },
   {
     "id": "futian_wy_jt",
@@ -6666,7 +6680,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "qiaoxiang_xx",
@@ -8036,7 +8051,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "shixia",
@@ -9011,7 +9027,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "tier1",
-    "tierLabel": "一梯队"
+    "tierLabel": "一梯队",
+    "district": "福田区"
   },
   {
     "id": "yuanling_wy",
@@ -9199,7 +9216,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "yuanling_sy",
@@ -9912,7 +9930,8 @@ window.FUTIAN_SCHOOLS = [
       }
     ],
     "tier": "tier1",
-    "tierLabel": "一梯队"
+    "tierLabel": "一梯队",
+    "district": "福田区"
   },
   {
     "id": "hongling_sy",
@@ -10322,7 +10341,8 @@ window.FUTIAN_SCHOOLS = [
         ],
         "source": "OpenStreetMap way 1244599908（12顶点）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "dh_zhuyuan",
@@ -10622,7 +10642,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "lywy_tj",
@@ -11009,7 +11030,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "lywy_sl",
@@ -11396,7 +11418,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "ftwy_xm",
@@ -11609,7 +11632,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "ftwy_fb",
@@ -11880,7 +11904,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "fuqiang",
@@ -12238,7 +12263,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "fumin",
@@ -12973,7 +12999,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "fuhua",
@@ -13418,7 +13445,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "yitian_xx",
@@ -13776,7 +13804,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "wentianxiang",
@@ -14105,7 +14134,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "lianhua",
@@ -14521,7 +14551,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "jinglian",
@@ -14676,7 +14707,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "xinlian",
@@ -14802,7 +14834,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "huaxin",
@@ -15131,7 +15164,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "hanlin",
@@ -15750,7 +15784,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "caitian",
@@ -16369,7 +16404,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "meishan",
@@ -16698,7 +16734,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "meilin",
@@ -16795,7 +16832,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "meihua",
@@ -16892,7 +16930,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "meili",
@@ -16989,7 +17028,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "jingpeng",
@@ -17115,7 +17155,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "jingxiu_t3",
@@ -17676,7 +17717,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "yiqiang",
@@ -17802,7 +17844,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "fuxin",
@@ -18247,7 +18290,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "funan",
@@ -18431,7 +18475,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "shangbu",
@@ -18905,7 +18950,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "futian_xx",
@@ -19437,7 +19483,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "shuiwei",
@@ -20085,7 +20132,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "huanggang",
@@ -20646,7 +20694,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "nanyuan",
@@ -21178,7 +21227,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "xinsha",
@@ -21362,7 +21412,8 @@ window.FUTIAN_SCHOOLS = [
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
       }
-    ]
+    ],
+    "district": "福田区"
   },
   {
     "id": "xiasha",
@@ -21690,6 +21741,884 @@ window.FUTIAN_SCHOOLS = [
         "lng": 114.0277,
         "polygon": null,
         "source": "公开学区名单补全（以福田教育网当年公告为准）"
+      }
+    ],
+    "district": "福田区"
+  },
+  {
+    "id": "lh_jintian",
+    "district": "罗湖区",
+    "tier": "top",
+    "tierLabel": "TOP学校",
+    "name": "锦田小学（罗湖）",
+    "shortName": "锦田小学",
+    "area": "罗湖·田贝/翠竹",
+    "group": "锦田教育集团",
+    "color": "#9f1239",
+    "address": "罗湖区贝丽南路（对口深圳中学初中部）",
+    "desc": "罗湖区老牌优质小学，地段内 A/B 类小学毕业生可申请市属顶尖校深圳中学初中部。",
+    "tags": [
+      "罗湖区",
+      "深中初中对口",
+      "锦田集团"
+    ],
+    "lat": 22.5612,
+    "lng": 114.1292,
+    "polygon": [
+      [
+        22.5618,
+        114.1285
+      ],
+      [
+        22.5618,
+        114.1299
+      ],
+      [
+        22.5606,
+        114.1299
+      ],
+      [
+        22.5606,
+        114.1285
+      ]
+    ],
+    "source": "罗湖区公开信息参考位置",
+    "communities": [
+      {
+        "id": "lh_jintian_c0",
+        "number": 1,
+        "name": "嘉多利花园（南/北区）",
+        "shortName": "嘉多利花园",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "紧邻锦田小学，经典低密度大花园社区，小户型上车与大户改善兼备。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.5,
+          "unitMax": 7.8,
+          "totalMin": 260,
+          "totalMax": 920,
+          "totalLabel": "260–920万",
+          "layouts": "1–4房",
+          "areaRange": "小户30–50㎡ · 常规70–120㎡",
+          "positioning": "深中低密大盘"
+        },
+        "lat": 22.56045,
+        "lng": 114.1286,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c1",
+        "number": 2,
+        "name": "德弘天下华府",
+        "shortName": "德弘天下华府",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部片区内相对较新的大体量纯住宅社区，品质现代。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2012,
+          "yearLabel": "2012年",
+          "unitMin": 7.5,
+          "unitMax": 8.8,
+          "totalMin": 520,
+          "totalMax": 980,
+          "totalLabel": "520–980万",
+          "layouts": "2–3房 / 复式",
+          "areaRange": "主力69–76㎡",
+          "positioning": "深中片区次新"
+        },
+        "lat": 22.56095,
+        "lng": 114.1286,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c2",
+        "number": 3,
+        "name": "佳兆业金翠园",
+        "shortName": "佳兆业金翠园",
+        "color": "#e11d48",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "2010年次新社区，户型方正实用，深中学位热门选择。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2010,
+          "yearLabel": "2010年",
+          "unitMin": 7.9,
+          "unitMax": 8.5,
+          "totalMin": 410,
+          "totalMax": 750,
+          "totalLabel": "410–750万",
+          "layouts": "1–3房",
+          "areaRange": "1房51–59㎡ · 2–3房65–88㎡",
+          "positioning": "次新双阳台盘"
+        },
+        "lat": 22.56145,
+        "lng": 114.1286,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c3",
+        "number": 4,
+        "name": "合正星园",
+        "shortName": "合正星园",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "品牌成熟社区，居住氛围好，步行通达锦田小学与地铁。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "2003–2004年",
+          "unitMin": 7.7,
+          "unitMax": 8.2,
+          "totalMin": 560,
+          "totalMax": 1150,
+          "totalLabel": "560–1,150万",
+          "layouts": "2–4房 / 复式",
+          "areaRange": "2房73–74㎡ · 3–4房104–112㎡",
+          "positioning": "深中口碑改善"
+        },
+        "lat": 22.56195,
+        "lng": 114.1286,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c4",
+        "number": 5,
+        "name": "阳光天地家园",
+        "shortName": "阳光天地家园",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "中小户型实用3房为主，深中初中部成熟商品房。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.9,
+          "unitMax": 8.3,
+          "totalMin": 560,
+          "totalMax": 820,
+          "totalLabel": "560–820万",
+          "layouts": "2–3房",
+          "areaRange": "约70–95㎡",
+          "positioning": "深中实用居家"
+        },
+        "lat": 22.56045,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c5",
+        "number": 6,
+        "name": "龙屋",
+        "shortName": "龙屋",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "老牌成熟小区，相对总价亲民。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1992–1998年",
+          "unitMin": 6.5,
+          "unitMax": 7.8,
+          "totalMin": 350,
+          "totalMax": 680,
+          "totalLabel": "350–680万",
+          "layouts": "2–3房",
+          "areaRange": "约55–90㎡",
+          "positioning": "深中低门槛"
+        },
+        "lat": 22.56095,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c6",
+        "number": 7,
+        "name": "华丽园",
+        "shortName": "华丽园",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中学区传统住宅小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1992–1998年",
+          "unitMin": 6.8,
+          "unitMax": 8.0,
+          "totalMin": 380,
+          "totalMax": 720,
+          "totalLabel": "380–720万",
+          "layouts": "2–3房",
+          "areaRange": "约58–92㎡",
+          "positioning": "深中老牌小区"
+        },
+        "lat": 22.56145,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c7",
+        "number": 8,
+        "name": "五矿宿舍",
+        "shortName": "五矿宿舍",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中学区单位宿舍小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1992,
+          "yearLabel": "1990–1995年",
+          "unitMin": 6.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 620,
+          "totalLabel": "320–620万",
+          "layouts": "1–3房",
+          "areaRange": "约48–85㎡",
+          "positioning": "单位大院"
+        },
+        "lat": 22.56195,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_jintian_c8",
+        "number": 9,
+        "name": "深坊集团住宅区",
+        "shortName": "深坊集团住宅区",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中学区单位住宅小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1993,
+          "yearLabel": "1990–1996年",
+          "unitMin": 6.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 620,
+          "totalLabel": "320–620万",
+          "layouts": "1–3房",
+          "areaRange": "约48–85㎡",
+          "positioning": "单位住宅区"
+        },
+        "lat": 22.56045,
+        "lng": 114.1298,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "lh_cuibei",
+    "district": "罗湖区",
+    "tier": "top",
+    "tierLabel": "TOP学校",
+    "name": "翠北小学（罗湖）",
+    "shortName": "翠北小学",
+    "area": "罗湖·翠竹/田贝",
+    "group": "翠北教育集团",
+    "color": "#881337",
+    "address": "罗湖区翠竹片区（对口深圳中学初中部）",
+    "desc": "罗湖区传统名校，与深圳中学初中部学区紧密衔接（地段内 A/B 类优先申请深中初中部）。",
+    "tags": [
+      "罗湖区",
+      "深中初中对口",
+      "翠北集团"
+    ],
+    "lat": 22.5608,
+    "lng": 114.1355,
+    "polygon": [
+      [
+        22.5614,
+        114.1348
+      ],
+      [
+        22.5614,
+        114.1362
+      ],
+      [
+        22.5602,
+        114.1362
+      ],
+      [
+        22.5602,
+        114.1348
+      ]
+    ],
+    "source": "罗湖区公开信息参考位置",
+    "communities": [
+      {
+        "id": "lh_cuibei_c0",
+        "number": 1,
+        "name": "愉天小区",
+        "shortName": "愉天小区",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "房龄较老但以极小户型著称，是深中学区总价门槛最低的代表盘之一。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1991,
+          "yearLabel": "1990–1992年",
+          "unitMin": 8.1,
+          "unitMax": 8.5,
+          "totalMin": 220,
+          "totalMax": 520,
+          "totalLabel": "220–520万",
+          "layouts": "单房 / 1–2房",
+          "areaRange": "小户25–35㎡ · 2房50–60㎡",
+          "positioning": "深中低总价门票"
+        },
+        "lat": 22.56005,
+        "lng": 114.1349,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c1",
+        "number": 2,
+        "name": "典雅居",
+        "shortName": "典雅居",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "翠北+深中学区常规商品房小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.2,
+          "unitMax": 8.2,
+          "totalMin": 420,
+          "totalMax": 820,
+          "totalLabel": "420–820万",
+          "layouts": "2–3房",
+          "areaRange": "约58–100㎡",
+          "positioning": "翠竹成熟盘"
+        },
+        "lat": 22.56055,
+        "lng": 114.1349,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c2",
+        "number": 3,
+        "name": "元飞苑",
+        "shortName": "元飞苑",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "翠北+深中学区居住社区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.0,
+          "totalMin": 420,
+          "totalMax": 780,
+          "totalLabel": "420–780万",
+          "layouts": "2–3房",
+          "areaRange": "约58–98㎡",
+          "positioning": "翠竹实用盘"
+        },
+        "lat": 22.56105,
+        "lng": 114.1349,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c3",
+        "number": 4,
+        "name": "柏丽花园",
+        "shortName": "柏丽花园",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "周边生活配套成熟，步行通达地铁与学校。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1999,
+          "yearLabel": "1999年前后",
+          "unitMin": 7.3,
+          "unitMax": 8.3,
+          "totalMin": 450,
+          "totalMax": 880,
+          "totalLabel": "450–880万",
+          "layouts": "2–3房",
+          "areaRange": "约62–105㎡",
+          "positioning": "翠竹花园盘"
+        },
+        "lat": 22.56155,
+        "lng": 114.1349,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c4",
+        "number": 5,
+        "name": "马古岭小区",
+        "shortName": "马古岭小区",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中学区传统多层小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1994,
+          "yearLabel": "1992–1996年",
+          "unitMin": 6.8,
+          "unitMax": 7.8,
+          "totalMin": 360,
+          "totalMax": 680,
+          "totalLabel": "360–680万",
+          "layouts": "2–3房",
+          "areaRange": "约52–88㎡",
+          "positioning": "老牌上车盘"
+        },
+        "lat": 22.56005,
+        "lng": 114.1355,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c5",
+        "number": 6,
+        "name": "金丽豪苑",
+        "shortName": "金丽豪苑",
+        "color": "#9f1239",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "较成熟的商业住宅社区，流通度好。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.4,
+          "unitMax": 8.4,
+          "totalMin": 480,
+          "totalMax": 920,
+          "totalLabel": "480–920万",
+          "layouts": "2–3房",
+          "areaRange": "约65–110㎡",
+          "positioning": "翠竹商品房"
+        },
+        "lat": 22.56055,
+        "lng": 114.1355,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c6",
+        "number": 7,
+        "name": "翠珠小区",
+        "shortName": "翠珠小区",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "翠竹片区深中学区老小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1994,
+          "yearLabel": "1992–1996年",
+          "unitMin": 6.8,
+          "unitMax": 7.8,
+          "totalMin": 350,
+          "totalMax": 660,
+          "totalLabel": "350–660万",
+          "layouts": "2–3房",
+          "areaRange": "约52–85㎡",
+          "positioning": "老牌住宅"
+        },
+        "lat": 22.56105,
+        "lng": 114.1355,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c7",
+        "number": 8,
+        "name": "英丽花园",
+        "shortName": "英丽花园",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部地段住宅。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.0,
+          "totalMin": 400,
+          "totalMax": 780,
+          "totalLabel": "400–780万",
+          "layouts": "2–3房",
+          "areaRange": "约58–96㎡",
+          "positioning": "翠竹社区"
+        },
+        "lat": 22.56155,
+        "lng": 114.1355,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c8",
+        "number": 9,
+        "name": "龙丽园",
+        "shortName": "龙丽园",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部地段住宅。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1996,
+          "yearLabel": "1996年前后",
+          "unitMin": 6.8,
+          "unitMax": 7.8,
+          "totalMin": 380,
+          "totalMax": 720,
+          "totalLabel": "380–720万",
+          "layouts": "2–3房",
+          "areaRange": "约55–92㎡",
+          "positioning": "翠竹社区"
+        },
+        "lat": 22.56005,
+        "lng": 114.1361,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_cuibei_c9",
+        "number": 10,
+        "name": "华鹿园",
+        "shortName": "华鹿园",
+        "color": "#881337",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部地段住宅。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1998年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.0,
+          "totalMin": 400,
+          "totalMax": 760,
+          "totalLabel": "400–760万",
+          "layouts": "2–3房",
+          "areaRange": "约58–95㎡",
+          "positioning": "翠竹社区"
+        },
+        "lat": 22.56055,
+        "lng": 114.1361,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "lh_shuitian",
+    "district": "罗湖区",
+    "tier": "top",
+    "tierLabel": "TOP学校",
+    "name": "水田小学（罗湖）",
+    "shortName": "水田小学",
+    "area": "罗湖·水贝/布心",
+    "group": "水田教育集团",
+    "color": "#be123c",
+    "address": "罗湖区水贝/田贝片区（对口深圳中学初中部）",
+    "desc": "市一级老牌小学，学区内涵盖金贝苑、嘉湖新都、逸湖居等，A/B 类毕业生可申请深中初中部。",
+    "tags": [
+      "罗湖区",
+      "深中初中对口",
+      "市一级"
+    ],
+    "lat": 22.5675,
+    "lng": 114.1298,
+    "polygon": [
+      [
+        22.5681,
+        114.1291
+      ],
+      [
+        22.5681,
+        114.1305
+      ],
+      [
+        22.5669,
+        114.1305
+      ],
+      [
+        22.5669,
+        114.1291
+      ]
+    ],
+    "source": "罗湖区公开信息参考位置",
+    "communities": [
+      {
+        "id": "lh_shuitian_c0",
+        "number": 1,
+        "name": "金贝苑",
+        "shortName": "金贝苑",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "紧邻水贝商圈，生活便利。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "2000年前后",
+          "unitMin": 7.0,
+          "unitMax": 8.0,
+          "totalMin": 400,
+          "totalMax": 780,
+          "totalLabel": "400–780万",
+          "layouts": "2–3房",
+          "areaRange": "约58–98㎡",
+          "positioning": "水贝成熟盘"
+        },
+        "lat": 22.56675,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_shuitian_c1",
+        "number": 2,
+        "name": "嘉湖新都",
+        "shortName": "嘉湖新都",
+        "color": "#e11d48",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "邻近洪湖公园，自住与学位兼顾。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2004年",
+          "unitMin": 7.2,
+          "unitMax": 8.2,
+          "totalMin": 460,
+          "totalMax": 880,
+          "totalLabel": "460–880万",
+          "layouts": "2–3房",
+          "areaRange": "约62–108㎡",
+          "positioning": "水贝商品房"
+        },
+        "lat": 22.56725,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_shuitian_c2",
+        "number": 3,
+        "name": "逸湖居",
+        "shortName": "逸湖居",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "景观及居住舒适度较好。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "2002年",
+          "unitMin": 7.2,
+          "unitMax": 8.2,
+          "totalMin": 480,
+          "totalMax": 920,
+          "totalLabel": "480–920万",
+          "layouts": "2–3房",
+          "areaRange": "约65–112㎡",
+          "positioning": "近洪湖公园"
+        },
+        "lat": 22.56775,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_shuitian_c3",
+        "number": 4,
+        "name": "田苑小区",
+        "shortName": "田苑小区",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "水田片区成熟多层小区。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1995,
+          "yearLabel": "1993–1997年",
+          "unitMin": 6.5,
+          "unitMax": 7.6,
+          "totalMin": 350,
+          "totalMax": 680,
+          "totalLabel": "350–680万",
+          "layouts": "2–3房",
+          "areaRange": "约52–88㎡",
+          "positioning": "老牌上车盘"
+        },
+        "lat": 22.56825,
+        "lng": 114.1292,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_shuitian_c4",
+        "number": 5,
+        "name": "燃气小区",
+        "shortName": "燃气小区",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部地段单位住宅。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1993,
+          "yearLabel": "1992–1995年",
+          "unitMin": 6.5,
+          "unitMax": 7.6,
+          "totalMin": 340,
+          "totalMax": 650,
+          "totalLabel": "340–650万",
+          "layouts": "2–3房",
+          "areaRange": "约50–85㎡",
+          "positioning": "单位小区"
+        },
+        "lat": 22.56675,
+        "lng": 114.1298,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_shuitian_c5",
+        "number": 6,
+        "name": "深宝（大院）住宅区",
+        "shortName": "深宝",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部地段单位大院。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1993,
+          "yearLabel": "1992–1995年",
+          "unitMin": 6.5,
+          "unitMax": 7.6,
+          "totalMin": 340,
+          "totalMax": 650,
+          "totalLabel": "340–650万",
+          "layouts": "2–3房",
+          "areaRange": "约50–85㎡",
+          "positioning": "单位大院"
+        },
+        "lat": 22.56725,
+        "lng": 114.1298,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "lh_shuitian_c6",
+        "number": 7,
+        "name": "深圳市公路局大院",
+        "shortName": "深圳市公路局大院",
+        "color": "#be123c",
+        "address": "罗湖区深中初中部学区片区",
+        "desc": "深中初中部地段单位大院。",
+        "tags": [
+          "罗湖区",
+          "深中初中对口"
+        ],
+        "market": {
+          "year": 1992,
+          "yearLabel": "1990–1995年",
+          "unitMin": 6.5,
+          "unitMax": 7.6,
+          "totalMin": 340,
+          "totalMax": 650,
+          "totalLabel": "340–650万",
+          "layouts": "2–3房",
+          "areaRange": "约50–85㎡",
+          "positioning": "单位大院"
+        },
+        "lat": 22.56775,
+        "lng": 114.1298,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
       }
     ]
   }
