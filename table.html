@@ -132,6 +132,116 @@
       box-shadow: 0 0 0 3px rgba(13, 122, 95, 0.12);
     }
 
+    /* Multi-select dropdown */
+    .ms-wrap { position: relative; }
+    .ms-trigger {
+      width: 100%;
+      height: 36px;
+      padding: 0 30px 0 11px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      color: var(--text);
+      background: var(--surface-soft);
+      text-align: left;
+      cursor: pointer;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      position: relative;
+      transition: all 0.14s ease;
+    }
+    .ms-trigger:hover { border-color: #9cb8ac; }
+    .ms-trigger.has-value {
+      background: var(--primary-soft);
+      border-color: rgba(13, 122, 95, 0.4);
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .ms-trigger::after {
+      content: "▾";
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      font-size: 12px;
+    }
+    .ms-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 5px);
+      left: 0;
+      right: 0;
+      min-width: 220px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(15, 28, 22, 0.16);
+      z-index: 500;
+      overflow: hidden;
+    }
+    .ms-wrap.open .ms-menu { display: block; }
+    .ms-search {
+      padding: 8px;
+      border-bottom: 1px solid var(--border);
+      background: #fafcfb;
+    }
+    .ms-search input {
+      width: 100%;
+      height: 30px !important;
+      padding: 0 9px !important;
+      font-size: 12px !important;
+      border-radius: 7px !important;
+    }
+    .ms-actions {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 10px;
+      border-bottom: 1px solid #edf2ef;
+      font-size: 11.5px;
+      background: #fafcfb;
+    }
+    .ms-actions button {
+      border: none;
+      background: transparent;
+      color: var(--primary);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+    .ms-actions button:hover { text-decoration: underline; }
+    .ms-list {
+      max-height: 240px;
+      overflow-y: auto;
+      padding: 5px 6px;
+    }
+    .ms-opt {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 8px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+    }
+    .ms-opt:hover { background: var(--surface-soft); }
+    .ms-opt input[type="checkbox"] {
+      width: 14px;
+      height: 14px;
+      accent-color: var(--primary);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .ms-opt-label {
+      flex: 1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
     .pill-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .group-label { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin-right: 2px; }
     .pill {
@@ -287,12 +397,32 @@
           <input type="text" id="searchInput" placeholder="搜索小区、学校、片区、户型或特点…" />
         </div>
         <div class="field">
-          <label for="areaSelect">片区</label>
-          <select id="areaSelect"><option value="all">全部片区</option></select>
+          <label>片区（可多选）</label>
+          <div class="ms-wrap" id="areaMs">
+            <button type="button" class="ms-trigger" id="areaTrigger">全部片区</button>
+            <div class="ms-menu">
+              <div class="ms-search"><input type="text" id="areaSearch" placeholder="搜索片区…" /></div>
+              <div class="ms-actions">
+                <button type="button" id="areaSelectAll">全选</button>
+                <button type="button" id="areaClear">清空</button>
+              </div>
+              <div class="ms-list" id="areaList"></div>
+            </div>
+          </div>
         </div>
         <div class="field">
-          <label for="schoolSelect">学校</label>
-          <select id="schoolSelect"><option value="all">全部学校</option></select>
+          <label>学校（可多选）</label>
+          <div class="ms-wrap" id="schoolMs">
+            <button type="button" class="ms-trigger" id="schoolTrigger">全部学校</button>
+            <div class="ms-menu">
+              <div class="ms-search"><input type="text" id="schoolSearch" placeholder="搜索学校…" /></div>
+              <div class="ms-actions">
+                <button type="button" id="schoolSelectAll">全选</button>
+                <button type="button" id="schoolClear">清空</button>
+              </div>
+              <div class="ms-list" id="schoolList"></div>
+            </div>
+          </div>
         </div>
         <div class="field">
           <label for="yearSelect">建成年份</label>
@@ -308,7 +438,7 @@
 
       <div class="filter-row-2">
         <div class="pill-group" id="tierPills">
-          <span class="group-label">梯队：</span>
+          <span class="group-label">梯队（可多选）：</span>
           <button class="pill active" data-tier="all">全部 (52)</button>
           <button class="pill top" data-tier="top">TOP学校 (9)</button>
           <button class="pill tier1" data-tier="tier1">一梯队 (11)</button>
@@ -317,12 +447,12 @@
         </div>
 
         <div class="pill-group" id="budgetPresets">
-          <span class="group-label">快捷预算：</span>
-          <button class="pill active" data-min="" data-max="">不限</button>
-          <button class="pill" data-min="" data-max="600">600万内</button>
-          <button class="pill" data-min="" data-max="1000">1,000万内</button>
-          <button class="pill" data-min="1000" data-max="2000">1,000–2,000万</button>
-          <button class="pill" data-min="2000" data-max="">2,000万+</button>
+          <span class="group-label">快捷预算（可多选）：</span>
+          <button class="pill active" data-budget="all">不限</button>
+          <button class="pill" data-budget="b600">600万内</button>
+          <button class="pill" data-budget="b1000">1,000万内</button>
+          <button class="pill" data-budget="b1000_2000">1,000–2,000万</button>
+          <button class="pill" data-budget="b2000p">2,000万+</button>
         </div>
       </div>
 
@@ -415,24 +545,120 @@
       });
     });
 
-    // Populate dropdowns
+    // Multi-select filter state
+    const BUDGET_RANGES = {
+      b600: [null, 600],
+      b1000: [null, 1000],
+      b1000_2000: [1000, 2000],
+      b2000p: [2000, null]
+    };
+
     const areas = [...new Set(schools.map((s) => s.area))];
-    const areaSelect = document.getElementById("areaSelect");
-    areas.forEach((a) => {
-      const opt = document.createElement("option");
-      opt.value = a; opt.textContent = a;
-      areaSelect.appendChild(opt);
-    });
+    const selectedTiers = new Set();     // empty means all
+    const selectedAreas = new Set();     // empty means all
+    const selectedSchools = new Set();   // empty means all
+    const selectedBudgets = new Set();   // empty means all
 
-    const schoolSelect = document.getElementById("schoolSelect");
-    schools.forEach((s) => {
-      const opt = document.createElement("option");
-      opt.value = s.id; opt.textContent = `[${s.tierLabel}] ${s.shortName}`;
-      schoolSelect.appendChild(opt);
-    });
-
-    let state = { tier: "all", sortKey: "totalMin", sortDir: "asc" };
+    let state = { sortKey: "totalMin", sortDir: "asc" };
     let currentFiltered = [];
+
+    function renderMultiSelect(opts) {
+      const { listEl, triggerEl, searchEl, items, selectedSet, allLabel, unitLabel } = opts;
+      const kw = (searchEl.value || "").trim().toLowerCase();
+      const visible = items.filter((it) => !kw || it.label.toLowerCase().includes(kw));
+      listEl.innerHTML = visible.map((it) => `
+        <label class="ms-opt">
+          <input type="checkbox" value="${it.value}" ${selectedSet.has(it.value) ? "checked" : ""} />
+          <span class="ms-opt-label" title="${it.label}">${it.label}</span>
+        </label>
+      `).join("") || `<div style="padding:10px;text-align:center;color:var(--text-muted);font-size:12px;">无匹配项</div>`;
+
+      listEl.querySelectorAll('input[type="checkbox"]').forEach((cb) => {
+        cb.addEventListener("change", () => {
+          if (cb.checked) selectedSet.add(cb.value);
+          else selectedSet.delete(cb.value);
+          updateTrigger();
+          render();
+        });
+      });
+
+      function updateTrigger() {
+        if (selectedSet.size === 0) {
+          triggerEl.textContent = allLabel;
+          triggerEl.classList.remove("has-value");
+        } else if (selectedSet.size === 1) {
+          const val = [...selectedSet][0];
+          const found = items.find((i) => i.value === val);
+          triggerEl.textContent = found ? found.short || found.label : `已选 1 ${unitLabel}`;
+          triggerEl.classList.add("has-value");
+        } else {
+          triggerEl.textContent = `已选 ${selectedSet.size} ${unitLabel}`;
+          triggerEl.classList.add("has-value");
+        }
+      }
+      updateTrigger();
+    }
+
+    const areaItems = areas.map((a) => ({ value: a, label: a, short: a }));
+    const schoolItems = schools.map((s) => ({ value: s.id, label: `[${s.tierLabel}] ${s.shortName}`, short: s.shortName }));
+
+    const areaCfg = {
+      listEl: document.getElementById("areaList"),
+      triggerEl: document.getElementById("areaTrigger"),
+      searchEl: document.getElementById("areaSearch"),
+      items: areaItems,
+      selectedSet: selectedAreas,
+      allLabel: "全部片区",
+      unitLabel: "个片区"
+    };
+    const schoolCfg = {
+      listEl: document.getElementById("schoolList"),
+      triggerEl: document.getElementById("schoolTrigger"),
+      searchEl: document.getElementById("schoolSearch"),
+      items: schoolItems,
+      selectedSet: selectedSchools,
+      allLabel: "全部学校",
+      unitLabel: "所学校"
+    };
+
+    renderMultiSelect(areaCfg);
+    renderMultiSelect(schoolCfg);
+
+    // Dropdown open/close handling
+    [["areaMs", "areaTrigger"], ["schoolMs", "schoolTrigger"]].forEach(([wrapId, trigId]) => {
+      const wrap = document.getElementById(wrapId);
+      document.getElementById(trigId).addEventListener("click", (e) => {
+        e.stopPropagation();
+        document.querySelectorAll(".ms-wrap").forEach((w) => {
+          if (w !== wrap) w.classList.remove("open");
+        });
+        wrap.classList.toggle("open");
+      });
+      wrap.querySelector(".ms-menu").addEventListener("click", (e) => e.stopPropagation());
+    });
+    document.addEventListener("click", () => {
+      document.querySelectorAll(".ms-wrap").forEach((w) => w.classList.remove("open"));
+    });
+
+    document.getElementById("areaSearch").addEventListener("input", () => renderMultiSelect(areaCfg));
+    document.getElementById("schoolSearch").addEventListener("input", () => renderMultiSelect(schoolCfg));
+
+    document.getElementById("areaSelectAll").addEventListener("click", () => {
+      areaItems.forEach((i) => selectedAreas.add(i.value));
+      renderMultiSelect(areaCfg); render();
+    });
+    document.getElementById("areaClear").addEventListener("click", () => {
+      selectedAreas.clear();
+      renderMultiSelect(areaCfg); render();
+    });
+    document.getElementById("schoolSelectAll").addEventListener("click", () => {
+      schoolItems.forEach((i) => selectedSchools.add(i.value));
+      renderMultiSelect(schoolCfg); render();
+    });
+    document.getElementById("schoolClear").addEventListener("click", () => {
+      selectedSchools.clear();
+      renderMultiSelect(schoolCfg); render();
+    });
 
     function getFilters() {
       const numOrNull = (id) => {
@@ -441,8 +667,6 @@
       };
       return {
         q: document.getElementById("searchInput").value.trim().toLowerCase(),
-        area: areaSelect.value,
-        school: schoolSelect.value,
         minYear: Number(document.getElementById("yearSelect").value),
         totalMin: numOrNull("totalMinInput"),
         totalMax: numOrNull("totalMaxInput"),
@@ -451,14 +675,26 @@
       };
     }
 
+    function matchesAnyBudget(r) {
+      if (selectedBudgets.size === 0) return true;
+      for (const bKey of selectedBudgets) {
+        const [bMin, bMax] = BUDGET_RANGES[bKey];
+        const okMin = bMin === null || r.totalMax >= bMin;
+        const okMax = bMax === null || r.totalMin <= bMax;
+        if (okMin && okMax) return true;
+      }
+      return false;
+    }
+
     function render() {
       const f = getFilters();
       const filtered = allRows.filter((r) => {
-        if (state.tier !== "all" && r.tier !== state.tier) return false;
-        if (f.area !== "all" && r.area !== f.area) return false;
-        if (f.school !== "all" && r.schoolId !== f.school) return false;
+        if (selectedTiers.size > 0 && !selectedTiers.has(r.tier)) return false;
+        if (selectedAreas.size > 0 && !selectedAreas.has(r.area)) return false;
+        if (selectedSchools.size > 0 && !selectedSchools.has(r.schoolId)) return false;
         if (f.minYear && r.year < f.minYear) return false;
-        // Overlap matching for price ranges
+        if (!matchesAnyBudget(r)) return false;
+        // Overlap matching for custom price ranges
         if (f.totalMin !== null && r.totalMax < f.totalMin) return false;
         if (f.totalMax !== null && r.totalMin > f.totalMax) return false;
         if (f.unitMin !== null && r.unitMax < f.unitMin) return false;
@@ -535,29 +771,52 @@
     }
 
     // Bind events
-    ["searchInput", "areaSelect", "schoolSelect", "yearSelect", "totalMinInput", "totalMaxInput", "unitMinInput", "unitMaxInput"].forEach((id) => {
+    ["searchInput", "yearSelect", "totalMinInput", "totalMaxInput", "unitMinInput", "unitMaxInput"].forEach((id) => {
       document.getElementById(id).addEventListener("input", () => {
-        if (id === "totalMinInput" || id === "totalMaxInput") {
-          document.querySelectorAll("#budgetPresets .pill").forEach((p) => p.classList.remove("active"));
-        }
         render();
       });
     });
+
+    function syncTierPillsUI() {
+      const allBtn = document.querySelector('#tierPills .pill[data-tier="all"]');
+      allBtn.classList.toggle("active", selectedTiers.size === 0);
+      document.querySelectorAll('#tierPills .pill:not([data-tier="all"])').forEach((b) => {
+        b.classList.toggle("active", selectedTiers.has(b.dataset.tier));
+      });
+    }
 
     document.querySelectorAll("#tierPills .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.tier = btn.dataset.tier;
-        document.querySelectorAll("#tierPills .pill").forEach((b) => b.classList.toggle("active", b.dataset.tier === state.tier));
+        const t = btn.dataset.tier;
+        if (t === "all") {
+          selectedTiers.clear();
+        } else {
+          if (selectedTiers.has(t)) selectedTiers.delete(t);
+          else selectedTiers.add(t);
+        }
+        syncTierPillsUI();
         render();
       });
     });
 
+    function syncBudgetPillsUI() {
+      const allBtn = document.querySelector('#budgetPresets .pill[data-budget="all"]');
+      allBtn.classList.toggle("active", selectedBudgets.size === 0);
+      document.querySelectorAll('#budgetPresets .pill:not([data-budget="all"])').forEach((b) => {
+        b.classList.toggle("active", selectedBudgets.has(b.dataset.budget));
+      });
+    }
+
     document.querySelectorAll("#budgetPresets .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.getElementById("totalMinInput").value = btn.dataset.min;
-        document.getElementById("totalMaxInput").value = btn.dataset.max;
-        document.querySelectorAll("#budgetPresets .pill").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
+        const bKey = btn.dataset.budget;
+        if (bKey === "all") {
+          selectedBudgets.clear();
+        } else {
+          if (selectedBudgets.has(bKey)) selectedBudgets.delete(bKey);
+          else selectedBudgets.add(bKey);
+        }
+        syncBudgetPillsUI();
         render();
       });
     });
@@ -579,16 +838,22 @@
 
     document.getElementById("resetBtn").addEventListener("click", () => {
       document.getElementById("searchInput").value = "";
-      areaSelect.value = "all";
-      schoolSelect.value = "all";
+      document.getElementById("areaSearch").value = "";
+      document.getElementById("schoolSearch").value = "";
       document.getElementById("yearSelect").value = "0";
       document.getElementById("totalMinInput").value = "";
       document.getElementById("totalMaxInput").value = "";
       document.getElementById("unitMinInput").value = "";
       document.getElementById("unitMaxInput").value = "";
-      state = { tier: "all", sortKey: "totalMin", sortDir: "asc" };
-      document.querySelectorAll("#tierPills .pill").forEach((b) => b.classList.toggle("active", b.dataset.tier === "all"));
-      document.querySelectorAll("#budgetPresets .pill").forEach((b, i) => b.classList.toggle("active", i === 0));
+      selectedTiers.clear();
+      selectedAreas.clear();
+      selectedSchools.clear();
+      selectedBudgets.clear();
+      state = { sortKey: "totalMin", sortDir: "asc" };
+      syncTierPillsUI();
+      syncBudgetPillsUI();
+      renderMultiSelect(areaCfg);
+      renderMultiSelect(schoolCfg);
       render();
     });
 
