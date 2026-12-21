@@ -695,16 +695,16 @@
 
     <div class="view-bar">
       <div class="segmented" role="tablist">
-        <button class="seg-btn active" id="viewSchoolBtn" data-view="school">🏫 按小学梯队</button>
-        <button class="seg-btn" id="viewJuniorBtn" data-view="junior">🏛 按初中对口</button>
+        <button class="seg-btn active" id="viewJuniorBtn" data-view="junior">🏛 按初中对口</button>
+        <button class="seg-btn" id="viewSchoolBtn" data-view="school">🏫 按小学梯队</button>
         <button class="seg-btn" id="viewFlatBtn" data-view="flat">📋 按小区明细</button>
       </div>
 
       <div class="jump-bar" id="jumpBar"></div>
     </div>
 
-    <div id="schoolViewContainer"></div>
-    <div id="juniorViewContainer" style="display:none;"></div>
+    <div id="juniorViewContainer"></div>
+    <div id="schoolViewContainer" style="display:none;"></div>
 
     <section class="table-card" id="flatViewContainer" style="display:none;">
       <div class="table-scroll">
@@ -805,7 +805,7 @@
     const collapsedTiers = new Set();
     const expandedSchools = new Set();
 
-    let viewMode = "school"; // "school" | "junior" | "flat"
+    let viewMode = "junior"; // "junior" | "school" | "flat"
     let sxsyOnly = false;
     let sgnOnly = false;
     let szmOnly = false;
