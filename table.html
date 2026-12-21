@@ -1067,7 +1067,7 @@
         btn.addEventListener("click", () => {
           const t = btn.dataset.jump;
           collapsedTiers.delete(t);
-          if (viewMode === "junior") renderJuniorView(currentFiltered);
+          if (viewMode === "junior") renderJuniorView(window._nonTierFiltered || currentFiltered);
           else renderSchoolView(currentFiltered);
           const target = document.getElementById(`tier-sec-${t}`);
           if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1078,7 +1078,7 @@
         if (activeKeys.every((k) => collapsedTiers.has(k))) activeKeys.forEach((k) => collapsedTiers.delete(k));
         else activeKeys.forEach((k) => collapsedTiers.add(k));
         renderJumpBar();
-        if (viewMode === "junior") renderJuniorView(currentFiltered);
+        if (viewMode === "junior") renderJuniorView(window._nonTierFiltered || currentFiltered);
         else renderSchoolView(currentFiltered);
       });
     }
@@ -1231,82 +1231,89 @@
         </section>`;
     }
 
-    function renderJuniorView(filtered) {
+    function renderJuniorView(nonTierFiltered) {
       const container = document.getElementById("juniorViewContainer");
       const bySchool = new Map();
-      filtered.forEach((r) => {
+      nonTierFiltered.forEach((r) => {
         if (!bySchool.has(r.schoolId)) bySchool.set(r.schoolId, []);
         bySchool.get(r.schoolId).push(r);
       });
 
-      const sxsyOrder = ["sz_shiyan_xx", "liyuan_bh", "baihua"];
-      const sgnOrder = ["donghai_sy", "shenwai_xx", "liyuan_wy_xm", "liyuan_wy_e", "hongling_sy", "qiaoxiang_xx"];
-      const szmOrder = ["lh_jintian", "lh_cuibei", "lh_shuitian"];
+      const showTier = (t) => selectedTiers.size === 0 || selectedTiers.has(t);
+      let html = "";
 
       // Group 1: TOP (5所)
-      const topCollapsed = collapsedTiers.has("j-top");
-      let topInner = "";
-      topInner += renderLinkedJuniorSection("sxsy", "深圳实验学校初中部 · 对口小学（百花片区）", "福田区", sxsyOrder, "深圳小升初按<strong>房产所在地段</strong>入学（非按毕业小学直升）；以下 3 所小学对应的百花片区住宅，初中均主要对口<strong>深圳实验学校初中部</strong>。", bySchool, "sxsy");
-      topInner += renderLinkedJuniorSection("sgn", "深圳高级中学南校区初中部 · 主要重合小学", "福田区", sgnOrder, "⚠️ <strong>同校不同盘，初中可能不同</strong>（如红岭实验小学中：万科臻山府/天健公馆偏深高南，而雅福居对口侨香学校初中部）。请以<strong>福田教育网</strong>房屋编码查询为准。", bySchool, "sgn");
-      topInner += renderLinkedJuniorSection("szm", "深圳中学初中部 · 对口小学（罗湖区）", "罗湖区", szmOrder, "⚠️ 深圳中学初中部（市属）地段内主要受理 <strong>A、B 类</strong>毕业生申请；未录取或其它类别通常分流至<strong>东湖中学</strong>等周边公办校。", bySchool, "szm");
+      if (showTier("top")) {
+        const sxsyOrder = ["sz_shiyan_xx", "liyuan_bh", "baihua"];
+        const sgnOrder = ["donghai_sy", "shenwai_xx", "liyuan_wy_xm", "liyuan_wy_e", "hongling_sy", "qiaoxiang_xx"];
+        const szmOrder = ["lh_jintian", "lh_cuibei", "lh_shuitian"];
+        const topCollapsed = collapsedTiers.has("j-top");
+        let topInner = "";
+        topInner += renderLinkedJuniorSection("sxsy", "深圳实验学校初中部 · 对口小学（百花片区）", "福田区", sxsyOrder, "深圳小升初按<strong>房产所在地段</strong>入学（非按毕业小学直升）；以下 3 所小学对应的百花片区住宅，初中均主要对口<strong>深圳实验学校初中部</strong>。", bySchool, "sxsy");
+        topInner += renderLinkedJuniorSection("sgn", "深圳高级中学南校区初中部 · 主要重合小学", "福田区", sgnOrder, "⚠️ <strong>同校不同盘，初中可能不同</strong>（如红岭实验小学中：万科臻山府/天健公馆偏深高南，而雅福居对口侨香学校初中部）。请以<strong>福田教育网</strong>房屋编码查询为准。", bySchool, "sgn");
+        topInner += renderLinkedJuniorSection("szm", "深圳中学初中部 · 对口小学（罗湖区）", "罗湖区", szmOrder, "⚠️ 深圳中学初中部（市属）地段内主要受理 <strong>A、B 类</strong>毕业生申请；未录取或其它类别通常分流至<strong>东湖中学</strong>等周边公办校。", bySchool, "szm");
 
-      if (!sxsyOnly && !sgnOnly && !szmOnly) {
-        const swCollapsed = collapsedTiers.has("sw");
-        topInner += `
-          <section class="tier-section sw ${swCollapsed ? "collapsed" : ""}" id="tier-sec-sw">
-            <div class="tier-header" data-toggle-tier="sw">
-              <div class="tier-title">
-                <span class="caret">▾</span>
-                <span>🏛 深圳外国语学校初中部（深外 · 福田/罗湖摇号）</span>
-                <span class="badge top">TOP学校</span>
-                <span class="watch-badge">⚠ 政策变化大 · 需观察</span>
+        if (!sxsyOnly && !sgnOnly && !szmOnly) {
+          const swCollapsed = collapsedTiers.has("sw");
+          topInner += `
+            <section class="tier-section sw ${swCollapsed ? "collapsed" : ""}" id="tier-sec-sw">
+              <div class="tier-header" data-toggle-tier="sw">
+                <div class="tier-title">
+                  <span class="caret">▾</span>
+                  <span>🏛 深圳外国语学校初中部（深外 · 福田/罗湖摇号）</span>
+                  <span class="badge top">TOP学校</span>
+                  <span class="watch-badge">⚠ 政策变化大 · 需观察</span>
+                </div>
+                <div class="tier-meta"><span>非单一学区房路线 · 630人/年</span><span>${swCollapsed ? "点击展开" : "点击收起"}</span></div>
               </div>
-              <div class="tier-meta"><span>非单一学区房路线 · 630人/年</span><span>${swCollapsed ? "点击展开" : "点击收起"}</span></div>
-            </div>
-            <div class="tier-body">
-              <div class="policy-grid">
-                <div class="policy-box"><div class="p-lbl">2026年重大变化</div><div class="p-val">取消英语特色选拔考试，全面转向阳光招生</div></div>
-                <div class="policy-box"><div class="p-lbl">招生名额（总 630 人）</div><div class="p-val">100 人小语种考察 + 530 人电脑摇号（福田 305 / 罗湖 225）</div></div>
-                <div class="policy-box"><div class="p-lbl">报考门槛</div><div class="p-val">福田 / 罗湖小学学籍即可（不限深户，租房也有机会）</div></div>
-                <div class="policy-box"><div class="p-lbl">兜底机制</div><div class="p-val">提前志愿摇号；未中不影响本区其他公办积分录取</div></div>
+              <div class="tier-body">
+                <div class="policy-grid">
+                  <div class="policy-box"><div class="p-lbl">2026年重大变化</div><div class="p-val">取消英语特色选拔考试，全面转向阳光招生</div></div>
+                  <div class="policy-box"><div class="p-lbl">招生名额（总 630 人）</div><div class="p-val">100 人小语种考察 + 530 人电脑摇号（福田 305 / 罗湖 225）</div></div>
+                  <div class="policy-box"><div class="p-lbl">报考门槛</div><div class="p-val">福田 / 罗湖小学学籍即可（不限深户，租房也有机会）</div></div>
+                  <div class="policy-box"><div class="p-lbl">兜底机制</div><div class="p-val">提前志愿摇号；未中不影响本区其他公办积分录取</div></div>
+                </div>
               </div>
-            </div>
-          </section>`;
+            </section>`;
 
-        const bwCollapsed = collapsedTiers.has("bw");
-        topInner += `
-          <section class="tier-section bw ${bwCollapsed ? "collapsed" : ""}" id="tier-sec-bw">
-            <div class="tier-header" data-toggle-tier="bw">
-              <div class="tier-title">
-                <span class="caret">▾</span>
-                <span>🏛 百合外国语学校（百外 · 龙岗区民办）</span>
-                <span class="badge top">TOP学校</span>
-                <span class="watch-badge">⚠ 政策变化大 · 需观察</span>
+          const bwCollapsed = collapsedTiers.has("bw");
+          topInner += `
+            <section class="tier-section bw ${bwCollapsed ? "collapsed" : ""}" id="tier-sec-bw">
+              <div class="tier-header" data-toggle-tier="bw">
+                <div class="tier-title">
+                  <span class="caret">▾</span>
+                  <span>🏛 百合外国语学校（百外 · 龙岗区民办）</span>
+                  <span class="badge top">TOP学校</span>
+                  <span class="watch-badge">⚠ 政策变化大 · 需观察</span>
+                </div>
+                <div class="tier-meta"><span>非学区房路线 · 龙岗区内招生</span><span>${bwCollapsed ? "点击展开" : "点击收起"}</span></div>
               </div>
-              <div class="tier-meta"><span>非学区房路线 · 龙岗区内招生</span><span>${bwCollapsed ? "点击展开" : "点击收起"}</span></div>
-            </div>
-            <div class="tier-body">
-              <div class="policy-grid">
-                <div class="policy-box"><div class="p-lbl">核心政策</div><div class="p-val">已取消跨区招生，严格限定龙岗区内生源</div></div>
-                <div class="policy-box"><div class="p-lbl">录取方式</div><div class="p-val">公民同招，超额全部电脑随机摇号（严禁考试/面谈掐尖）</div></div>
-                <div class="policy-box"><div class="p-lbl">与福田/罗湖关系</div><div class="p-val">福田、罗湖学籍生不能跨区报考；需持续观察政策动态</div></div>
+              <div class="tier-body">
+                <div class="policy-grid">
+                  <div class="policy-box"><div class="p-lbl">核心政策</div><div class="p-val">已取消跨区招生，严格限定龙岗区内生源</div></div>
+                  <div class="policy-box"><div class="p-lbl">录取方式</div><div class="p-val">公民同招，超额全部电脑随机摇号（严禁考试/面谈掐尖）</div></div>
+                  <div class="policy-box"><div class="p-lbl">与福田/罗湖关系</div><div class="p-val">福田、罗湖学籍生不能跨区报考；需持续观察政策动态</div></div>
+                </div>
               </div>
-            </div>
-          </section>`;
+            </section>`;
+        }
+
+        if (topInner) {
+          html += `
+            <div class="j-tier-group ${topCollapsed ? "collapsed" : ""}" id="tier-sec-j-top">
+              <div class="j-tier-banner top" data-toggle-tier="j-top">
+                <span><span class="caret">▾</span> TOP学校（5 所）</span>
+                <span style="font-size:12px;font-weight:600;opacity:0.8;">深圳外国语 · 深圳中学 · 深圳实验 · 深圳高级 · 百合外国语</span>
+              </div>
+              <div class="j-tier-content">${topInner}</div>
+            </div>`;
+        }
       }
-
-      let html = `
-        <div class="j-tier-group ${topCollapsed ? "collapsed" : ""}" id="tier-sec-j-top">
-          <div class="j-tier-banner top" data-toggle-tier="j-top">
-            <span><span class="caret">▾</span> TOP学校（5 所）</span>
-            <span style="font-size:12px;font-weight:600;opacity:0.8;">深圳外国语 · 深圳中学 · 深圳实验 · 深圳高级 · 百合外国语</span>
-          </div>
-          <div class="j-tier-content">${topInner}</div>
-        </div>`;
 
       // Groups 2-4: 第一梯队(16), 第二梯队(24), 第三梯队(29)
       if (!sxsyOnly && !sgnOnly && !szmOnly) {
-        ["tier1", "tier2", "quality"].forEach((key) => {
+        [["tier1", "tier1"], ["tier2", "tier2"], ["quality", "tier3"]].forEach(([key, filterTier]) => {
+          if (!showTier(filterTier)) return;
           const cfg = JUNIOR_TIER_LISTS[key];
           const secId = `j-${key}`;
           const collapsed = collapsedTiers.has(secId);
@@ -1334,8 +1341,11 @@
         });
       }
 
+      if (!html) {
+        html = `<div class="empty">当前筛选条件下没有匹配的初中梯队或学校，请调整筛选条件。</div>`;
+      }
       container.innerHTML = html;
-      bindSectionEvents(container, () => renderJuniorView(filtered));
+      bindSectionEvents(container, () => renderJuniorView(nonTierFiltered));
     }
 
     function renderFlatView(filtered) {
@@ -1368,12 +1378,11 @@
 
     function render() {
       const f = getFilters();
-      const filtered = allRows.filter((r) => {
+      const nonTierFiltered = allRows.filter((r) => {
         if (selectedDistricts.size > 0 && !selectedDistricts.has(r.district)) return false;
         if (sxsyOnly && !SXSY_JUNIOR_IDS.has(r.schoolId)) return false;
         if (sgnOnly && !SGN_JUNIOR_IDS.has(r.schoolId)) return false;
         if (szmOnly && !SZM_JUNIOR_IDS.has(r.schoolId)) return false;
-        if (selectedTiers.size > 0 && !selectedTiers.has(r.tier)) return false;
         if (selectedAreas.size > 0 && !selectedAreas.has(r.area)) return false;
         if (selectedSchools.size > 0 && !selectedSchools.has(r.schoolId)) return false;
         if (f.minYear && r.year < f.minYear) return false;
@@ -1388,7 +1397,9 @@
         }
         return true;
       });
+      const filtered = nonTierFiltered.filter((r) => selectedTiers.size === 0 || selectedTiers.has(r.tier));
       currentFiltered = filtered;
+      window._nonTierFiltered = nonTierFiltered;
 
       const matchedSchools = new Set(filtered.map((r) => r.schoolId)).size;
       document.getElementById("statSchools").textContent = `${matchedSchools} 所`;
@@ -1409,6 +1420,14 @@
       const flatWrap = document.getElementById("flatViewContainer");
 
       renderJumpBar();
+      if (viewMode === "junior") {
+        empty.style.display = "none";
+        schoolWrap.style.display = "none";
+        juniorWrap.style.display = "block";
+        flatWrap.style.display = "none";
+        renderJuniorView(nonTierFiltered);
+        return;
+      }
       if (!filtered.length) {
         empty.style.display = "block";
         schoolWrap.style.display = "none";
@@ -1422,11 +1441,6 @@
         juniorWrap.style.display = "none";
         flatWrap.style.display = "none";
         renderSchoolView(filtered);
-      } else if (viewMode === "junior") {
-        schoolWrap.style.display = "none";
-        juniorWrap.style.display = "block";
-        flatWrap.style.display = "none";
-        renderJuniorView(filtered);
       } else {
         schoolWrap.style.display = "none";
         juniorWrap.style.display = "none";
