@@ -1374,6 +1374,48 @@
         </div>
       </div>`;
 
+    const TIER1_JUNIOR_SCORES_HTML = `
+      <div class="top-score-card">
+        <div class="top-score-head" style="background:#f8fbff;color:#1d4ed8;">
+          <span>📊 一梯队初中近五年录取积分对比（2021–2026 参考）</span>
+          <span class="sub">注：公开/升学档案整理，多数区官方不统一公布固定分数线，最终以各区教育局当年公告为准</span>
+        </div>
+        <div class="table-scroll">
+          <table class="top-score-table">
+            <thead>
+              <tr>
+                <th style="min-width:165px;">初中名称</th>
+                <th>2021</th>
+                <th>2022</th>
+                <th>2023</th>
+                <th>2024</th>
+                <th>2025</th>
+                <th>2026</th>
+                <th style="min-width:185px;">录取说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>${distBadgeHtml("福田区")}<strong>红岭中学（园岭）</strong></td><td class="score-hi">80.5</td><td class="score-lo">79.1</td><td class="score-hi">81.9</td><td class="score-hi">81.4</td><td class="score-hi">高位</td><td style="color:var(--text-muted);">未统一公开</td><td style="text-align:left;color:var(--text-secondary);">福田老牌强校，热盘租房难覆盖</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>福田区外国语学校</strong></td><td class="score-lo">76.7</td><td colspan="2" style="color:var(--text-muted);">共享/分流</td><td class="score-lo">72.1</td><td style="color:var(--text-muted);">按校区</td><td style="color:var(--text-muted);">未统一公开</td><td style="text-align:left;color:var(--text-secondary);">2024 福保 88.6 / 景田 89.5</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>侨香学校（初中部）</strong></td><td class="score-lo">77</td><td class="score-lo">77</td><td class="score-hi">80</td><td class="score-lo">全录</td><td style="color:var(--text-muted);">按当年</td><td style="color:var(--text-muted);">未统一公开</td><td style="text-align:left;color:var(--text-secondary);">2024 一志愿基本全录</td></tr>
+              <tr><td>${distBadgeHtml("南山区")}<strong>深中南创</strong></td><td colspan="6" style="color:#1e40af;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">热度持续攀升，需提前布局购房</td></tr>
+              <tr><td>${distBadgeHtml("南山区")}<strong>麒麟中学</strong></td><td colspan="6" style="color:#1e40af;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">南山老牌头部，需硬 A 类/高积分</td></tr>
+              <tr><td>${distBadgeHtml("南山区")}<strong>南外高新</strong></td><td colspan="6" style="color:#1e40af;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">科技园核心长期紧张，需提前锁房</td></tr>
+              <tr><td>${distBadgeHtml("南山区")}<strong>海德学校</strong></td><td colspan="6" style="color:#1e40af;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">初中部常年高门槛，买房更稳妥</td></tr>
+              <tr><td>${distBadgeHtml("南山区")}<strong>育才二中</strong></td><td colspan="6" style="color:var(--text-secondary);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">蛇口老牌稳健，优质房产+常规社保</td></tr>
+              <tr><td>${distBadgeHtml("南山区")}<strong>育才三中</strong></td><td colspan="6" style="color:var(--text-secondary);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">蛇口老牌稳健，优质房产+常规社保</td></tr>
+              <tr><td>${distBadgeHtml("宝安区")}<strong>宝安中学</strong></td><td colspan="6" style="color:#92400e;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">宝安天花板，常年 A 类+高社保月数</td></tr>
+              <tr><td>${distBadgeHtml("宝安区")}<strong>宝安实验</strong></td><td colspan="6" style="color:#92400e;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">新安九年一贯热门，按当年类别积分</td></tr>
+              <tr><td>${distBadgeHtml("罗湖区")}<strong>翠园中学</strong></td><td colspan="6" style="color:#881337;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">罗湖13大学区核心，关注当年积分</td></tr>
+              <tr><td>${distBadgeHtml("罗湖区")}<strong>翠园东晓</strong></td><td colspan="6" style="color:#881337;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">罗湖公办前列，单校划片竞争高</td></tr>
+              <tr><td>${distBadgeHtml("龙岗区")}<strong>深中龙初</strong></td><td colspan="6" style="color:#5b21b6;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">龙岗标杆名校，关注锁定与购房年限</td></tr>
+              <tr><td>${distBadgeHtml("龙华区")}<strong>龙高北</strong></td><td colspan="6" style="color:#075985;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">龙华最紧张，常年一类购房拼社保</td></tr>
+              <tr><td>${distBadgeHtml("大鹏新区")}<strong>亚迪中学</strong></td><td colspan="6" style="color:#92400e;font-weight:600;">无学区积分线（民办九年一贯制）</td><td style="text-align:left;color:var(--text-secondary);">比亚迪投资/深中扶持，网上报名</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+
     const SCHOOL_SCORE_STRIPS = {
       sxsy: `<div class="score-strip"><strong>近五年录取积分：</strong>
         <span class="score-pill">2021 <b>91</b></span><span class="score-pill">2022 <b style="color:#047857;">79.3</b></span>
@@ -1562,7 +1604,7 @@
           const cfg = JUNIOR_TIER_LISTS[key];
           const secId = `j-${key}`;
           const collapsed = collapsedTiers.has(secId);
-          let inner = "";
+          let inner = key === "tier1" ? TIER1_JUNIOR_SCORES_HTML : "";
           cfg.linked.forEach((lnk) => {
             inner += renderLinkedJuniorSection(lnk.key, lnk.title, lnk.district, lnk.ids, lnk.note, bySchool, key);
           });
