@@ -74,7 +74,7 @@
     /* Compact stats strip */
     .stats {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(5, 1fr);
       gap: 10px;
       margin-bottom: 12px;
     }
@@ -672,7 +672,8 @@
     </header>
 
     <section class="stats">
-      <div class="stat"><span class="lbl">匹配学校</span><span class="val" id="statSchools">-</span></div>
+      <div class="stat"><span class="lbl">匹配初中</span><span class="val" id="statJunior">-</span></div>
+      <div class="stat"><span class="lbl">匹配小学</span><span class="val" id="statPrimary">-</span></div>
       <div class="stat"><span class="lbl">匹配小区</span><span class="val" id="statComms">-</span></div>
       <div class="stat"><span class="lbl">最低参考总价</span><span class="val" id="statMinTotal">-</span></div>
       <div class="stat"><span class="lbl">单价中位数</span><span class="val" id="statMedianUnit">-</span></div>
@@ -1496,8 +1497,42 @@
       currentFiltered = filtered;
       window._nonTierFiltered = nonTierFiltered;
 
-      const matchedSchools = new Set(filtered.map((r) => r.schoolId)).size;
-      document.getElementById("statSchools").textContent = `${matchedSchools} 所`;
+      const matchedPrimary = new Set(filtered.map((r) => r.schoolId)).size;
+      const bySchoolAll = new Map();
+      nonTierFiltered.forEach((r) => {
+        if (!bySchoolAll.has(r.schoolId)) bySchoolAll.set(r.schoolId, []);
+        bySchoolAll.get(r.schoolId).push(r);
+      });
+      const showTierStat = (t) => selectedTiers.size === 0 || selectedTiers.has(t);
+      const distOk = (dists) => selectedDistricts.size === 0 || dists.some((d) => selectedDistricts.has(d));
+      const noLock = !sxsyOnly && !sgnOnly && !szmOnly;
+      let matchedJunior = 0;
+
+      // TOP (5)
+      if (showTierStat("top")) {
+        if (["sz_shiyan_xx", "liyuan_bh", "baihua"].some((id) => bySchoolAll.has(id))) matchedJunior += 1;
+        if (["donghai_sy", "shenwai_xx", "liyuan_wy_xm", "liyuan_wy_e", "hongling_sy", "qiaoxiang_xx"].some((id) => bySchoolAll.has(id))) matchedJunior += 1;
+        if (["lh_jintian", "lh_cuibei", "lh_shuitian"].some((id) => bySchoolAll.has(id))) matchedJunior += 1;
+        if (noLock && distOk(["福田区", "罗湖区"])) matchedJunior += 1; // 深外初中
+        if (noLock && distOk(["龙岗区"])) matchedJunior += 1; // 百外
+      }
+      // Tier 1 / 2 / 3
+      if (noLock) {
+        [["tier1", "tier1"], ["tier2", "tier2"], ["quality", "tier3"]].forEach(([key, filterTier]) => {
+          if (!showTierStat(filterTier)) return;
+          const cfg = JUNIOR_TIER_LISTS[key];
+          cfg.linked.forEach((lnk) => {
+            if (lnk.ids.some((id) => bySchoolAll.has(id))) matchedJunior += 1;
+          });
+          if (cfg.extraPolicyCard && distOk(["大鹏新区"])) matchedJunior += 1; // 亚迪中学
+          cfg.others.forEach(([, d]) => {
+            if (distOk([`${d}区`, `${d}新区`])) matchedJunior += 1;
+          });
+        });
+      }
+
+      document.getElementById("statJunior").textContent = `${matchedJunior} 所`;
+      document.getElementById("statPrimary").textContent = `${matchedPrimary} 所`;
       document.getElementById("statComms").textContent = `${filtered.length} 个`;
       if (filtered.length) {
         const minTotal = Math.min(...filtered.map((r) => r.totalMin));
