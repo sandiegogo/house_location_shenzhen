@@ -300,6 +300,33 @@
       margin-bottom: 14px;
       overflow: hidden;
     }
+    .tier-section.sxsy { border-left: 4px solid #6d28d9; background: #fcfaff; }
+    .tier-section.sxsy .tier-header { background: linear-gradient(90deg, #f5f0ff 0%, #ffffff 100%); }
+    .tier-section.sxsy .tier-title { color: #5b21b6; }
+    .sxsy-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #f3e8ff;
+      color: #6d28d9;
+      border: 1px solid rgba(109, 40, 217, 0.25);
+      white-space: nowrap;
+      margin-left: 6px;
+    }
+    .pill.active.sxsy { background: #6d28d9; border-color: #6d28d9; color: #fff; }
+    .jump-chip.sxsy { background: #f3e8ff; color: #6d28d9; border-color: rgba(109,40,217,0.28); }
+    .sxsy-note {
+      font-size: 12px;
+      color: #5b21b6;
+      background: #f5f0ff;
+      border-bottom: 1px solid #e9ddff;
+      padding: 7px 16px;
+      line-height: 1.5;
+    }
+
     .tier-section.top { border-left: 4px solid var(--top); }
     .tier-section.tier1 { border-left: 4px solid var(--t1); }
     .tier-section.tier2 { border-left: 4px solid var(--t2); }
@@ -532,6 +559,8 @@
           <button class="pill" data-budget="b2000p">2,000万+</button>
         </div>
 
+        <button class="pill sxsy" id="sxsyOnlyBtn" title="仅筛选深圳实验学校初中部对口的 3 所百花片区小学">🏛 仅看深实验初中对口</button>
+
         <button class="adv-toggle" id="advToggleBtn" style="margin-left:auto;">⚙ 自定义价格区间 ▾</button>
         <button class="btn" id="resetBtn" style="height:28px; font-size:11.5px; padding:0 10px;">重置</button>
       </div>
@@ -560,6 +589,7 @@
 
       <div class="jump-bar" id="jumpBar">
         <span class="group-label">快速跳转：</span>
+        <button class="jump-chip sxsy" data-jump="sxsy">深实验初中对口</button>
         <button class="jump-chip top" data-jump="top">TOP</button>
         <button class="jump-chip tier1" data-jump="tier1">一梯队</button>
         <button class="jump-chip tier2" data-jump="tier2">二梯队</button>
@@ -602,6 +632,7 @@
 
   <script src="futian_data.js"></script>
   <script>
+    const SXSY_JUNIOR_IDS = new Set(["sz_shiyan_xx", "liyuan_bh", "baihua"]);
     const TIER_ORDER = ["top", "tier1", "tier2", "tier3"];
     const TIER_META = {
       top: { label: "TOP学校", rank: 1 },
@@ -664,6 +695,7 @@
     const expandedSchools = new Set();
 
     let viewMode = "school"; // "school" | "flat"
+    let sxsyOnly = false;
     let sortState = { key: "tierRank", dir: "asc" };
     let currentFiltered = [];
 
@@ -779,6 +811,64 @@
       </div>`;
     }
 
+    function renderSchoolRowAndDetail(school, rows, keyPrefix) {
+      const sortedRows = [...rows].sort((a, b) => a.totalMin - b.totalMin);
+      const minTotal = sortedRows[0].totalMin;
+      const minUnit = Math.min(...rows.map((r) => r.unitMin));
+      const maxUnit = Math.max(...rows.map((r) => r.unitMax));
+      const expKey = `${keyPrefix}:${school.id}`;
+      const isExp = expandedSchools.has(expKey);
+      const preview = sortedRows.slice(0, 5).map((r) => `<span class="preview-tag">${r.shortName}</span>`).join("");
+      const more = sortedRows.length > 5 ? `<span class="preview-more">+${sortedRows.length - 5} 个</span>` : "";
+      const sxsyTag = SXSY_JUNIOR_IDS.has(school.id) ? `<span class="sxsy-badge">对口深实验初中</span>` : "";
+
+      let block = `
+        <tr class="school-row ${isExp ? "expanded" : ""}" data-exp-key="${expKey}">
+          <td>
+            <div style="display:flex;align-items:center;">
+              <span class="expand-icon">▸</span>
+              <div>
+                <div class="name-cell">${school.name}${sxsyTag}</div>
+                <div class="sub-text">${school.address}</div>
+              </div>
+            </div>
+          </td>
+          <td style="white-space:nowrap;color:var(--text-secondary);">${school.area}</td>
+          <td style="white-space:nowrap;color:var(--text-muted);">${school.group}</td>
+          <td style="white-space:nowrap;font-weight:700;color:var(--primary);">${rows.length} 个</td>
+          <td class="unit-price">${minUnit}–${maxUnit} 万/㎡</td>
+          <td class="total-price">${minTotal.toLocaleString()} 万起</td>
+          <td><div class="preview-tags">${preview}${more}</div></td>
+        </tr>`;
+
+      if (isExp) {
+        const inner = sortedRows.map((r) => `
+          <tr>
+            <td class="name-cell">${r.name}</td>
+            <td style="white-space:nowrap;">${r.yearLabel}</td>
+            <td class="unit-price">${r.unitMin}–${r.unitMax} 万/㎡</td>
+            <td class="total-price">${r.totalLabel}</td>
+            <td>${r.layouts} <span style="color:var(--text-muted);">(${r.areaRange})</span></td>
+            <td style="white-space:nowrap;color:var(--text-secondary);">约 ${r.dist} m</td>
+            <td>${linksHtml(r.shortName)}</td>
+          </tr>`).join("");
+        block += `
+          <tr class="comm-detail-row">
+            <td colspan="7">
+              <table class="nested-table">
+                <thead>
+                  <tr>
+                    <th>对口小区</th><th>年份</th><th>参考单价</th><th>总价区间</th><th>主力户型 & 面积</th><th>距学校</th><th>看房链接</th>
+                  </tr>
+                </thead>
+                <tbody>${inner}</tbody>
+              </table>
+            </td>
+          </tr>`;
+      }
+      return block;
+    }
+
     function renderSchoolView(filtered) {
       const container = document.getElementById("schoolViewContainer");
       const byTier = { top: [], tier1: [], tier2: [], tier3: [] };
@@ -788,71 +878,65 @@
         bySchool.get(r.schoolId).push(r);
       });
 
+      const sxsyGroups = [];
       schools.forEach((s) => {
-        if (bySchool.has(s.id)) byTier[s.tier].push({ school: s, rows: bySchool.get(s.id) });
+        if (bySchool.has(s.id)) {
+          const entry = { school: s, rows: bySchool.get(s.id) };
+          byTier[s.tier].push(entry);
+          if (SXSY_JUNIOR_IDS.has(s.id)) sxsyGroups.push(entry);
+        }
       });
 
-      const html = TIER_ORDER.map((tier) => {
+      // Pinned top section: 深实验初中对应小学 (百花片区 3 所)
+      let sxsyHtml = "";
+      if (sxsyGroups.length) {
+        const sxsyComms = sxsyGroups.reduce((acc, g) => acc + g.rows.length, 0);
+        const collapsed = collapsedTiers.has("sxsy");
+        const order = ["sz_shiyan_xx", "liyuan_bh", "baihua"];
+        sxsyGroups.sort((a, b) => order.indexOf(a.school.id) - order.indexOf(b.school.id));
+        const bodyRows = sxsyGroups.map(({ school, rows }) => renderSchoolRowAndDetail(school, rows, "sxsy")).join("");
+        sxsyHtml = `
+          <section class="tier-section sxsy ${collapsed ? "collapsed" : ""}" id="tier-sec-sxsy" data-tier="sxsy">
+            <div class="tier-header" data-toggle-tier="sxsy">
+              <div class="tier-title">
+                <span class="caret">▾</span>
+                <span>🏛 深圳实验学校初中部 · 对口小学（百花片区）</span>
+              </div>
+              <div class="tier-meta">
+                <span>${sxsyGroups.length} 所小学 · ${sxsyComms} 个小区</span>
+                <span style="font-size:11px;opacity:0.75;">${collapsed ? "点击展开" : "点击收起"}</span>
+              </div>
+            </div>
+            <div class="sxsy-note">
+              深圳小升初按<strong>房产所在地段</strong>入学（非按毕业小学直升）；以下 3 所小学对应的百花片区住宅，初中均主要对口<strong>深圳实验学校初中部</strong>，点击学校行可展开全部学区房。
+            </div>
+            <div class="tier-body">
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th style="min-width:270px;">学校名称</th>
+                      <th>片区</th>
+                      <th>所属集团/类型</th>
+                      <th>匹配盘数</th>
+                      <th>单价范围</th>
+                      <th>最低总价</th>
+                      <th>代表对口小区（点击行展开全部）</th>
+                    </tr>
+                  </thead>
+                  <tbody>${bodyRows}</tbody>
+                </table>
+              </div>
+            </div>
+          </section>`;
+      }
+
+      const tiersHtml = sxsyOnly ? "" : TIER_ORDER.map((tier) => {
         const groups = byTier[tier];
         if (!groups.length) return "";
         const totalComms = groups.reduce((acc, g) => acc + g.rows.length, 0);
         const collapsed = collapsedTiers.has(tier);
-
-        const bodyRows = groups.map(({ school, rows }) => {
-          const sortedRows = [...rows].sort((a, b) => a.totalMin - b.totalMin);
-          const minTotal = sortedRows[0].totalMin;
-          const minUnit = Math.min(...rows.map((r) => r.unitMin));
-          const maxUnit = Math.max(...rows.map((r) => r.unitMax));
-          const isExp = expandedSchools.has(school.id);
-          const preview = sortedRows.slice(0, 5).map((r) => `<span class="preview-tag">${r.shortName}</span>`).join("");
-          const more = sortedRows.length > 5 ? `<span class="preview-more">+${sortedRows.length - 5} 个</span>` : "";
-
-          let block = `
-            <tr class="school-row ${isExp ? "expanded" : ""}" data-sid="${school.id}">
-              <td>
-                <div style="display:flex;align-items:center;">
-                  <span class="expand-icon">▸</span>
-                  <div>
-                    <div class="name-cell">${school.name}</div>
-                    <div class="sub-text">${school.address}</div>
-                  </div>
-                </div>
-              </td>
-              <td style="white-space:nowrap;color:var(--text-secondary);">${school.area}</td>
-              <td style="white-space:nowrap;color:var(--text-muted);">${school.group}</td>
-              <td style="white-space:nowrap;font-weight:700;color:var(--primary);">${rows.length} 个</td>
-              <td class="unit-price">${minUnit}–${maxUnit} 万/㎡</td>
-              <td class="total-price">${minTotal.toLocaleString()} 万起</td>
-              <td><div class="preview-tags">${preview}${more}</div></td>
-            </tr>`;
-
-          if (isExp) {
-            const inner = sortedRows.map((r) => `
-              <tr>
-                <td class="name-cell">${r.name}</td>
-                <td style="white-space:nowrap;">${r.yearLabel}</td>
-                <td class="unit-price">${r.unitMin}–${r.unitMax} 万/㎡</td>
-                <td class="total-price">${r.totalLabel}</td>
-                <td>${r.layouts} <span style="color:var(--text-muted);">(${r.areaRange})</span></td>
-                <td style="white-space:nowrap;color:var(--text-secondary);">约 ${r.dist} m</td>
-                <td>${linksHtml(r.shortName)}</td>
-              </tr>`).join("");
-            block += `
-              <tr class="comm-detail-row">
-                <td colspan="7">
-                  <table class="nested-table">
-                    <thead>
-                      <tr>
-                        <th>对口小区</th><th>年份</th><th>参考单价</th><th>总价区间</th><th>主力户型 & 面积</th><th>距学校</th><th>看房链接</th>
-                      </tr>
-                    </thead>
-                    <tbody>${inner}</tbody>
-                  </table>
-                </td>
-              </tr>`;
-          }
-          return block;
-        }).join("");
+        const bodyRows = groups.map(({ school, rows }) => renderSchoolRowAndDetail(school, rows, tier)).join("");
 
         return `
           <section class="tier-section ${tier} ${collapsed ? "collapsed" : ""}" id="tier-sec-${tier}" data-tier="${tier}">
@@ -871,7 +955,7 @@
                 <table>
                   <thead>
                     <tr>
-                      <th style="min-width:250px;">学校名称</th>
+                      <th style="min-width:270px;">学校名称</th>
                       <th>片区</th>
                       <th>所属集团/类型</th>
                       <th>匹配盘数</th>
@@ -887,7 +971,7 @@
           </section>`;
       }).join("");
 
-      container.innerHTML = html;
+      container.innerHTML = sxsyHtml + tiersHtml;
 
       container.querySelectorAll("[data-toggle-tier]").forEach((el) => {
         el.addEventListener("click", () => {
@@ -900,9 +984,9 @@
 
       container.querySelectorAll(".school-row").forEach((tr) => {
         tr.addEventListener("click", () => {
-          const sid = tr.dataset.sid;
-          if (expandedSchools.has(sid)) expandedSchools.delete(sid);
-          else expandedSchools.add(sid);
+          const key = tr.dataset.expKey;
+          if (expandedSchools.has(key)) expandedSchools.delete(key);
+          else expandedSchools.add(key);
           renderSchoolView(filtered);
         });
       });
@@ -938,6 +1022,7 @@
     function render() {
       const f = getFilters();
       const filtered = allRows.filter((r) => {
+        if (sxsyOnly && !SXSY_JUNIOR_IDS.has(r.schoolId)) return false;
         if (selectedTiers.size > 0 && !selectedTiers.has(r.tier)) return false;
         if (selectedAreas.size > 0 && !selectedAreas.has(r.area)) return false;
         if (selectedSchools.size > 0 && !selectedSchools.has(r.schoolId)) return false;
@@ -1028,6 +1113,13 @@
       });
     });
 
+    document.getElementById("sxsyOnlyBtn").addEventListener("click", () => {
+      sxsyOnly = !sxsyOnly;
+      document.getElementById("sxsyOnlyBtn").classList.toggle("active", sxsyOnly);
+      if (sxsyOnly) collapsedTiers.delete("sxsy");
+      render();
+    });
+
     document.getElementById("advToggleBtn").addEventListener("click", () => {
       const p = document.getElementById("advPanel");
       const open = p.classList.toggle("open");
@@ -1053,11 +1145,12 @@
     });
 
     document.getElementById("toggleAllTiersBtn").addEventListener("click", () => {
-      if (collapsedTiers.size === TIER_ORDER.length) {
+      const allKeys = ["sxsy", ...TIER_ORDER];
+      if (collapsedTiers.size === allKeys.length) {
         collapsedTiers.clear();
         document.getElementById("toggleAllTiersBtn").textContent = "折叠全部";
       } else {
-        TIER_ORDER.forEach((t) => collapsedTiers.add(t));
+        allKeys.forEach((t) => collapsedTiers.add(t));
         document.getElementById("toggleAllTiersBtn").textContent = "展开全部";
       }
       renderSchoolView(currentFiltered);
@@ -1088,6 +1181,8 @@
       document.getElementById("unitMinInput").value = "";
       document.getElementById("unitMaxInput").value = "";
       selectedTiers.clear(); selectedAreas.clear(); selectedSchools.clear(); selectedBudgets.clear();
+      sxsyOnly = false;
+      document.getElementById("sxsyOnlyBtn").classList.remove("active");
       sortState = { key: "tierRank", dir: "asc" };
       syncTierPills(); syncBudgetPills();
       renderMultiSelect(areaCfg); renderMultiSelect(schoolCfg);
