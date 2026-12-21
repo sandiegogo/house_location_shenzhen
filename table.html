@@ -15,10 +15,14 @@
       --border: #dfe7e3;
       --primary: #0d7a5f;
       --primary-soft: #e6f4ef;
+      --top: #b91c1c;
       --top-bg: #fef2f2;
-      --top-text: #b91c1c;
+      --t1: #1d4ed8;
       --t1-bg: #eff6ff;
-      --t1-text: #1d4ed8;
+      --t2: #c2410c;
+      --t2-bg: #fff7ed;
+      --t3: #15803d;
+      --t3-bg: #f0fdf4;
       --radius: 14px;
       --radius-sm: 9px;
       --shadow: 0 2px 10px rgba(15, 28, 22, 0.05);
@@ -33,95 +37,95 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .container { max-width: 1320px; margin: 0 auto; padding: 20px 18px 40px; }
+    .container { max-width: 1340px; margin: 0 auto; padding: 18px 18px 44px; }
 
     /* Header */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 12px;
       flex-wrap: wrap;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
-    .topbar h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
-    .topbar p { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+    .topbar h1 { font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+    .topbar p { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
     .nav-actions { display: flex; gap: 8px; flex-wrap: wrap; }
     .btn {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      height: 36px;
-      padding: 0 14px;
+      height: 34px;
+      padding: 0 13px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       text-decoration: none;
       cursor: pointer;
       transition: all 0.14s ease;
     }
     .btn:hover { border-color: #9cb8ac; color: var(--primary); }
-    .btn-primary {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
     .btn-primary:hover { background: #0a634d; color: #fff; }
 
-    /* Stats */
+    /* Compact stats strip */
     .stats {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-      margin-bottom: 16px;
+      gap: 10px;
+      margin-bottom: 12px;
     }
     .stat {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 13px 16px;
+      border-radius: 12px;
+      padding: 10px 14px;
       box-shadow: var(--shadow);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
     }
-    .stat .val { font-size: 20px; font-weight: 800; color: var(--primary); font-variant-numeric: tabular-nums; }
-    .stat .lbl { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+    .stat .val { font-size: 19px; font-weight: 800; color: var(--primary); font-variant-numeric: tabular-nums; }
+    .stat .lbl { font-size: 11.5px; color: var(--text-muted); }
 
     /* Filters panel */
     .filter-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px 18px;
+      padding: 13px 16px;
       box-shadow: var(--shadow);
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
     .filter-row {
       display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: 1.4fr 1fr 1fr 0.9fr;
+      gap: 9px;
       align-items: end;
     }
     .filter-row-2 {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
       align-items: center;
-      padding-top: 10px;
+      padding-top: 9px;
       border-top: 1px dashed var(--border);
     }
-    .field { display: flex; flex-direction: column; gap: 4px; }
-    .field label { font-size: 11.5px; font-weight: 700; color: var(--text-secondary); }
+    .field { display: flex; flex-direction: column; gap: 3px; }
+    .field label { font-size: 11px; font-weight: 700; color: var(--text-secondary); }
     .field input, .field select {
-      height: 36px;
-      padding: 0 11px;
+      height: 34px;
+      padding: 0 10px;
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text);
       background: var(--surface-soft);
       outline: none;
@@ -136,11 +140,11 @@
     .ms-wrap { position: relative; }
     .ms-trigger {
       width: 100%;
-      height: 36px;
-      padding: 0 30px 0 11px;
+      height: 34px;
+      padding: 0 28px 0 10px;
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      font-size: 13px;
+      font-size: 12.5px;
       color: var(--text);
       background: var(--surface-soft);
       text-align: left;
@@ -161,11 +165,11 @@
     .ms-trigger::after {
       content: "▾";
       position: absolute;
-      right: 10px;
+      right: 9px;
       top: 50%;
       transform: translateY(-50%);
       color: var(--text-muted);
-      font-size: 12px;
+      font-size: 11px;
     }
     .ms-menu {
       display: none;
@@ -173,80 +177,31 @@
       top: calc(100% + 5px);
       left: 0;
       right: 0;
-      min-width: 220px;
-      background: #ffffff;
+      min-width: 225px;
+      background: #fff;
       border: 1px solid var(--border);
       border-radius: 12px;
       box-shadow: 0 12px 32px rgba(15, 28, 22, 0.16);
-      z-index: 500;
+      z-index: 600;
       overflow: hidden;
     }
     .ms-wrap.open .ms-menu { display: block; }
-    .ms-search {
-      padding: 8px;
-      border-bottom: 1px solid var(--border);
-      background: #fafcfb;
-    }
-    .ms-search input {
-      width: 100%;
-      height: 30px !important;
-      padding: 0 9px !important;
-      font-size: 12px !important;
-      border-radius: 7px !important;
-    }
-    .ms-actions {
-      display: flex;
-      justify-content: space-between;
-      padding: 6px 10px;
-      border-bottom: 1px solid #edf2ef;
-      font-size: 11.5px;
-      background: #fafcfb;
-    }
-    .ms-actions button {
-      border: none;
-      background: transparent;
-      color: var(--primary);
-      font-weight: 600;
-      cursor: pointer;
-      padding: 2px 4px;
-    }
+    .ms-search { padding: 7px; border-bottom: 1px solid var(--border); background: #fafcfb; }
+    .ms-search input { width: 100%; height: 29px !important; padding: 0 8px !important; font-size: 12px !important; border-radius: 7px !important; }
+    .ms-actions { display: flex; justify-content: space-between; padding: 5px 10px; border-bottom: 1px solid #edf2ef; font-size: 11px; background: #fafcfb; }
+    .ms-actions button { border: none; background: transparent; color: var(--primary); font-weight: 600; cursor: pointer; padding: 2px 4px; }
     .ms-actions button:hover { text-decoration: underline; }
-    .ms-list {
-      max-height: 240px;
-      overflow-y: auto;
-      padding: 5px 6px;
-    }
-    .ms-opt {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      padding: 6px 8px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      color: var(--text);
-      cursor: pointer;
-      user-select: none;
-    }
+    .ms-list { max-height: 230px; overflow-y: auto; padding: 5px; }
+    .ms-opt { display: flex; align-items: center; gap: 7px; padding: 5px 8px; border-radius: 7px; font-size: 12px; cursor: pointer; user-select: none; }
     .ms-opt:hover { background: var(--surface-soft); }
-    .ms-opt input[type="checkbox"] {
-      width: 14px;
-      height: 14px;
-      accent-color: var(--primary);
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .ms-opt-label {
-      flex: 1;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
+    .ms-opt input[type="checkbox"] { width: 14px; height: 14px; accent-color: var(--primary); cursor: pointer; flex-shrink: 0; }
+    .ms-opt-label { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-    .pill-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-    .group-label { font-size: 11.5px; font-weight: 700; color: var(--text-muted); margin-right: 2px; }
+    .pill-group { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .group-label { font-size: 11px; font-weight: 700; color: var(--text-muted); margin-right: 2px; }
     .pill {
-      padding: 4px 11px;
-      font-size: 12px;
+      padding: 4px 10px;
+      font-size: 11.5px;
       font-weight: 600;
       border-radius: 999px;
       border: 1px solid var(--border);
@@ -257,32 +212,213 @@
     }
     .pill:hover { border-color: #9cb8ac; color: var(--text); }
     .pill.active { background: #15211c; border-color: #15211c; color: #fff; }
-    .pill.active.top { background: #b91c1c; border-color: #b91c1c; }
-    .pill.active.tier1 { background: #1d4ed8; border-color: #1d4ed8; }
-    .pill.active.tier2 { background: #c2410c; border-color: #c2410c; }
-    .pill.active.tier3 { background: #15803d; border-color: #15803d; }
+    .pill.active.top { background: var(--top); border-color: var(--top); }
+    .pill.active.tier1 { background: var(--t1); border-color: var(--t1); }
+    .pill.active.tier2 { background: var(--t2); border-color: var(--t2); }
+    .pill.active.tier3 { background: var(--t3); border-color: var(--t3); }
 
-    .range-inline {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .adv-toggle {
+      border: none;
+      background: transparent;
+      color: var(--primary);
       font-size: 12px;
-      color: var(--text-secondary);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 3px 6px;
     }
+    .adv-panel {
+      display: none;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      padding-top: 9px;
+      border-top: 1px dashed var(--border);
+    }
+    .adv-panel.open { display: flex; }
+
+    .range-inline { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--text-secondary); }
     .range-inline input {
-      width: 78px;
-      height: 30px;
-      padding: 0 8px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      font-size: 12.5px;
-      background: var(--surface-soft);
-      outline: none;
-      font-variant-numeric: tabular-nums;
+      width: 74px; height: 30px; padding: 0 7px; border: 1px solid var(--border);
+      border-radius: 7px; font-size: 12px; background: var(--surface-soft); outline: none; font-variant-numeric: tabular-nums;
     }
     .range-inline input:focus { background: #fff; border-color: var(--primary); }
 
-    /* Table */
+    /* View switcher & tier quick-jump bar */
+    .view-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .segmented {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      box-shadow: var(--shadow);
+    }
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .seg-btn.active { background: var(--primary); color: #fff; }
+    .seg-btn:hover:not(.active) { color: var(--text); background: var(--surface-soft); }
+
+    .jump-bar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .jump-chip {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.12s ease;
+    }
+    .jump-chip:hover { transform: translateY(-1px); }
+    .jump-chip.top { background: var(--top-bg); color: var(--top); border-color: rgba(185,28,28,0.22); }
+    .jump-chip.tier1 { background: var(--t1-bg); color: var(--t1); border-color: rgba(29,78,216,0.22); }
+    .jump-chip.tier2 { background: var(--t2-bg); color: var(--t2); border-color: rgba(194,65,12,0.22); }
+    .jump-chip.tier3 { background: var(--t3-bg); color: var(--t3); border-color: rgba(21,128,61,0.22); }
+
+    /* Tier-grouped school cards */
+    .tier-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
+      overflow: hidden;
+    }
+    .tier-section.top { border-left: 4px solid var(--top); }
+    .tier-section.tier1 { border-left: 4px solid var(--t1); }
+    .tier-section.tier2 { border-left: 4px solid var(--t2); }
+    .tier-section.tier3 { border-left: 4px solid var(--t3); }
+
+    .tier-header {
+      padding: 11px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      user-select: none;
+      border-bottom: 1px solid var(--border);
+    }
+    .tier-section.top .tier-header { background: #fffafa; }
+    .tier-section.tier1 .tier-header { background: #f8fbff; }
+    .tier-section.tier2 .tier-header { background: #fffbf6; }
+    .tier-section.tier3 .tier-header { background: #f7fdf9; }
+    .tier-section.collapsed .tier-header { border-bottom: none; }
+    .tier-section.collapsed .tier-body { display: none; }
+
+    .tier-title { display: flex; align-items: center; gap: 9px; font-size: 15px; font-weight: 800; }
+    .tier-section.top .tier-title { color: var(--top); }
+    .tier-section.tier1 .tier-title { color: var(--t1); }
+    .tier-section.tier2 .tier-title { color: var(--t2); }
+    .tier-section.tier3 .tier-title { color: var(--t3); }
+
+    .tier-meta { font-size: 12px; color: var(--text-muted); font-weight: 600; display: flex; align-items: center; gap: 8px; }
+    .caret { display: inline-block; transition: transform 0.16s ease; font-size: 12px; }
+    .tier-section.collapsed .caret { transform: rotate(-90deg); }
+
+    /* Tables */
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 860px; }
+    th {
+      background: #f4f7f5;
+      color: var(--text-secondary);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-align: left;
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+      user-select: none;
+    }
+    th.sortable { cursor: pointer; }
+    th.sortable:hover, th.sorted { color: var(--primary); }
+    td { padding: 10px 12px; border-bottom: 1px solid #edf2ef; vertical-align: middle; }
+    tr:last-child td { border-bottom: none; }
+
+    .school-row { cursor: pointer; transition: background 0.12s ease; }
+    .school-row:hover { background: #f6fbf9; }
+    .school-row.expanded { background: #f0f9f5; }
+    .expand-icon {
+      display: inline-flex;
+      width: 20px; height: 20px;
+      align-items: center; justify-content: center;
+      border-radius: 6px;
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+      font-size: 11px;
+      margin-right: 6px;
+      transition: transform 0.16s ease;
+    }
+    .school-row.expanded .expand-icon { transform: rotate(90deg); background: var(--primary); color: #fff; }
+
+    .comm-detail-row > td {
+      padding: 0 14px 12px 34px;
+      background: #fafcfb;
+      border-bottom: 1px solid var(--border);
+    }
+    .nested-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      min-width: 740px;
+      margin-top: 8px;
+      font-size: 12px;
+    }
+    .nested-table th { background: #f2f6f4; padding: 7px 10px; font-size: 11px; }
+    .nested-table td { padding: 8px 10px; }
+
+    .preview-tags { display: flex; flex-wrap: wrap; gap: 4px; max-width: 380px; }
+    .preview-tag {
+      font-size: 11px;
+      background: var(--surface-soft);
+      color: var(--text-secondary);
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+    .preview-more { font-size: 11px; color: var(--primary); font-weight: 600; padding: 2px 4px; }
+
+    .badge {
+      display: inline-flex; align-items: center; font-size: 10.5px; font-weight: 700;
+      padding: 2px 7px; border-radius: 6px; white-space: nowrap;
+    }
+    .badge.top { background: var(--top-bg); color: var(--top); border: 1px solid rgba(185,28,28,0.25); }
+    .badge.tier1 { background: var(--t1-bg); color: var(--t1); border: 1px solid rgba(29,78,216,0.22); }
+    .badge.tier2 { background: var(--t2-bg); color: var(--t2); border: 1px solid rgba(194,65,12,0.22); }
+    .badge.tier3 { background: var(--t3-bg); color: var(--t3); border: 1px solid rgba(21,128,61,0.22); }
+
+    .unit-price { font-weight: 700; color: #c2410c; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .total-price { font-weight: 700; color: #15803d; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .name-cell { font-weight: 700; color: var(--text); }
+    .sub-text { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+    .links { display: flex; gap: 4px; flex-wrap: nowrap; }
+    .link-chip {
+      font-size: 10.5px; font-weight: 600; color: var(--primary);
+      background: var(--primary-soft); border: 1px solid rgba(13,122,95,0.22);
+      padding: 2px 6px; border-radius: 5px; text-decoration: none; white-space: nowrap;
+    }
+    .link-chip:hover { background: var(--primary); color: #fff; }
+
     .table-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -290,76 +426,17 @@
       box-shadow: var(--shadow);
       overflow: hidden;
     }
-    .table-scroll { overflow-x: auto; }
-    table { width: 100%; border-collapse: collapse; font-size: 13px; min-width: 980px; }
-    th {
-      background: #f2f6f4;
-      color: var(--text-secondary);
-      font-size: 12px;
-      font-weight: 700;
-      text-align: left;
-      padding: 12px 13px;
-      border-bottom: 1px solid var(--border);
-      white-space: nowrap;
-      cursor: pointer;
-      user-select: none;
-      position: sticky;
-      top: 0;
-    }
-    th:hover { color: var(--primary); }
-    th.sorted { color: var(--primary); }
-    td {
-      padding: 12px 13px;
-      border-bottom: 1px solid #edf2ef;
-      vertical-align: middle;
-    }
-    tr:last-child td { border-bottom: none; }
-    tbody tr:hover { background: #f6fbf9; }
-
-    .name-cell { font-weight: 700; color: var(--text); }
-    .sub-text { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 7px;
-      border-radius: 6px;
-      white-space: nowrap;
-    }
-    .badge.top { background: var(--top-bg); color: var(--top-text); border: 1px solid rgba(185, 28, 28, 0.25); }
-    .badge.tier1 { background: var(--t1-bg); color: var(--t1-text); border: 1px solid rgba(29, 78, 216, 0.22); }
-    .badge.tier2 { background: #fff7ed; color: #c2410c; border: 1px solid rgba(194, 65, 12, 0.22); }
-    .badge.tier3 { background: #f0fdf4; color: #15803d; border: 1px solid rgba(21, 128, 61, 0.22); }
-    .unit-price { font-weight: 700; color: #c2410c; white-space: nowrap; font-variant-numeric: tabular-nums; }
-    .total-price { font-weight: 700; color: #15803d; white-space: nowrap; font-variant-numeric: tabular-nums; }
-
-    .links { display: flex; gap: 5px; flex-wrap: nowrap; }
-    .link-chip {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--primary);
-      background: var(--primary-soft);
-      border: 1px solid rgba(13, 122, 95, 0.22);
-      padding: 3px 7px;
-      border-radius: 6px;
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .link-chip:hover { background: var(--primary); color: #fff; }
 
     .empty {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
       text-align: center;
       padding: 46px 16px;
       color: var(--text-muted);
-      font-size: 14px;
+      font-size: 13.5px;
     }
-    .footer-note {
-      margin-top: 14px;
-      font-size: 12px;
-      color: var(--text-muted);
-      line-height: 1.55;
-    }
+    .footer-note { margin-top: 14px; font-size: 11.5px; color: var(--text-muted); line-height: 1.55; }
 
     @media (max-width: 900px) {
       .stats { grid-template-columns: repeat(2, 1fr); }
@@ -375,26 +452,26 @@
     <header class="topbar">
       <div>
         <h1>福田区热门小学 · 学区房筛选速查表</h1>
-        <p>覆盖全部 52 所小学（TOP 9 所 + 一梯队 11 所 + 二梯队 14 所 + 三梯队 18 所），支持按总价、单价、梯队、片区、建成年份与户型即时筛选和排序</p>
+        <p>覆盖全部 52 所小学（TOP 9 + 一梯队 11 + 二梯队 14 + 三梯队 18）· 支持按梯队分组汇总与小区明细双视图</p>
       </div>
       <div class="nav-actions">
-        <a class="btn" href="index.html">🗺 切换到地图视图</a>
+        <a class="btn" href="index.html">🗺 地图视图</a>
         <button class="btn btn-primary" id="exportCsvBtn">⬇ 导出 CSV</button>
       </div>
     </header>
 
     <section class="stats">
-      <div class="stat"><div class="val" id="statSchools">-</div><div class="lbl">匹配学校数</div></div>
-      <div class="stat"><div class="val" id="statComms">-</div><div class="lbl">匹配小区数</div></div>
-      <div class="stat"><div class="val" id="statMinTotal">-</div><div class="lbl">最低参考总价</div></div>
-      <div class="stat"><div class="val" id="statMedianUnit">-</div><div class="lbl">参考单价中位数</div></div>
+      <div class="stat"><span class="lbl">匹配学校</span><span class="val" id="statSchools">-</span></div>
+      <div class="stat"><span class="lbl">匹配小区</span><span class="val" id="statComms">-</span></div>
+      <div class="stat"><span class="lbl">最低参考总价</span><span class="val" id="statMinTotal">-</span></div>
+      <div class="stat"><span class="lbl">单价中位数</span><span class="val" id="statMedianUnit">-</span></div>
     </section>
 
     <section class="filter-card">
       <div class="filter-row">
         <div class="field">
           <label for="searchInput">关键词搜索</label>
-          <input type="text" id="searchInput" placeholder="搜索小区、学校、片区、户型或特点…" />
+          <input type="text" id="searchInput" placeholder="搜索学校、小区、片区、户型…" />
         </div>
         <div class="field">
           <label>片区（可多选）</label>
@@ -440,72 +517,105 @@
         <div class="pill-group" id="tierPills">
           <span class="group-label">梯队（可多选）：</span>
           <button class="pill active" data-tier="all">全部 (52)</button>
-          <button class="pill top" data-tier="top">TOP学校 (9)</button>
+          <button class="pill top" data-tier="top">TOP (9)</button>
           <button class="pill tier1" data-tier="tier1">一梯队 (11)</button>
           <button class="pill tier2" data-tier="tier2">二梯队 (14)</button>
           <button class="pill tier3" data-tier="tier3">三梯队 (18)</button>
         </div>
 
         <div class="pill-group" id="budgetPresets">
-          <span class="group-label">快捷预算（可多选）：</span>
+          <span class="group-label">预算（可多选）：</span>
           <button class="pill active" data-budget="all">不限</button>
           <button class="pill" data-budget="b600">600万内</button>
           <button class="pill" data-budget="b1000">1,000万内</button>
           <button class="pill" data-budget="b1000_2000">1,000–2,000万</button>
           <button class="pill" data-budget="b2000p">2,000万+</button>
         </div>
+
+        <button class="adv-toggle" id="advToggleBtn" style="margin-left:auto;">⚙ 自定义价格区间 ▾</button>
+        <button class="btn" id="resetBtn" style="height:28px; font-size:11.5px; padding:0 10px;">重置</button>
       </div>
 
-      <div class="filter-row-2" style="padding-top:10px;">
+      <div class="adv-panel" id="advPanel">
         <div class="range-inline">
           <strong style="color:var(--text);">总价区间（万）：</strong>
           <input type="number" id="totalMinInput" placeholder="最低" min="0" step="50" />
           <span>—</span>
           <input type="number" id="totalMaxInput" placeholder="最高" min="0" step="50" />
         </div>
-
         <div class="range-inline">
           <strong style="color:var(--text);">单价区间（万/㎡）：</strong>
           <input type="number" id="unitMinInput" placeholder="最低" min="0" step="0.5" />
           <span>—</span>
           <input type="number" id="unitMaxInput" placeholder="最高" min="0" step="0.5" />
         </div>
-
-        <button class="btn" id="resetBtn" style="margin-left:auto; height:30px; font-size:12px;">重置全部筛选</button>
       </div>
     </section>
 
-    <section class="table-card">
+    <div class="view-bar">
+      <div class="segmented" role="tablist">
+        <button class="seg-btn active" id="viewSchoolBtn" data-view="school">🏫 按学校汇总（推荐）</button>
+        <button class="seg-btn" id="viewFlatBtn" data-view="flat">📋 按小区明细</button>
+      </div>
+
+      <div class="jump-bar" id="jumpBar">
+        <span class="group-label">快速跳转：</span>
+        <button class="jump-chip top" data-jump="top">TOP</button>
+        <button class="jump-chip tier1" data-jump="tier1">一梯队</button>
+        <button class="jump-chip tier2" data-jump="tier2">二梯队</button>
+        <button class="jump-chip tier3" data-jump="tier3">三梯队</button>
+        <button class="btn" id="toggleAllTiersBtn" style="height:26px; font-size:11px; padding:0 9px; margin-left:4px;">折叠全部</button>
+      </div>
+    </div>
+
+    <div id="schoolViewContainer"></div>
+
+    <section class="table-card" id="flatViewContainer" style="display:none;">
       <div class="table-scroll">
         <table>
           <thead>
             <tr>
-              <th data-sort="name">小区名称 ↕</th>
-              <th data-sort="schoolName">对口学校 ↕</th>
-              <th data-sort="tier">梯队 ↕</th>
-              <th data-sort="area">片区 ↕</th>
-              <th data-sort="year">年份 ↕</th>
-              <th data-sort="unitMin">参考单价 ↕</th>
-              <th data-sort="totalMin" class="sorted">总价区间 ▲</th>
+              <th class="sortable" data-sort="tierRank">梯队 ▲</th>
+              <th class="sortable" data-sort="schoolName">对口学校 ↕</th>
+              <th class="sortable" data-sort="name">小区名称 ↕</th>
+              <th class="sortable" data-sort="area">片区 ↕</th>
+              <th class="sortable" data-sort="year">年份 ↕</th>
+              <th class="sortable" data-sort="unitMin">参考单价 ↕</th>
+              <th class="sortable" data-sort="totalMin">总价区间 ↕</th>
               <th>主力户型 & 面积</th>
-              <th data-sort="dist">距学校 ↕</th>
+              <th class="sortable" data-sort="dist">距学校 ↕</th>
               <th>看房链接</th>
             </tr>
           </thead>
-          <tbody id="tbody"></tbody>
+          <tbody id="flatTbody"></tbody>
         </table>
       </div>
-      <div class="empty" id="emptyState" style="display:none;">没有符合当前筛选条件的小区，试着放宽价格区间或清空关键词。</div>
     </section>
 
+    <div class="empty" id="emptyState" style="display:none;">没有符合当前筛选条件的小区，试着放宽价格区间或清空关键词。</div>
+
     <p class="footer-note">
-      * 说明：价格过滤采用“区间重叠匹配”（例如筛选最高总价 1,000 万时，只要该小区最低总价 ≤ 1,000 万即会显示，代表小区内有该预算可看的房源）。<br />
-      * 学区划分、学位锁定（小学6年/初中3年）及积分录取线请以 <strong>福田教育网（szftedu.cn）</strong> 当年公告为准；房价与户型整理自公开平台参考信息，实际成交价以最新房源和带看核实为准。
+      * 提示：价格筛选采用“区间重叠匹配”（例如选 600 万内，只要该小区最低总价 ≤ 600 万即显示，代表小区内有该预算可看房源）。<br />
+      * 学区划分、学位锁定（小学6年/初中3年）及积分录取线请以 <strong>福田教育网（szftedu.cn）</strong> 当年公告为准；房价与户型整理自公开平台参考信息，实际成交价以最新房源核实为准。
     </p>
   </div>
 
   <script src="futian_data.js"></script>
   <script>
+    const TIER_ORDER = ["top", "tier1", "tier2", "tier3"];
+    const TIER_META = {
+      top: { label: "TOP学校", rank: 1 },
+      tier1: { label: "一梯队", rank: 2 },
+      tier2: { label: "二梯队", rank: 3 },
+      tier3: { label: "三梯队", rank: 4 }
+    };
+    const BUDGET_RANGES = {
+      b600: [null, 600],
+      b1000: [null, 1000],
+      b1000_2000: [1000, 2000],
+      b2000p: [2000, null]
+    };
+
     function calcDist(lat1, lng1, lat2, lng2) {
       const R = 6371000, r = (d) => (d * Math.PI) / 180;
       const a = Math.sin(r(lat2 - lat1) / 2) ** 2 + Math.cos(r(lat1)) * Math.cos(r(lat2)) * Math.sin(r(lng2 - lng1) / 2) ** 2;
@@ -526,6 +636,7 @@
           schoolName: s.shortName,
           schoolFull: s.name,
           tier: s.tier,
+          tierRank: TIER_META[s.tier]?.rank || 9,
           tierLabel: s.tierLabel,
           area: s.area,
           group: s.group,
@@ -545,33 +656,27 @@
       });
     });
 
-    // Multi-select filter state
-    const BUDGET_RANGES = {
-      b600: [null, 600],
-      b1000: [null, 1000],
-      b1000_2000: [1000, 2000],
-      b2000p: [2000, null]
-    };
+    const selectedTiers = new Set();
+    const selectedAreas = new Set();
+    const selectedSchools = new Set();
+    const selectedBudgets = new Set();
+    const collapsedTiers = new Set();
+    const expandedSchools = new Set();
 
-    const areas = [...new Set(schools.map((s) => s.area))];
-    const selectedTiers = new Set();     // empty means all
-    const selectedAreas = new Set();     // empty means all
-    const selectedSchools = new Set();   // empty means all
-    const selectedBudgets = new Set();   // empty means all
-
-    let state = { sortKey: "totalMin", sortDir: "asc" };
+    let viewMode = "school"; // "school" | "flat"
+    let sortState = { key: "tierRank", dir: "asc" };
     let currentFiltered = [];
 
-    function renderMultiSelect(opts) {
-      const { listEl, triggerEl, searchEl, items, selectedSet, allLabel, unitLabel } = opts;
+    // Multi-select dropdown helper
+    function renderMultiSelect(cfg) {
+      const { listEl, triggerEl, searchEl, items, selectedSet, allLabel, unitLabel } = cfg;
       const kw = (searchEl.value || "").trim().toLowerCase();
       const visible = items.filter((it) => !kw || it.label.toLowerCase().includes(kw));
       listEl.innerHTML = visible.map((it) => `
         <label class="ms-opt">
           <input type="checkbox" value="${it.value}" ${selectedSet.has(it.value) ? "checked" : ""} />
           <span class="ms-opt-label" title="${it.label}">${it.label}</span>
-        </label>
-      `).join("") || `<div style="padding:10px;text-align:center;color:var(--text-muted);font-size:12px;">无匹配项</div>`;
+        </label>`).join("") || `<div style="padding:10px;text-align:center;color:var(--text-muted);font-size:12px;">无匹配项</div>`;
 
       listEl.querySelectorAll('input[type="checkbox"]').forEach((cb) => {
         cb.addEventListener("change", () => {
@@ -599,7 +704,7 @@
       updateTrigger();
     }
 
-    const areaItems = areas.map((a) => ({ value: a, label: a, short: a }));
+    const areaItems = [...new Set(schools.map((s) => s.area))].map((a) => ({ value: a, label: a, short: a }));
     const schoolItems = schools.map((s) => ({ value: s.id, label: `[${s.tierLabel}] ${s.shortName}`, short: s.shortName }));
 
     const areaCfg = {
@@ -620,45 +725,26 @@
       allLabel: "全部学校",
       unitLabel: "所学校"
     };
-
     renderMultiSelect(areaCfg);
     renderMultiSelect(schoolCfg);
 
-    // Dropdown open/close handling
     [["areaMs", "areaTrigger"], ["schoolMs", "schoolTrigger"]].forEach(([wrapId, trigId]) => {
       const wrap = document.getElementById(wrapId);
       document.getElementById(trigId).addEventListener("click", (e) => {
         e.stopPropagation();
-        document.querySelectorAll(".ms-wrap").forEach((w) => {
-          if (w !== wrap) w.classList.remove("open");
-        });
+        document.querySelectorAll(".ms-wrap").forEach((w) => { if (w !== wrap) w.classList.remove("open"); });
         wrap.classList.toggle("open");
       });
       wrap.querySelector(".ms-menu").addEventListener("click", (e) => e.stopPropagation());
     });
-    document.addEventListener("click", () => {
-      document.querySelectorAll(".ms-wrap").forEach((w) => w.classList.remove("open"));
-    });
+    document.addEventListener("click", () => document.querySelectorAll(".ms-wrap").forEach((w) => w.classList.remove("open")));
 
     document.getElementById("areaSearch").addEventListener("input", () => renderMultiSelect(areaCfg));
     document.getElementById("schoolSearch").addEventListener("input", () => renderMultiSelect(schoolCfg));
-
-    document.getElementById("areaSelectAll").addEventListener("click", () => {
-      areaItems.forEach((i) => selectedAreas.add(i.value));
-      renderMultiSelect(areaCfg); render();
-    });
-    document.getElementById("areaClear").addEventListener("click", () => {
-      selectedAreas.clear();
-      renderMultiSelect(areaCfg); render();
-    });
-    document.getElementById("schoolSelectAll").addEventListener("click", () => {
-      schoolItems.forEach((i) => selectedSchools.add(i.value));
-      renderMultiSelect(schoolCfg); render();
-    });
-    document.getElementById("schoolClear").addEventListener("click", () => {
-      selectedSchools.clear();
-      renderMultiSelect(schoolCfg); render();
-    });
+    document.getElementById("areaSelectAll").addEventListener("click", () => { areaItems.forEach((i) => selectedAreas.add(i.value)); renderMultiSelect(areaCfg); render(); });
+    document.getElementById("areaClear").addEventListener("click", () => { selectedAreas.clear(); renderMultiSelect(areaCfg); render(); });
+    document.getElementById("schoolSelectAll").addEventListener("click", () => { schoolItems.forEach((i) => selectedSchools.add(i.value)); renderMultiSelect(schoolCfg); render(); });
+    document.getElementById("schoolClear").addEventListener("click", () => { selectedSchools.clear(); renderMultiSelect(schoolCfg); render(); });
 
     function getFilters() {
       const numOrNull = (id) => {
@@ -679,11 +765,174 @@
       if (selectedBudgets.size === 0) return true;
       for (const bKey of selectedBudgets) {
         const [bMin, bMax] = BUDGET_RANGES[bKey];
-        const okMin = bMin === null || r.totalMax >= bMin;
-        const okMax = bMax === null || r.totalMin <= bMax;
-        if (okMin && okMax) return true;
+        if ((bMin === null || r.totalMax >= bMin) && (bMax === null || r.totalMin <= bMax)) return true;
       }
       return false;
+    }
+
+    function linksHtml(shortName) {
+      const enc = encodeURIComponent(shortName);
+      return `<div class="links">
+        <a class="link-chip" href="https://sz.ke.com/ershoufang/rs${enc}/" target="_blank" rel="noopener">贝壳</a>
+        <a class="link-chip" href="https://sz.esf.fang.com/house/kw${enc}/" target="_blank" rel="noopener">房天下</a>
+        <a class="link-chip" href="https://shenzhen.anjuke.com/sale/?q=${enc}" target="_blank" rel="noopener">安居客</a>
+      </div>`;
+    }
+
+    function renderSchoolView(filtered) {
+      const container = document.getElementById("schoolViewContainer");
+      const byTier = { top: [], tier1: [], tier2: [], tier3: [] };
+      const bySchool = new Map();
+      filtered.forEach((r) => {
+        if (!bySchool.has(r.schoolId)) bySchool.set(r.schoolId, []);
+        bySchool.get(r.schoolId).push(r);
+      });
+
+      schools.forEach((s) => {
+        if (bySchool.has(s.id)) byTier[s.tier].push({ school: s, rows: bySchool.get(s.id) });
+      });
+
+      const html = TIER_ORDER.map((tier) => {
+        const groups = byTier[tier];
+        if (!groups.length) return "";
+        const totalComms = groups.reduce((acc, g) => acc + g.rows.length, 0);
+        const collapsed = collapsedTiers.has(tier);
+
+        const bodyRows = groups.map(({ school, rows }) => {
+          const sortedRows = [...rows].sort((a, b) => a.totalMin - b.totalMin);
+          const minTotal = sortedRows[0].totalMin;
+          const minUnit = Math.min(...rows.map((r) => r.unitMin));
+          const maxUnit = Math.max(...rows.map((r) => r.unitMax));
+          const isExp = expandedSchools.has(school.id);
+          const preview = sortedRows.slice(0, 5).map((r) => `<span class="preview-tag">${r.shortName}</span>`).join("");
+          const more = sortedRows.length > 5 ? `<span class="preview-more">+${sortedRows.length - 5} 个</span>` : "";
+
+          let block = `
+            <tr class="school-row ${isExp ? "expanded" : ""}" data-sid="${school.id}">
+              <td>
+                <div style="display:flex;align-items:center;">
+                  <span class="expand-icon">▸</span>
+                  <div>
+                    <div class="name-cell">${school.name}</div>
+                    <div class="sub-text">${school.address}</div>
+                  </div>
+                </div>
+              </td>
+              <td style="white-space:nowrap;color:var(--text-secondary);">${school.area}</td>
+              <td style="white-space:nowrap;color:var(--text-muted);">${school.group}</td>
+              <td style="white-space:nowrap;font-weight:700;color:var(--primary);">${rows.length} 个</td>
+              <td class="unit-price">${minUnit}–${maxUnit} 万/㎡</td>
+              <td class="total-price">${minTotal.toLocaleString()} 万起</td>
+              <td><div class="preview-tags">${preview}${more}</div></td>
+            </tr>`;
+
+          if (isExp) {
+            const inner = sortedRows.map((r) => `
+              <tr>
+                <td class="name-cell">${r.name}</td>
+                <td style="white-space:nowrap;">${r.yearLabel}</td>
+                <td class="unit-price">${r.unitMin}–${r.unitMax} 万/㎡</td>
+                <td class="total-price">${r.totalLabel}</td>
+                <td>${r.layouts} <span style="color:var(--text-muted);">(${r.areaRange})</span></td>
+                <td style="white-space:nowrap;color:var(--text-secondary);">约 ${r.dist} m</td>
+                <td>${linksHtml(r.shortName)}</td>
+              </tr>`).join("");
+            block += `
+              <tr class="comm-detail-row">
+                <td colspan="7">
+                  <table class="nested-table">
+                    <thead>
+                      <tr>
+                        <th>对口小区</th><th>年份</th><th>参考单价</th><th>总价区间</th><th>主力户型 & 面积</th><th>距学校</th><th>看房链接</th>
+                      </tr>
+                    </thead>
+                    <tbody>${inner}</tbody>
+                  </table>
+                </td>
+              </tr>`;
+          }
+          return block;
+        }).join("");
+
+        return `
+          <section class="tier-section ${tier} ${collapsed ? "collapsed" : ""}" id="tier-sec-${tier}" data-tier="${tier}">
+            <div class="tier-header" data-toggle-tier="${tier}">
+              <div class="tier-title">
+                <span class="caret">▾</span>
+                <span>${TIER_META[tier].label}</span>
+              </div>
+              <div class="tier-meta">
+                <span>${groups.length} 所学校 · ${totalComms} 个小区</span>
+                <span style="font-size:11px;opacity:0.75;">${collapsed ? "点击展开" : "点击收起"}</span>
+              </div>
+            </div>
+            <div class="tier-body">
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th style="min-width:250px;">学校名称</th>
+                      <th>片区</th>
+                      <th>所属集团/类型</th>
+                      <th>匹配盘数</th>
+                      <th>单价范围</th>
+                      <th>最低总价</th>
+                      <th>代表对口小区（点击行展开全部）</th>
+                    </tr>
+                  </thead>
+                  <tbody>${bodyRows}</tbody>
+                </table>
+              </div>
+            </div>
+          </section>`;
+      }).join("");
+
+      container.innerHTML = html;
+
+      container.querySelectorAll("[data-toggle-tier]").forEach((el) => {
+        el.addEventListener("click", () => {
+          const t = el.dataset.toggleTier;
+          if (collapsedTiers.has(t)) collapsedTiers.delete(t);
+          else collapsedTiers.add(t);
+          renderSchoolView(filtered);
+        });
+      });
+
+      container.querySelectorAll(".school-row").forEach((tr) => {
+        tr.addEventListener("click", () => {
+          const sid = tr.dataset.sid;
+          if (expandedSchools.has(sid)) expandedSchools.delete(sid);
+          else expandedSchools.add(sid);
+          renderSchoolView(filtered);
+        });
+      });
+    }
+
+    function renderFlatView(filtered) {
+      const sorted = [...filtered].sort((a, b) => {
+        const va = a[sortState.key], vb = b[sortState.key];
+        let cmp = 0;
+        if (typeof va === "string") cmp = va.localeCompare(vb, "zh-CN");
+        else cmp = va - vb;
+        if (cmp === 0 && sortState.key === "tierRank") cmp = a.totalMin - b.totalMin;
+        return sortState.dir === "asc" ? cmp : -cmp;
+      });
+      document.getElementById("flatTbody").innerHTML = sorted.map((r) => `
+        <tr>
+          <td><span class="badge ${r.tier}">${r.tierLabel}</span></td>
+          <td style="white-space:nowrap;font-weight:600;">${r.schoolName}</td>
+          <td>
+            <div class="name-cell"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:${r.color};margin-right:5px;"></span>${r.name}</div>
+            <div class="sub-text">${r.positioning}</div>
+          </td>
+          <td style="white-space:nowrap;color:var(--text-secondary);">${r.area}</td>
+          <td style="white-space:nowrap;">${r.yearLabel}</td>
+          <td class="unit-price">${r.unitMin}–${r.unitMax} 万/㎡</td>
+          <td class="total-price">${r.totalLabel}</td>
+          <td><div style="font-weight:600;">${r.layouts}</div><div class="sub-text">${r.areaRange}</div></td>
+          <td style="white-space:nowrap;color:var(--text-secondary);">约 ${r.dist} m</td>
+          <td>${linksHtml(r.shortName)}</td>
+        </tr>`).join("");
     }
 
     function render() {
@@ -694,7 +943,6 @@
         if (selectedSchools.size > 0 && !selectedSchools.has(r.schoolId)) return false;
         if (f.minYear && r.year < f.minYear) return false;
         if (!matchesAnyBudget(r)) return false;
-        // Overlap matching for custom price ranges
         if (f.totalMin !== null && r.totalMax < f.totalMin) return false;
         if (f.totalMax !== null && r.totalMin > f.totalMax) return false;
         if (f.unitMin !== null && r.unitMax < f.unitMin) return false;
@@ -705,134 +953,128 @@
         }
         return true;
       });
-
-      filtered.sort((a, b) => {
-        const va = a[state.sortKey], vb = b[state.sortKey];
-        if (typeof va === "string") {
-          return state.sortDir === "asc" ? va.localeCompare(vb, "zh-CN") : vb.localeCompare(va, "zh-CN");
-        }
-        return state.sortDir === "asc" ? va - vb : vb - va;
-      });
       currentFiltered = filtered;
 
-      // Update stats
       const matchedSchools = new Set(filtered.map((r) => r.schoolId)).size;
       document.getElementById("statSchools").textContent = `${matchedSchools} 所`;
       document.getElementById("statComms").textContent = `${filtered.length} 个`;
       if (filtered.length) {
         const minTotal = Math.min(...filtered.map((r) => r.totalMin));
         const mids = filtered.map((r) => (r.unitMin + r.unitMax) / 2).sort((a, b) => a - b);
-        const median = mids[Math.floor(mids.length / 2)];
         document.getElementById("statMinTotal").textContent = `${minTotal.toLocaleString()} 万`;
-        document.getElementById("statMedianUnit").textContent = `${median.toFixed(1)} 万/㎡`;
+        document.getElementById("statMedianUnit").textContent = `${mids[Math.floor(mids.length / 2)].toFixed(1)} 万/㎡`;
       } else {
         document.getElementById("statMinTotal").textContent = "-";
         document.getElementById("statMedianUnit").textContent = "-";
       }
 
-      // Render rows
-      const tbody = document.getElementById("tbody");
       const empty = document.getElementById("emptyState");
+      const schoolWrap = document.getElementById("schoolViewContainer");
+      const flatWrap = document.getElementById("flatViewContainer");
+      const jumpBar = document.getElementById("jumpBar");
+
       if (!filtered.length) {
-        tbody.innerHTML = "";
         empty.style.display = "block";
+        schoolWrap.style.display = "none";
+        flatWrap.style.display = "none";
         return;
       }
       empty.style.display = "none";
-      tbody.innerHTML = filtered.map((r) => {
-        const enc = encodeURIComponent(r.shortName);
-        const tierCls = r.tier === "top" ? "top" : r.tier === "tier1" ? "tier1" : r.tier === "tier2" ? "tier2" : "tier3";
-        return `
-          <tr>
-            <td>
-              <div class="name-cell"><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${r.color};margin-right:6px;"></span>${r.name}</div>
-              <div class="sub-text">${r.positioning}</div>
-            </td>
-            <td style="white-space:nowrap;">${r.schoolName}</td>
-            <td><span class="badge ${tierCls}">${r.tierLabel}</span></td>
-            <td style="white-space:nowrap; color:var(--text-secondary);">${r.area}</td>
-            <td style="white-space:nowrap;">${r.yearLabel}</td>
-            <td class="unit-price">${r.unitMin}–${r.unitMax} 万/㎡</td>
-            <td class="total-price">${r.totalLabel}</td>
-            <td>
-              <div style="font-weight:600;">${r.layouts}</div>
-              <div class="sub-text">${r.areaRange}</div>
-            </td>
-            <td style="white-space:nowrap; color:var(--text-secondary);">约 ${r.dist} m</td>
-            <td>
-              <div class="links">
-                <a class="link-chip" href="https://sz.ke.com/ershoufang/rs${enc}/" target="_blank" rel="noopener">贝壳</a>
-                <a class="link-chip" href="https://sz.esf.fang.com/house/kw${enc}/" target="_blank" rel="noopener">房天下</a>
-                <a class="link-chip" href="https://shenzhen.anjuke.com/sale/?q=${enc}" target="_blank" rel="noopener">安居客</a>
-              </div>
-            </td>
-          </tr>`;
-      }).join("");
+      if (viewMode === "school") {
+        schoolWrap.style.display = "block";
+        flatWrap.style.display = "none";
+        jumpBar.style.display = "flex";
+        renderSchoolView(filtered);
+      } else {
+        schoolWrap.style.display = "none";
+        flatWrap.style.display = "block";
+        jumpBar.style.display = "none";
+        renderFlatView(filtered);
+      }
     }
 
-    // Bind events
+    // Bind controls
     ["searchInput", "yearSelect", "totalMinInput", "totalMaxInput", "unitMinInput", "unitMaxInput"].forEach((id) => {
-      document.getElementById(id).addEventListener("input", () => {
-        render();
-      });
+      document.getElementById(id).addEventListener("input", render);
     });
 
-    function syncTierPillsUI() {
-      const allBtn = document.querySelector('#tierPills .pill[data-tier="all"]');
-      allBtn.classList.toggle("active", selectedTiers.size === 0);
+    function syncTierPills() {
+      document.querySelector('#tierPills .pill[data-tier="all"]').classList.toggle("active", selectedTiers.size === 0);
       document.querySelectorAll('#tierPills .pill:not([data-tier="all"])').forEach((b) => {
         b.classList.toggle("active", selectedTiers.has(b.dataset.tier));
       });
     }
-
     document.querySelectorAll("#tierPills .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
         const t = btn.dataset.tier;
-        if (t === "all") {
-          selectedTiers.clear();
-        } else {
-          if (selectedTiers.has(t)) selectedTiers.delete(t);
-          else selectedTiers.add(t);
-        }
-        syncTierPillsUI();
-        render();
+        if (t === "all") selectedTiers.clear();
+        else selectedTiers.has(t) ? selectedTiers.delete(t) : selectedTiers.add(t);
+        syncTierPills(); render();
       });
     });
 
-    function syncBudgetPillsUI() {
-      const allBtn = document.querySelector('#budgetPresets .pill[data-budget="all"]');
-      allBtn.classList.toggle("active", selectedBudgets.size === 0);
+    function syncBudgetPills() {
+      document.querySelector('#budgetPresets .pill[data-budget="all"]').classList.toggle("active", selectedBudgets.size === 0);
       document.querySelectorAll('#budgetPresets .pill:not([data-budget="all"])').forEach((b) => {
         b.classList.toggle("active", selectedBudgets.has(b.dataset.budget));
       });
     }
-
     document.querySelectorAll("#budgetPresets .pill").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const bKey = btn.dataset.budget;
-        if (bKey === "all") {
-          selectedBudgets.clear();
-        } else {
-          if (selectedBudgets.has(bKey)) selectedBudgets.delete(bKey);
-          else selectedBudgets.add(bKey);
-        }
-        syncBudgetPillsUI();
+        const b = btn.dataset.budget;
+        if (b === "all") selectedBudgets.clear();
+        else selectedBudgets.has(b) ? selectedBudgets.delete(b) : selectedBudgets.add(b);
+        syncBudgetPills(); render();
+      });
+    });
+
+    document.getElementById("advToggleBtn").addEventListener("click", () => {
+      const p = document.getElementById("advPanel");
+      const open = p.classList.toggle("open");
+      document.getElementById("advToggleBtn").textContent = open ? "⚙ 收起自定义区间 ▴" : "⚙ 自定义价格区间 ▾";
+    });
+
+    document.querySelectorAll(".seg-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        viewMode = btn.dataset.view;
+        document.querySelectorAll(".seg-btn").forEach((b) => b.classList.toggle("active", b.dataset.view === viewMode));
         render();
       });
     });
 
-    document.querySelectorAll("th[data-sort]").forEach((th) => {
+    document.querySelectorAll(".jump-chip[data-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const t = btn.dataset.jump;
+        collapsedTiers.delete(t);
+        renderSchoolView(currentFiltered);
+        const target = document.getElementById(`tier-sec-${t}`);
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    document.getElementById("toggleAllTiersBtn").addEventListener("click", () => {
+      if (collapsedTiers.size === TIER_ORDER.length) {
+        collapsedTiers.clear();
+        document.getElementById("toggleAllTiersBtn").textContent = "折叠全部";
+      } else {
+        TIER_ORDER.forEach((t) => collapsedTiers.add(t));
+        document.getElementById("toggleAllTiersBtn").textContent = "展开全部";
+      }
+      renderSchoolView(currentFiltered);
+    });
+
+    document.querySelectorAll("th.sortable").forEach((th) => {
       th.addEventListener("click", () => {
         const key = th.dataset.sort;
-        if (state.sortKey === key) state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
-        else { state.sortKey = key; state.sortDir = "asc"; }
-        document.querySelectorAll("th[data-sort]").forEach((el) => {
+        if (sortState.key === key) sortState.dir = sortState.dir === "asc" ? "desc" : "asc";
+        else { sortState.key = key; sortState.dir = "asc"; }
+        document.querySelectorAll("th.sortable").forEach((el) => {
           el.classList.remove("sorted");
           el.textContent = el.textContent.replace(/[▲▼↕]/g, "↕");
         });
         th.classList.add("sorted");
-        th.textContent = th.textContent.replace("↕", state.sortDir === "asc" ? "▲" : "▼");
-        render();
+        th.textContent = th.textContent.replace("↕", sortState.dir === "asc" ? "▲" : "▼");
+        renderFlatView(currentFiltered);
       });
     });
 
@@ -845,23 +1087,18 @@
       document.getElementById("totalMaxInput").value = "";
       document.getElementById("unitMinInput").value = "";
       document.getElementById("unitMaxInput").value = "";
-      selectedTiers.clear();
-      selectedAreas.clear();
-      selectedSchools.clear();
-      selectedBudgets.clear();
-      state = { sortKey: "totalMin", sortDir: "asc" };
-      syncTierPillsUI();
-      syncBudgetPillsUI();
-      renderMultiSelect(areaCfg);
-      renderMultiSelect(schoolCfg);
+      selectedTiers.clear(); selectedAreas.clear(); selectedSchools.clear(); selectedBudgets.clear();
+      sortState = { key: "tierRank", dir: "asc" };
+      syncTierPills(); syncBudgetPills();
+      renderMultiSelect(areaCfg); renderMultiSelect(schoolCfg);
       render();
     });
 
     document.getElementById("exportCsvBtn").addEventListener("click", () => {
-      const headers = ["小区名称", "对口学校", "梯队", "片区", "建成年份", "最低单价(万/㎡)", "最高单价(万/㎡)", "最低总价(万)", "最高总价(万)", "主力户型", "面积范围", "距学校(m)"];
+      const headers = ["梯队", "对口学校", "小区名称", "片区", "建成年份", "最低单价(万/㎡)", "最高单价(万/㎡)", "最低总价(万)", "最高总价(万)", "主力户型", "面积范围", "距学校(m)"];
       const csvRows = [headers.join(",")];
       currentFiltered.forEach((r) => {
-        const vals = [r.name, r.schoolName, r.tierLabel, r.area, r.yearLabel, r.unitMin, r.unitMax, r.totalMin, r.totalMax, r.layouts, r.areaRange, r.dist];
+        const vals = [r.tierLabel, r.schoolName, r.name, r.area, r.yearLabel, r.unitMin, r.unitMax, r.totalMin, r.totalMax, r.layouts, r.areaRange, r.dist];
         csvRows.push(vals.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(","));
       });
       const blob = new Blob(["\uFEFF" + csvRows.join("\n")], { type: "text/csv;charset=utf-8;" });
