@@ -1072,78 +1072,6 @@
       return `<span class="dist-badge ${cls}">${short}</span>`;
     };
 
-    const PRIMARY_TIER_SUMMARY_ROWS = {
-      top: [
-        { id: "sz_shiyan_xx", name: "深圳实验学校小学部", score: "长期高度饱和，官方未统一公开固定分数线（需早购百花红本房拼社保）" },
-        { id: "liyuan_txl", name: "荔园小学（通新岭校区）", score: "2021: 92.6 分 ｜ 2022–2024: 高位饱和 ｜ 2025: 有所松动" },
-        { id: "liyuan_bh", name: "荔园小学（百花校区）", score: "2021–2024: 高位饱和/未统一公开 ｜ 2025: 回调（约 76.3 有录）" },
-        { id: "shenwai_xx", name: "深圳外国语小学", score: "2022–2025: 与东海实验大学区综合划线（原地段加分）" },
-        { id: "yuanling_xx", name: "园岭小学", score: "官方未统一公布单一线 ｜ 传统老牌名校，一类拼购房/社保" },
-        { id: "baihua", name: "百花小学", score: "2021–2024: 高位预警（一类+拼社保） ｜ 2025: 较峰值回落" },
-        { id: "liyuan_wy_xm", name: "荔园外国语小学（香蜜湖）", score: "官方未统一公布固定线 ｜ 学位长期紧张，一类竞争激烈" },
-        { id: "donghai_sy", name: "东海实验小学（本部）", score: "2021: 87.2 分 ｜ 2022–2025: 与深外小学大学区综合划线" },
-        { id: "mingde_xm", name: "明德实验学校（香蜜校区）", score: "官方未统一公布固定线 ｜ 热度走高，建议深户红本提前布局" }
-      ],
-      tier1: [
-        { id: "liyuan_wp", name: "荔园小学（玮鹏校区）", score: "官方未统一公布固定线 ｜ 荔园集团核心校区，一类稳妥" },
-        { id: "liyuan_zf", name: "荔园小学（众孚校区）", score: "官方未统一公布固定线 ｜ 纳入荔园集团后热度提升" },
-        { id: "liyuan_wy_hq", name: "荔园外国语小学（本部）", score: "官方未统一公布固定线 ｜ 外语特色本部，关注学位预警" },
-        { id: "liyuan_wy_jt", name: "荔园外国语小学（景田）", score: "2023 年交付，与景鹏小学共享学区，积分处中高位" },
-        { id: "liyuan_wy_e", name: "荔园外国语小学（东校区）", score: "官方未统一公布固定线 ｜ 香蜜湖核心校区，门槛中高位" },
-        { id: "futian_wy_jt", name: "福田区外国语小学（原景田）", score: "官方未统一公布固定线 ｜ 福外集团，按当年积分排序" },
-        { id: "qiaoxiang_xx", name: "侨香学校（小学部）", score: "参考初中线：2021–2022 约 77 ｜ 2023 约 80 ｜ 2024 一志愿全录" },
-        { id: "shixia", name: "石厦学校（小学部）", score: "官方未统一公布固定线 ｜ 九年一贯制，关注锁定与积分" },
-        { id: "yuanling_wy", name: "园岭外国语小学", score: "官方未统一公布固定线 ｜ 园岭集团特色校，按类别积分" },
-        { id: "yuanling_sy", name: "园岭实验小学", score: "2021: 90.2 分 ｜ 2022–2024: 高位竞争 ｜ 2025: 略有平缓" },
-        { id: "hongling_sy", name: "红岭实验小学", score: "官方未统一公布固定线 ｜ 安托山热门新锐校，次新需求集中" }
-      ]
-    };
-
-    const TIER1_JUNIOR_SCORES_HTML = `
-      <div class="top-score-card">
-        <div class="top-score-head" style="background:#f8fbff;color:#1d4ed8;">
-          <span>📊 第一梯队（1T · 16 所）初中近五年录取积分对比</span>
-          <span class="sub">注：仅福田 3 所存在较多公开/复盘分数线，其余各区官方不统一公布固定分数线</span>
-        </div>
-        <div class="table-scroll">
-          <table class="top-score-table">
-            <thead>
-              <tr><th style="min-width:170px;">初中名称</th><th>2021</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th style="min-width:170px;">录取特征</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>${distBadgeHtml("福田区")}<strong>红岭中学（园岭）</strong></td><td class="score-hi">80.5</td><td class="score-lo">79.1</td><td class="score-hi">81.9</td><td class="score-hi">81.4</td><td class="score-hi">高位竞争</td><td style="text-align:left;color:var(--text-secondary);">热盘租房难覆盖</td></tr>
-              <tr><td>${distBadgeHtml("福田区")}<strong>福田区外国语学校</strong></td><td class="score-lo">76.7</td><td colspan="2" style="color:var(--text-muted);">共享/分流</td><td class="score-lo">72.1</td><td style="color:var(--text-muted);">按校区</td><td style="text-align:left;color:var(--text-secondary);">2024 福保88.6 / 景田89.5</td></tr>
-              <tr><td>${distBadgeHtml("福田区")}<strong>侨香学校（初中部）</strong></td><td class="score-lo">77</td><td class="score-lo">77</td><td class="score-hi">80</td><td class="score-lo">全录</td><td style="color:var(--text-muted);">按当年</td><td style="text-align:left;color:var(--text-secondary);">2024 一志愿基本全录</td></tr>
-              <tr><td>${distBadgeHtml("南山区")}<strong>深中南创 / 麒麟 / 南外高新 / 海德</strong></td><td colspan="5" style="color:#1e40af;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">常年硬 A 类/高积分支撑，买房更稳</td></tr>
-              <tr><td>${distBadgeHtml("南山区")}<strong>育才二中 / 育才三中</strong></td><td colspan="5" style="color:var(--text-secondary);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">蛇口老牌稳健，优质房产+常规社保</td></tr>
-              <tr><td>${distBadgeHtml("宝安区")}<strong>宝安中学 / 宝安实验</strong></td><td colspan="5" style="color:#92400e;font-weight:600;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">宝中为宝安天花板，需 A 类+高社保</td></tr>
-              <tr><td>${distBadgeHtml("罗湖区")}<strong>翠园中学 / 翠园东晓</strong></td><td colspan="5" style="color:#881337;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">翠园东晓单校划片竞争高</td></tr>
-              <tr><td>${distBadgeHtml("龙岗区")}<strong>深中龙初</strong> · ${distBadgeHtml("龙华区")}<strong>龙高北</strong></td><td colspan="5" style="color:#075985;">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">龙高北为龙华最紧张，一类拼社保</td></tr>
-              <tr><td>${distBadgeHtml("大鹏新区")}<strong>亚迪中学（民办）</strong></td><td colspan="5" style="color:#92400e;font-weight:600;">无学区积分线（民办）</td><td style="text-align:left;color:var(--text-secondary);">比亚迪投资/深中扶持，网上报名</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>`;
-
-    function renderPrimaryTierSummaryHtml(tier, validSchoolIds) {
-      const list = (PRIMARY_TIER_SUMMARY_ROWS[tier] || []).filter((it) => validSchoolIds.has(it.id));
-      if (!list.length) return "";
-      const headColor = tier === "top" ? "background:#fffafa;color:#991b1b;" : "background:#f8fbff;color:#1d4ed8;";
-      const rowsHtml = list.map((it) => `<tr><td style="width:220px;font-weight:700;">${it.name}</td><td style="text-align:left;color:var(--text-secondary);">${it.score}</td></tr>`).join("");
-      return `
-        <div class="top-score-card" style="margin:10px 14px 4px;box-shadow:none;">
-          <div class="top-score-head" style="${headColor}">
-            <span>📊 ${TIER_META[tier].label}录取积分汇总对比</span>
-            <span class="sub">公开/复盘参考，最终以福田教育网当年公告为准</span>
-          </div>
-          <div class="table-scroll">
-            <table class="top-score-table" style="min-width:600px;">
-              <tbody>${rowsHtml}</tbody>
-            </table>
-          </div>
-        </div>`;
-    }
-
     function renderSchoolRowAndDetail(school, rows, keyPrefix) {
       const sortedRows = [...rows].sort((a, b) => a.totalMin - b.totalMin);
       const minTotal = sortedRows[0].totalMin;
@@ -1286,8 +1214,6 @@
         const totalComms = groups.reduce((acc, g) => acc + g.rows.length, 0);
         const collapsed = collapsedTiers.has(tier);
         const bodyRows = groups.map(({ school, rows }) => renderSchoolRowAndDetail(school, rows, tier)).join("");
-        const validIds = new Set(groups.map((g) => g.school.id));
-        const tierScoreSummary = renderPrimaryTierSummaryHtml(tier, validIds);
 
         return `
           <section class="tier-section ${tier} ${collapsed ? "collapsed" : ""}" id="tier-sec-${tier}" data-tier="${tier}">
@@ -1302,7 +1228,6 @@
               </div>
             </div>
             <div class="tier-body">
-              ${tierScoreSummary}
               <div class="table-scroll">
                 <table>
                   <thead>
@@ -1637,7 +1562,7 @@
           const cfg = JUNIOR_TIER_LISTS[key];
           const secId = `j-${key}`;
           const collapsed = collapsedTiers.has(secId);
-          let inner = key === "tier1" ? TIER1_JUNIOR_SCORES_HTML : "";
+          let inner = "";
           cfg.linked.forEach((lnk) => {
             inner += renderLinkedJuniorSection(lnk.key, lnk.title, lnk.district, lnk.ids, lnk.note, bySchool, key);
           });
