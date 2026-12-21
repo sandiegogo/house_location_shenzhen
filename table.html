@@ -1214,6 +1214,7 @@
         const totalComms = groups.reduce((acc, g) => acc + g.rows.length, 0);
         const collapsed = collapsedTiers.has(tier);
         const bodyRows = groups.map(({ school, rows }) => renderSchoolRowAndDetail(school, rows, tier)).join("");
+        const scoreCardHtml = tier === "top" ? TOP_PRIMARY_SCORES_HTML : (tier === "tier1" ? TIER1_PRIMARY_SCORES_HTML : "");
 
         return `
           <section class="tier-section ${tier} ${collapsed ? "collapsed" : ""}" id="tier-sec-${tier}" data-tier="${tier}">
@@ -1228,6 +1229,7 @@
               </div>
             </div>
             <div class="tier-body">
+              ${scoreCardHtml}
               <div class="table-scroll">
                 <table>
                   <thead>
@@ -1450,27 +1452,99 @@
       j_lgb: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>龙华最紧张，常年一类购房拼社保</b></span></div>`
     };
 
+    const TOP_PRIMARY_SCORES_HTML = `
+      <div class="top-score-card" style="margin:0 0 12px 0;border-radius:10px;border:1px solid #fecaca;">
+        <div class="top-score-head" style="background:#fffafa;color:var(--top);">
+          <span>📊 TOP 小学（9 所）近五年小一录取积分对比（2021–2026 参考）</span>
+          <span class="sub">注：教育局不统一公布精确小数点最低线，以下来自各校公告/升学平台/家长复盘，「—」暂无可靠公开精确分</span>
+        </div>
+        <div class="table-scroll">
+          <table class="top-score-table">
+            <thead>
+              <tr>
+                <th style="min-width:195px;">小学名称</th>
+                <th>2021</th>
+                <th>2022</th>
+                <th>2023</th>
+                <th>2024</th>
+                <th>2025</th>
+                <th>2026</th>
+                <th style="min-width:190px;">录取说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>${distBadgeHtml("福田区")}<strong>深圳实验学校小学部</strong></td><td colspan="6" style="color:var(--text-muted);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">长期高度饱和，基本需第一类（深户+自有房）高分</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园小学（通新岭）</strong></td><td class="score-hi">92.6</td><td class="score-hi">高位</td><td class="score-hi">高位</td><td class="score-hi">高位</td><td class="score-lo">~80.3</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">2025 较峰值明显回落，但仍属高位</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园小学（百花）</strong></td><td class="score-hi">高位(90+)</td><td class="score-hi">高位(90+)</td><td class="score-hi">高位(90+)</td><td class="score-hi">高位(90+)</td><td class="score-lo">~76.3</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">2025 回调显著，仍需较高基础分</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>深圳外国语小学</strong></td><td style="color:var(--text-muted);">—</td><td colspan="4" style="color:#0369a1;font-weight:600;">东海大学区综合划线</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">与东海实验小学组成大学区，按志愿+综合积分</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>园岭小学（本部）</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td class="score-lo">~76.2</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">传统老牌名校，二类难进、一类拼购房/社保</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>百花小学</strong></td><td class="score-hi">高位</td><td class="score-hi">高位</td><td class="score-hi">高位</td><td class="score-hi">高位</td><td class="score-lo">回落</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">暂无精确统一分，一类深户购房拼社保</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园外国语（香蜜湖）</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td class="score-hi">~78.8+</td><td class="score-hi">高位</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">学位长期紧张，一类竞争激烈</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>东海实验小学（本部）</strong></td><td class="score-hi">87.2</td><td colspan="4" style="color:#0369a1;font-weight:600;">东海大学区综合划线</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">2022 起与深外小学大学区统一划线（原地段加分）</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>明德实验（香蜜湖）</strong></td><td colspan="6" style="color:var(--text-muted);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">近年热度高，需深户红本商品房提前布局</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+
+    const TIER1_PRIMARY_SCORES_HTML = `
+      <div class="top-score-card" style="margin:0 0 12px 0;border-radius:10px;border:1px solid #bfdbfe;">
+        <div class="top-score-head" style="background:#f8fbff;color:#1d4ed8;">
+          <span>📊 一梯队小学（11 所）近五年小一录取积分对比（2021–2026 参考）</span>
+          <span class="sub">注：教育局不统一公布精确小数点最低线，红岭实验已剔除网传与深高南初中串号的 93.6/94.5/94.9 数据</span>
+        </div>
+        <div class="table-scroll">
+          <table class="top-score-table">
+            <thead>
+              <tr>
+                <th style="min-width:195px;">小学名称</th>
+                <th>2021</th>
+                <th>2022</th>
+                <th>2023</th>
+                <th>2024</th>
+                <th>2025</th>
+                <th>2026</th>
+                <th style="min-width:190px;">录取说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园小学（玮鹏）</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td class="score-lo">~73.2</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">较百花/通新岭略低，仍需较高积分</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园小学（众孚）</strong></td><td colspan="6" style="color:var(--text-muted);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">以一类/高社保为主，关注学位预警</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园外国语（本部）</strong></td><td colspan="6" style="color:var(--text-muted);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">热门一类竞争，按当年积分排序</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园外国语（景田）</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:#0369a1;">新并入</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">原人民小学，2023 并入，与景鹏小学共享学区</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>荔园外国语（东校区）</strong></td><td colspan="6" style="color:var(--text-muted);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">热门一类竞争，香蜜湖核心校区</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>福田区外国语（原景田）</strong></td><td colspan="6" style="color:var(--text-muted);">官方未统一公布精确分数线</td><td style="text-align:left;color:var(--text-secondary);">香梅片区联动招生，按当年积分排序</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>侨香学校（小学部）</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td class="score-hi">~90</td><td class="score-hi">~82.9</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">香梅片区共享/联动招生，2024 有所回落</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>石厦学校（小学部）</strong></td><td class="score-hi">高位</td><td class="score-hi">高位</td><td class="score-hi">高位(96+)</td><td class="score-hi">~82</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">2024 因扩班积分回落明显</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>园岭外国语小学</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td class="score-lo">~70</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">较园岭本部/实验更具梯度</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>园岭实验小学</strong></td><td class="score-hi">90.2</td><td class="score-hi">高位(90+)</td><td class="score-hi">高位(90+)</td><td class="score-hi">高位(90+)</td><td class="score-lo">~76.3</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">2025 与园岭本部基本持平</td></tr>
+              <tr><td>${distBadgeHtml("福田区")}<strong>红岭实验小学</strong></td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td style="color:var(--text-muted);">—</td><td class="score-lo">一类宽松</td><td class="score-lo">64–71</td><td style="color:var(--text-muted);">待汇总</td><td style="text-align:left;color:var(--text-secondary);">⚠ 网传 93.6/94.5/94.9 实为深高南串号数据，已剔除</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+
     const PRIMARY_SCORE_STRIPS = {
-      liyuan_txl: `2021: 92.6 分 ｜ 2022–2024: 高位饱和（深户购房拼社保） ｜ 2025: 积分压力有所松动`,
-      liyuan_bh: `2021–2024: 高位饱和/未统一公开 ｜ 2025: 明显回调（有约 76.3 分上岸记录）`,
-      yuanling_sy: `2021: 90.2 分 ｜ 2022–2024: 高位竞争 ｜ 2025: 略有平缓`,
+      liyuan_txl: `2021: 92.6 分 ｜ 2022–2024: 高位饱和（深户购房拼社保） ｜ 2025: 约 80.3 分（较峰值明显回落）`,
+      liyuan_bh: `2021–2024: 高位饱和(90+) ｜ 2025: 明显回调（约 76.3 分）`,
+      yuanling_sy: `2021: 90.2 分 ｜ 2022–2024: 高位竞争(90+) ｜ 2025: 约 76.3 分`,
       donghai_sy: `2021: 87.2 分 ｜ 2022–2025: 与深外小学大学区综合划线（原地段加分）`,
       sz_shiyan_xx: `官方未统一公开固定分数线 ｜ 长期高度饱和，需早购百花红本房拼社保`,
       shenwai_xx: `2022–2025: 与东海实验小学组成东海大学区，按志愿与综合积分划线`,
-      yuanling_xx: `官方未统一公布单一线 ｜ 传统老牌名校，二类难进、一类拼购房/社保`,
+      yuanling_xx: `2025: 约 76.2 分 ｜ 传统老牌名校，二类难进、一类拼购房/社保`,
       baihua: `2021–2024: 高位预警（需第一类+拼社保） ｜ 2025: 较峰值有所回落`,
       mingde_xm: `官方未统一公布固定线 ｜ 近年热度走高，建议深户红本商品房提前布局`,
-      liyuan_wy_xm: `官方未统一公布固定线 ｜ 学位长期紧张，一类房产竞争激烈`,
+      liyuan_wy_xm: `2024: 约 78.8+ 分 ｜ 学位长期紧张，一类房产竞争激烈`,
       liyuan_wy_e: `官方未统一公布固定线 ｜ 香蜜湖核心校区，积分门槛处于区内高位`,
       liyuan_wy_jt: `2023 年交付并入荔外集团，与景鹏小学共享学区，积分处中高位`,
       liyuan_wy_hq: `官方未统一公布固定线 ｜ 外语特色本部，需关注当年学位预警`,
-      liyuan_wp: `官方未统一公布固定线 ｜ 荔园集团核心校区，一类购房稳妥`,
+      liyuan_wp: `2025: 约 73.2 分 ｜ 荔园集团核心校区，一类购房稳妥`,
       liyuan_zf: `官方未统一公布固定线 ｜ 纳入荔园集团后热度提升`,
       futian_wy_jt: `官方未统一公布固定线 ｜ 福外集团景田校区，按当年积分排序`,
-      qiaoxiang_xx: `参考初中线：2021–2022 约 77 分，2023 约 80 分，2024 一志愿全录`,
-      shixia: `官方未统一公布固定线 ｜ 九年一贯制，关注当年积分与学位锁定`,
-      yuanling_wy: `官方未统一公布固定线 ｜ 园岭教育集团特色校，按当年类别积分`,
-      hongling_sy: `官方未统一公布固定线 ｜ 红岭集团新锐热门校，安托山次新需求集中`
+      qiaoxiang_xx: `2023: 约 90 分 ｜ 2024: 约 82.9 分（香梅片区共享/联动招生）`,
+      shixia: `2023 高位(96+) ｜ 2024: 约 82 分（扩班回落） ｜ 九年一贯制`,
+      yuanling_wy: `2025: 约 70 分 ｜ 园岭教育集团特色校，按当年类别积分`,
+      hongling_sy: `2024: 一类宽松 ｜ 2025: 参考 64–71 分（已剔除网传与深高南串号数据）`
     };
 
     function renderLinkedJuniorSection(secKey, title, district, ids, note, bySchool, cls) {
