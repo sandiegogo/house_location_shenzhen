@@ -382,6 +382,11 @@
     }
     .dist-badge.ft { background: #ecfdf5; color: #047857; border: 1px solid rgba(4, 120, 87, 0.2); }
     .dist-badge.lh { background: #fff1f2; color: #9f1239; border: 1px solid rgba(159, 18, 57, 0.22); }
+    .dist-badge.ns { background: #dbeafe; color: #1e40af; border: 1px solid rgba(30, 64, 175, 0.22); }
+    .dist-badge.ba { background: #fef3c7; color: #92400e; border: 1px solid rgba(146, 64, 14, 0.22); }
+    .dist-badge.lg { background: #ede9fe; color: #5b21b6; border: 1px solid rgba(91, 33, 182, 0.22); }
+    .dist-badge.lha { background: #e0f2fe; color: #075985; border: 1px solid rgba(7, 89, 133, 0.22); }
+    .dist-badge.dp { background: #ffedd5; color: #9a3412; border: 1px solid rgba(154, 52, 18, 0.22); }
     .pill.active.szm { background: #9f1239; border-color: #9f1239; color: #fff; }
     .jump-chip.szm { background: #ffe4e6; color: #9f1239; border-color: rgba(159,18,57,0.28); }
     .szm-note {
@@ -658,7 +663,7 @@
     <header class="topbar">
       <div>
         <h1>深圳热门小学 · 学区房筛选速查表</h1>
-        <p>福田区 52 所（全四梯队）+ 罗湖区深中初中部对口 3 所（锦田 / 翠北 / 水田）· 共 575 条学区房记录</p>
+        <p>覆盖福田 52 所小学 + 深中(罗湖) + 深圳全部 16 所第一梯队初中对口片区 · 共 67 个单元 · 675 条学区房记录</p>
       </div>
       <div class="nav-actions">
         <a class="btn" href="index.html">🗺 地图视图</a>
@@ -722,9 +727,13 @@
       <div class="filter-row-2">
         <div class="pill-group" id="districtPills">
           <span class="group-label">行政区（可多选）：</span>
-          <button class="pill active" data-district="all">全部 (55)</button>
-          <button class="pill" data-district="福田区">福田区 (52)</button>
-          <button class="pill" data-district="罗湖区">罗湖区 (3)</button>
+          <button class="pill active" data-district="all">全部 (67)</button>
+          <button class="pill" data-district="福田区">福田 (52)</button>
+          <button class="pill" data-district="南山区">南山 (6)</button>
+          <button class="pill" data-district="罗湖区">罗湖 (5)</button>
+          <button class="pill" data-district="宝安区">宝安 (2)</button>
+          <button class="pill" data-district="龙岗区">龙岗 (1)</button>
+          <button class="pill" data-district="龙华区">龙华 (1)</button>
         </div>
 
         <div class="pill-group" id="tierPills">
@@ -1002,7 +1011,11 @@
       </div>`;
     }
 
-    const distBadgeHtml = (d) => d === "罗湖区" ? `<span class="dist-badge lh">罗湖</span>` : `<span class="dist-badge ft">福田</span>`;
+    const distBadgeHtml = (d) => {
+      const short = (d || "福田区").replace(/新区$|区$/, "");
+      const cls = DIST_CLS[short] || "ft";
+      return `<span class="dist-badge ${cls}">${short}</span>`;
+    };
 
     function renderSchoolRowAndDetail(school, rows, keyPrefix) {
       const sortedRows = [...rows].sort((a, b) => a.totalMin - b.totalMin);
@@ -1188,19 +1201,26 @@
 
     const JUNIOR_TIER_LISTS = {
       tier1: {
-        title: "第一梯队（1T · 16 所）",
+        title: "第一梯队（1T · 16 所全部补齐）",
         linkedLabel: "已关联学区房数据（点击展开对应小学与楼盘）",
         linked: [
           { key: "j_qx", title: "侨香学校（初中部）", district: "福田区", ids: ["qiaoxiang_xx"], note: "原侨香外国语学校，与福田实验教育集团侨香学校小学部、红岭实验小学（如雅福居）衔接紧密。" },
           { key: "j_hlyl", title: "红岭中学（园岭初中部）", district: "福田区", ids: ["yuanling_xx", "yuanling_sy", "yuanling_wy"], note: "福田老牌强校，对应园岭小学 / 园岭实验小学 / 园岭外国语小学片区。" },
-          { key: "j_ftwy", title: "福田区外国语学校（初中部）", district: "福田区", ids: ["ftwy_xm", "futian_wy_jt"], note: "福外教育集团核心初中，覆盖香蜜北/景田周边部分楼盘。" }
+          { key: "j_ftwy", title: "福田区外国语学校（初中部）", district: "福田区", ids: ["ftwy_xm", "futian_wy_jt"], note: "福外教育集团核心初中，覆盖香蜜北/景田周边部分楼盘。" },
+          { key: "j_sznc", title: "深中南山创新学校（深中南创）", district: "南山区", ids: ["t1_jh_sznc"], note: "原留仙学校，深中合作办学九年一贯制，核心楼盘万科云城。" },
+          { key: "j_ql", title: "麒麟中学（南山实验集团）", district: "南山区", ids: ["t1_jh_ql_ql", "t1_jh_ql_nt"], note: "南山老牌顶尖公办初中，对应麒麟小学、南头小学、南头城小学片区。" },
+          { key: "j_nwgx", title: "南外高新中学（南外集团）", district: "南山区", ids: ["t1_jh_nw_gx"], note: "科技园南区核心名校，对应科苑小学 / 高新小学大学区。" },
+          { key: "j_hd", title: "海德学校（南二外集团）", district: "南山区", ids: ["t1_jh_hd"], note: "后海中心九年一贯制顶流名校，含著名“海德三宝”。" },
+          { key: "j_yc", title: "育才二中 / 育才三中（蛇口育才集团）", district: "南山区", ids: ["t1_jh_yc"], note: "生源主要来自育才一/二/三/四小，蛇口老牌优质教育圈。" },
+          { key: "j_bz", title: "宝安中学（集团）初中部", district: "宝安区", ids: ["t1_jh_bz"], note: "宝安区公办龙头，覆盖新安老城核心成熟社区。" },
+          { key: "j_basy", title: "宝安区实验学校（初中部）", district: "宝安区", ids: ["t1_jh_basy"], note: "宝安新安中心九年一贯制名校，性价比突出。" },
+          { key: "j_cy", title: "翠园中学初中部", district: "罗湖区", ids: ["t1_jh_cy"], note: "罗湖传统名校，怡景/黄贝岭片区核心。" },
+          { key: "j_cydx", title: "翠园东晓中学（东晓校区）", district: "罗湖区", ids: ["t1_jh_cydx"], note: "近年罗湖公办中考前列，含百仕达花园等热门盘。" },
+          { key: "j_szlc", title: "深圳中学龙岗学校（深中龙初）", district: "龙岗区", ids: ["t1_jh_szlc"], note: "龙岗引入深圳中学办学的九年一贯制标杆校。" },
+          { key: "j_lgb", title: "龙高北 / 深高北（龙华红山）", district: "龙华区", ids: ["t1_jh_lgb"], note: "龙华核心红山/上塘标杆名校，覆盖金亨利、莱蒙春天等。" }
         ],
-        others: [
-          ["宝安中学", "宝安"], ["亚迪中学", "大鹏"], ["深中南创", "南山"], ["宝安实验", "宝安"],
-          ["麒麟中学", "南山"], ["育才二中", "南山"], ["育才三中", "南山"], ["南外高新", "南山"],
-          ["深中龙初", "龙岗"], ["翠园中学", "罗湖"], ["龙高北", "龙华"], ["海德学校", "南山"],
-          ["翠园东晓", "罗湖"]
-        ]
+        others: [],
+        extraPolicyCard: true
       },
       tier2: {
         title: "第二梯队（2T · 24 所）",
@@ -1368,6 +1388,29 @@
           cfg.linked.forEach((lnk) => {
             inner += renderLinkedJuniorSection(lnk.key, lnk.title, lnk.district, lnk.ids, lnk.note, bySchool, key);
           });
+          if (cfg.extraPolicyCard && (selectedDistricts.size === 0 || selectedDistricts.has("大鹏新区"))) {
+            const ydCollapsed = collapsedTiers.has("j_yadi");
+            inner += `
+              <section class="tier-section bw ${ydCollapsed ? "collapsed" : ""}" id="tier-sec-j_yadi">
+                <div class="tier-header" data-toggle-tier="j_yadi">
+                  <div class="tier-title">
+                    <span class="caret">▾</span>
+                    ${distBadgeHtml("大鹏新区")}
+                    <span>🏛 深圳市亚迪学校（亚迪中学 · 民办九年一贯）</span>
+                    <span class="badge tier1">第一梯队</span>
+                    <span class="watch-badge">民办 · 非学区房</span>
+                  </div>
+                  <div class="tier-meta"><span>大鹏葵涌延安路2号</span><span>${ydCollapsed ? "点击展开" : "点击收起"}</span></div>
+                </div>
+                <div class="tier-body">
+                  <div class="policy-grid">
+                    <div class="policy-box"><div class="p-lbl">办学背景</div><div class="p-val">比亚迪公司投资兴建，深圳中学扶持管理（寄宿兼走读）</div></div>
+                    <div class="policy-box"><div class="p-lbl">招生方式</div><div class="p-val">不按传统公办学区房划片，符合条件可网上报名</div></div>
+                    <div class="policy-box"><div class="p-lbl">周边居住参考</div><div class="p-val">以葵涌街道普通商品房及比亚迪员工配套住宅为主</div></div>
+                  </div>
+                </div>
+              </section>`;
+          }
           if (cfg.others.length) {
             const visibleOthers = selectedDistricts.size === 0
               ? cfg.others

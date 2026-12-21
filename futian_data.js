@@ -22621,5 +22621,3385 @@ window.FUTIAN_SCHOOLS = [
         "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
       }
     ]
+  },
+  {
+    "id": "t1_jh_sznc",
+    "district": "南山区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "深中南山创新学校（小学部/九年一贯）",
+    "shortName": "深中南创",
+    "area": "南山·留仙洞",
+    "group": "深圳中学合作办学",
+    "color": "#1d4ed8",
+    "address": "南山区打石一路与创科路交汇处",
+    "desc": "原留仙学校，由深圳中学合作办学的公办九年一贯制学校，核心大盘万科云城。",
+    "tags": [
+      "南山区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5785,
+    "lng": 113.9412,
+    "polygon": [
+      [
+        22.579,
+        113.9406
+      ],
+      [
+        22.579,
+        113.9418
+      ],
+      [
+        22.578,
+        113.9418
+      ],
+      [
+        22.578,
+        113.9406
+      ]
+    ],
+    "source": "南山区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_sznc_c0",
+        "number": 1,
+        "name": "万科云城（一至六期）",
+        "shortName": "万科云城",
+        "color": "#1d4ed8",
+        "address": "南山区南山·留仙洞",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2015–2021年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1450,
+          "totalLabel": "520–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–140㎡",
+          "positioning": "留仙洞总部次新"
+        },
+        "lat": 22.57775,
+        "lng": 113.9406,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_sznc_c1",
+        "number": 2,
+        "name": "丹华公馆",
+        "shortName": "丹华公馆",
+        "color": "#1d4ed8",
+        "address": "南山区南山·留仙洞",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2015–2021年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1450,
+          "totalLabel": "520–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–140㎡",
+          "positioning": "留仙洞总部次新"
+        },
+        "lat": 22.57825,
+        "lng": 113.9406,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_sznc_c2",
+        "number": 3,
+        "name": "石鼓花园",
+        "shortName": "石鼓花园",
+        "color": "#1d4ed8",
+        "address": "南山区南山·留仙洞",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2015–2021年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1450,
+          "totalLabel": "520–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–140㎡",
+          "positioning": "留仙洞总部次新"
+        },
+        "lat": 22.57875,
+        "lng": 113.9406,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_sznc_c3",
+        "number": 4,
+        "name": "中兴通讯人才公寓",
+        "shortName": "中兴通讯人才公寓",
+        "color": "#1d4ed8",
+        "address": "南山区南山·留仙洞",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2015–2021年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1450,
+          "totalLabel": "520–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–140㎡",
+          "positioning": "留仙洞总部次新"
+        },
+        "lat": 22.57925,
+        "lng": 113.9406,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_sznc_c4",
+        "number": 5,
+        "name": "TCL国际E城配套宿舍",
+        "shortName": "TCL国际E城配套宿舍",
+        "color": "#1d4ed8",
+        "address": "南山区南山·留仙洞",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2016,
+          "yearLabel": "2015–2021年",
+          "unitMin": 7.5,
+          "unitMax": 10.5,
+          "totalMin": 520,
+          "totalMax": 1450,
+          "totalLabel": "520–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–140㎡",
+          "positioning": "留仙洞总部次新"
+        },
+        "lat": 22.57775,
+        "lng": 113.9412,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_ql_ql",
+    "district": "南山区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "麒麟小学（对口麒麟中学）",
+    "shortName": "麒麟小学",
+    "area": "南山·南头",
+    "group": "南山实验教育集团",
+    "color": "#2563eb",
+    "address": "南山区南头片区（对口麒麟中学）",
+    "desc": "南山实验教育集团核心小学，对口南山顶尖公办麒麟中学。",
+    "tags": [
+      "南山区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5415,
+    "lng": 113.9265,
+    "polygon": [
+      [
+        22.542,
+        113.9259
+      ],
+      [
+        22.542,
+        113.9271
+      ],
+      [
+        22.541,
+        113.9271
+      ],
+      [
+        22.541,
+        113.9259
+      ]
+    ],
+    "source": "南山区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_ql_ql_c0",
+        "number": 1,
+        "name": "麒麟花园（一/二/三期）",
+        "shortName": "麒麟花园",
+        "color": "#2563eb",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1996–2008年",
+          "unitMin": 8.5,
+          "unitMax": 12.5,
+          "totalMin": 360,
+          "totalMax": 1850,
+          "totalLabel": "360–1,850万",
+          "layouts": "1–4房",
+          "areaRange": "约32–160㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.54075,
+        "lng": 113.9259,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_ql_c1",
+        "number": 2,
+        "name": "嘉庭苑",
+        "shortName": "嘉庭苑",
+        "color": "#2563eb",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1996–2008年",
+          "unitMin": 8.5,
+          "unitMax": 12.5,
+          "totalMin": 360,
+          "totalMax": 1850,
+          "totalLabel": "360–1,850万",
+          "layouts": "1–4房",
+          "areaRange": "约32–160㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.54125,
+        "lng": 113.9259,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_ql_c2",
+        "number": 3,
+        "name": "绿茵丰和家园",
+        "shortName": "绿茵丰和家园",
+        "color": "#2563eb",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1996–2008年",
+          "unitMin": 8.5,
+          "unitMax": 12.5,
+          "totalMin": 360,
+          "totalMax": 1850,
+          "totalLabel": "360–1,850万",
+          "layouts": "1–4房",
+          "areaRange": "约32–160㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.54175,
+        "lng": 113.9259,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_ql_c3",
+        "number": 4,
+        "name": "蓝虹雅苑",
+        "shortName": "蓝虹雅苑",
+        "color": "#2563eb",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1996–2008年",
+          "unitMin": 8.5,
+          "unitMax": 12.5,
+          "totalMin": 360,
+          "totalMax": 1850,
+          "totalLabel": "360–1,850万",
+          "layouts": "1–4房",
+          "areaRange": "约32–160㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.54225,
+        "lng": 113.9259,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_ql_nt",
+    "district": "南山区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "南头小学 / 南头城小学（对口麒麟中学）",
+    "shortName": "南头/南头城小学",
+    "area": "南山·南头",
+    "group": "南山实验教育集团",
+    "color": "#3b82f6",
+    "address": "南山区南头片区（对口麒麟中学）",
+    "desc": "与麒麟小学同属麒麟中学核心对口生源片区。",
+    "tags": [
+      "南山区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5432,
+    "lng": 113.9235,
+    "polygon": [
+      [
+        22.5437,
+        113.9229
+      ],
+      [
+        22.5437,
+        113.9241
+      ],
+      [
+        22.5427,
+        113.9241
+      ],
+      [
+        22.5427,
+        113.9229
+      ]
+    ],
+    "source": "南山区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_ql_nt_c0",
+        "number": 1,
+        "name": "荔林春晓",
+        "shortName": "荔林春晓",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54245,
+        "lng": 113.9229,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_nt_c1",
+        "number": 2,
+        "name": "明舍御园",
+        "shortName": "明舍御园",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54295,
+        "lng": 113.9229,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_nt_c2",
+        "number": 3,
+        "name": "荔秀华庭",
+        "shortName": "荔秀华庭",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54345,
+        "lng": 113.9229,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_nt_c3",
+        "number": 4,
+        "name": "缤纷年华",
+        "shortName": "缤纷年华",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54395,
+        "lng": 113.9229,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_nt_c4",
+        "number": 5,
+        "name": "御林华府",
+        "shortName": "御林华府",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54245,
+        "lng": 113.9235,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_nt_c5",
+        "number": 6,
+        "name": "悠然天地",
+        "shortName": "悠然天地",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54295,
+        "lng": 113.9235,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_ql_nt_c6",
+        "number": 7,
+        "name": "前海华庭",
+        "shortName": "前海华庭",
+        "color": "#3b82f6",
+        "address": "南山区南山·南头",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2002,
+          "yearLabel": "1998–2010年",
+          "unitMin": 7.5,
+          "unitMax": 11.0,
+          "totalMin": 480,
+          "totalMax": 1450,
+          "totalLabel": "480–1,450万",
+          "layouts": "2–4房",
+          "areaRange": "约65–135㎡",
+          "positioning": "麒麟初中片区"
+        },
+        "lat": 22.54345,
+        "lng": 113.9235,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_nw_gx",
+    "district": "南山区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "科苑小学 / 高新小学（对口南外高新）",
+    "shortName": "科苑/高新小学",
+    "area": "南山·科技园南",
+    "group": "南外教育集团",
+    "color": "#1e40af",
+    "address": "南山区粤海街道科技园南区",
+    "desc": "科苑小学与高新小学大学区，初中对应南外高新中学，科技园高知生源代表。",
+    "tags": [
+      "南山区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5322,
+    "lng": 113.9518,
+    "polygon": [
+      [
+        22.5327,
+        113.9512
+      ],
+      [
+        22.5327,
+        113.9524
+      ],
+      [
+        22.5317,
+        113.9524
+      ],
+      [
+        22.5317,
+        113.9512
+      ]
+    ],
+    "source": "南山区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_nw_gx_c0",
+        "number": 1,
+        "name": "阳光带海滨城（一/二期）",
+        "shortName": "阳光带海滨城",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53145,
+        "lng": 113.9512,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c1",
+        "number": 2,
+        "name": "滨福世纪",
+        "shortName": "滨福世纪",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53195,
+        "lng": 113.9512,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c2",
+        "number": 3,
+        "name": "滨福庭园",
+        "shortName": "滨福庭园",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53245,
+        "lng": 113.9512,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c3",
+        "number": 4,
+        "name": "海怡东方",
+        "shortName": "海怡东方",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53295,
+        "lng": 113.9512,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c4",
+        "number": 5,
+        "name": "岸芷汀兰",
+        "shortName": "岸芷汀兰",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53145,
+        "lng": 113.9518,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c5",
+        "number": 6,
+        "name": "浪琴岛",
+        "shortName": "浪琴岛",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53195,
+        "lng": 113.9518,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c6",
+        "number": 7,
+        "name": "中信海阔天空",
+        "shortName": "中信海阔天空",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53245,
+        "lng": 113.9518,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c7",
+        "number": 8,
+        "name": "纯海岸",
+        "shortName": "纯海岸",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53295,
+        "lng": 113.9518,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c8",
+        "number": 9,
+        "name": "卓越浅水湾花园",
+        "shortName": "卓越浅水湾花园",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53145,
+        "lng": 113.9524,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c9",
+        "number": 10,
+        "name": "恒立听海花园",
+        "shortName": "恒立听海花园",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53195,
+        "lng": 113.9524,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_nw_gx_c10",
+        "number": 11,
+        "name": "珑御府",
+        "shortName": "珑御府",
+        "color": "#1e40af",
+        "address": "南山区南山·科技园南",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2005,
+          "yearLabel": "2000–2015年",
+          "unitMin": 10.0,
+          "unitMax": 15.0,
+          "totalMin": 750,
+          "totalMax": 2600,
+          "totalLabel": "750–2,600万",
+          "layouts": "2–4房",
+          "areaRange": "约70–170㎡",
+          "positioning": "科技园核心改善"
+        },
+        "lat": 22.53245,
+        "lng": 113.9524,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_hd",
+    "district": "南山区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "海德学校（小学部/九年一贯）",
+    "shortName": "海德学校",
+    "area": "南山·后海中心",
+    "group": "南二外教育集团",
+    "color": "#4338ca",
+    "address": "南山区后海商业文化中心区",
+    "desc": "南二外龙头九年一贯制顶流校，著名“海德三宝”所在片区。",
+    "tags": [
+      "南山区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5175,
+    "lng": 113.9378,
+    "polygon": [
+      [
+        22.518,
+        113.9372
+      ],
+      [
+        22.518,
+        113.9384
+      ],
+      [
+        22.517,
+        113.9384
+      ],
+      [
+        22.517,
+        113.9372
+      ]
+    ],
+    "source": "南山区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_hd_c0",
+        "number": 1,
+        "name": "漾日湾畔",
+        "shortName": "漾日湾畔",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51675,
+        "lng": 113.9372,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c1",
+        "number": 2,
+        "name": "滨海之窗",
+        "shortName": "滨海之窗",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51725,
+        "lng": 113.9372,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c2",
+        "number": 3,
+        "name": "观海台",
+        "shortName": "观海台",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51775,
+        "lng": 113.9372,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c3",
+        "number": 4,
+        "name": "电力花园",
+        "shortName": "电力花园",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51825,
+        "lng": 113.9372,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c4",
+        "number": 5,
+        "name": "南粤明珠（海洋之心）",
+        "shortName": "南粤明珠",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51675,
+        "lng": 113.9378,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c5",
+        "number": 6,
+        "name": "浪琴屿",
+        "shortName": "浪琴屿",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51725,
+        "lng": 113.9378,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c6",
+        "number": 7,
+        "name": "瑞铧苑（蔚蓝雅苑）",
+        "shortName": "瑞铧苑",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51775,
+        "lng": 113.9378,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_hd_c7",
+        "number": 8,
+        "name": "天海花园",
+        "shortName": "天海花园",
+        "color": "#4338ca",
+        "address": "南山区南山·后海中心",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "2001–2008年",
+          "unitMin": 13.0,
+          "unitMax": 18.5,
+          "totalMin": 1050,
+          "totalMax": 3200,
+          "totalLabel": "1,050–3,200万",
+          "layouts": "2–4房大户",
+          "areaRange": "约80–180㎡",
+          "positioning": "南山顶流学区"
+        },
+        "lat": 22.51825,
+        "lng": 113.9378,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_yc",
+    "district": "南山区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "育才一/二/三/四小（对口育才二中/三中）",
+    "shortName": "育才系小学",
+    "area": "南山·蛇口",
+    "group": "蛇口育才教育集团",
+    "color": "#0284c7",
+    "address": "南山区蛇口育才片区",
+    "desc": "育才二中、育才三中核心生源来自育才一/二/三/四小，蛇口老牌优质教育圈。",
+    "tags": [
+      "南山区",
+      "第一梯队初中"
+    ],
+    "lat": 22.4955,
+    "lng": 113.9245,
+    "polygon": [
+      [
+        22.496,
+        113.9239
+      ],
+      [
+        22.496,
+        113.9251
+      ],
+      [
+        22.495,
+        113.9251
+      ],
+      [
+        22.495,
+        113.9239
+      ]
+    ],
+    "source": "南山区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_yc_c0",
+        "number": 1,
+        "name": "花园城（一/三/五期）",
+        "shortName": "花园城",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49475,
+        "lng": 113.9239,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c1",
+        "number": 2,
+        "name": "兰溪谷（一/二期）",
+        "shortName": "兰溪谷",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49525,
+        "lng": 113.9239,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c2",
+        "number": 3,
+        "name": "高山花园",
+        "shortName": "高山花园",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49575,
+        "lng": 113.9239,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c3",
+        "number": 4,
+        "name": "鸣溪谷",
+        "shortName": "鸣溪谷",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49625,
+        "lng": 113.9239,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c4",
+        "number": 5,
+        "name": "雍景湾",
+        "shortName": "雍景湾",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49475,
+        "lng": 113.9245,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c5",
+        "number": 6,
+        "name": "雍华府",
+        "shortName": "雍华府",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49525,
+        "lng": 113.9245,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c6",
+        "number": 7,
+        "name": "爱榕园",
+        "shortName": "爱榕园",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49575,
+        "lng": 113.9245,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c7",
+        "number": 8,
+        "name": "玫瑰园",
+        "shortName": "玫瑰园",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49625,
+        "lng": 113.9245,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c8",
+        "number": 9,
+        "name": "翠竹园",
+        "shortName": "翠竹园",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49475,
+        "lng": 113.9251,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c9",
+        "number": 10,
+        "name": "翠薇园",
+        "shortName": "翠薇园",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49525,
+        "lng": 113.9251,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_yc_c10",
+        "number": 11,
+        "name": "龙电花园",
+        "shortName": "龙电花园",
+        "color": "#0284c7",
+        "address": "南山区南山·蛇口",
+        "desc": "南山区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "南山区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2004,
+          "yearLabel": "1998–2014年",
+          "unitMin": 8.5,
+          "unitMax": 13.5,
+          "totalMin": 620,
+          "totalMax": 2400,
+          "totalLabel": "620–2,400万",
+          "layouts": "2–4房",
+          "areaRange": "约70–175㎡",
+          "positioning": "蛇口改善优选"
+        },
+        "lat": 22.49575,
+        "lng": 113.9251,
+        "polygon": null,
+        "source": "公开学区名单整理（以南山区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_bz",
+    "district": "宝安区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "宝安中学（集团）初中部对应片区",
+    "shortName": "宝中初中部片区",
+    "area": "宝安·新安老城",
+    "group": "宝安中学集团",
+    "color": "#b45309",
+    "address": "宝安区洪浪南路与创业一路交汇处",
+    "desc": "宝安区断层第一公办龙头，涵盖新安老城1–6、14–23、26–28及67–72区。",
+    "tags": [
+      "宝安区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5672,
+    "lng": 113.8965,
+    "polygon": [
+      [
+        22.5677,
+        113.8959
+      ],
+      [
+        22.5677,
+        113.8971
+      ],
+      [
+        22.5667,
+        113.8971
+      ],
+      [
+        22.5667,
+        113.8959
+      ]
+    ],
+    "source": "宝安区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_bz_c0",
+        "number": 1,
+        "name": "富通好旺角",
+        "shortName": "富通好旺角",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56645,
+        "lng": 113.8959,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c1",
+        "number": 2,
+        "name": "洪浪居",
+        "shortName": "洪浪居",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56695,
+        "lng": 113.8959,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c2",
+        "number": 3,
+        "name": "雅豪轩",
+        "shortName": "雅豪轩",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56745,
+        "lng": 113.8959,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c3",
+        "number": 4,
+        "name": "中洲中央公园（部分）",
+        "shortName": "中洲中央公园",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56795,
+        "lng": 113.8959,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c4",
+        "number": 5,
+        "name": "新锦安翰林轩",
+        "shortName": "新锦安翰林轩",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56645,
+        "lng": 113.8965,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c5",
+        "number": 6,
+        "name": "江南豪园",
+        "shortName": "江南豪园",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56695,
+        "lng": 113.8965,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c6",
+        "number": 7,
+        "name": "海滨广场（部分）",
+        "shortName": "海滨广场",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56745,
+        "lng": 113.8965,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_bz_c7",
+        "number": 8,
+        "name": "丽景城",
+        "shortName": "丽景城",
+        "color": "#b45309",
+        "address": "宝安区宝安·新安老城",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1995–2015年",
+          "unitMin": 6.5,
+          "unitMax": 9.5,
+          "totalMin": 450,
+          "totalMax": 1350,
+          "totalLabel": "450–1,350万",
+          "layouts": "2–4房",
+          "areaRange": "约68–140㎡",
+          "positioning": "宝安龙头学区"
+        },
+        "lat": 22.56795,
+        "lng": 113.8965,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_basy",
+    "district": "宝安区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "宝安区实验学校（小学部/九年一贯）",
+    "shortName": "宝安实验学校",
+    "area": "宝安·新安中心",
+    "group": "宝安区属名校",
+    "color": "#d97706",
+    "address": "宝安区宝民一路与新安湖交界处",
+    "desc": "宝安区属九年一贯制名校，新安核心成熟居住区，性价比突出。",
+    "tags": [
+      "宝安区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5625,
+    "lng": 113.8882,
+    "polygon": [
+      [
+        22.563,
+        113.8876
+      ],
+      [
+        22.563,
+        113.8888
+      ],
+      [
+        22.562,
+        113.8888
+      ],
+      [
+        22.562,
+        113.8876
+      ]
+    ],
+    "source": "宝安区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_basy_c0",
+        "number": 1,
+        "name": "海滨花园",
+        "shortName": "海滨花园",
+        "color": "#d97706",
+        "address": "宝安区宝安·新安中心",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1995–2010年",
+          "unitMin": 6.2,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1200,
+          "totalLabel": "420–1,200万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "新安均衡名校"
+        },
+        "lat": 22.56175,
+        "lng": 113.8876,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_basy_c1",
+        "number": 2,
+        "name": "雅雍苑",
+        "shortName": "雅雍苑",
+        "color": "#d97706",
+        "address": "宝安区宝安·新安中心",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1995–2010年",
+          "unitMin": 6.2,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1200,
+          "totalLabel": "420–1,200万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "新安均衡名校"
+        },
+        "lat": 22.56225,
+        "lng": 113.8876,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_basy_c2",
+        "number": 3,
+        "name": "鸿景园",
+        "shortName": "鸿景园",
+        "color": "#d97706",
+        "address": "宝安区宝安·新安中心",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1995–2010年",
+          "unitMin": 6.2,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1200,
+          "totalLabel": "420–1,200万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "新安均衡名校"
+        },
+        "lat": 22.56275,
+        "lng": 113.8876,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_basy_c3",
+        "number": 4,
+        "name": "泰华豪庭",
+        "shortName": "泰华豪庭",
+        "color": "#d97706",
+        "address": "宝安区宝安·新安中心",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1995–2010年",
+          "unitMin": 6.2,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1200,
+          "totalLabel": "420–1,200万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "新安均衡名校"
+        },
+        "lat": 22.56325,
+        "lng": 113.8876,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_basy_c4",
+        "number": 5,
+        "name": "海富花园",
+        "shortName": "海富花园",
+        "color": "#d97706",
+        "address": "宝安区宝安·新安中心",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1995–2010年",
+          "unitMin": 6.2,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1200,
+          "totalLabel": "420–1,200万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "新安均衡名校"
+        },
+        "lat": 22.56175,
+        "lng": 113.8882,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_basy_c5",
+        "number": 6,
+        "name": "宝安日用厂大厦",
+        "shortName": "宝安日用厂大厦",
+        "color": "#d97706",
+        "address": "宝安区宝安·新安中心",
+        "desc": "宝安区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "宝安区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2000,
+          "yearLabel": "1995–2010年",
+          "unitMin": 6.2,
+          "unitMax": 9.0,
+          "totalMin": 420,
+          "totalMax": 1200,
+          "totalLabel": "420–1,200万",
+          "layouts": "2–4房",
+          "areaRange": "约65–130㎡",
+          "positioning": "新安均衡名校"
+        },
+        "lat": 22.56225,
+        "lng": 113.8882,
+        "polygon": null,
+        "source": "公开学区名单整理（以宝安区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_cy",
+    "district": "罗湖区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "翠园中学初中部对应片区",
+    "shortName": "翠园初中部片区",
+    "area": "罗湖·怡景/黄贝岭",
+    "group": "翠园教育集团",
+    "color": "#9f1239",
+    "address": "罗湖区怡景路（地铁5号线怡景站）",
+    "desc": "罗湖老牌传统名校，属于罗湖13大学区核心成员。",
+    "tags": [
+      "罗湖区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5565,
+    "lng": 114.1425,
+    "polygon": [
+      [
+        22.557,
+        114.1419
+      ],
+      [
+        22.557,
+        114.1431
+      ],
+      [
+        22.556,
+        114.1431
+      ],
+      [
+        22.556,
+        114.1419
+      ]
+    ],
+    "source": "罗湖区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_cy_c0",
+        "number": 1,
+        "name": "深业东岭",
+        "shortName": "深业东岭",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55575,
+        "lng": 114.1419,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c1",
+        "number": 2,
+        "name": "靖轩豪苑",
+        "shortName": "靖轩豪苑",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55625,
+        "lng": 114.1419,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c2",
+        "number": 3,
+        "name": "沁芳名园",
+        "shortName": "沁芳名园",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55675,
+        "lng": 114.1419,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c3",
+        "number": 4,
+        "name": "景贝北",
+        "shortName": "景贝北",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55725,
+        "lng": 114.1419,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c4",
+        "number": 5,
+        "name": "景贝南",
+        "shortName": "景贝南",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55575,
+        "lng": 114.1425,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c5",
+        "number": 6,
+        "name": "峰景台",
+        "shortName": "峰景台",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55625,
+        "lng": 114.1425,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c6",
+        "number": 7,
+        "name": "庐峰翠苑",
+        "shortName": "庐峰翠苑",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55675,
+        "lng": 114.1425,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c7",
+        "number": 8,
+        "name": "集浩花园",
+        "shortName": "集浩花园",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55725,
+        "lng": 114.1425,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c8",
+        "number": 9,
+        "name": "翠华花园",
+        "shortName": "翠华花园",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55575,
+        "lng": 114.1431,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c9",
+        "number": 10,
+        "name": "华丽东村",
+        "shortName": "华丽东村",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55625,
+        "lng": 114.1431,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c10",
+        "number": 11,
+        "name": "黄贝岭村",
+        "shortName": "黄贝岭村",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55675,
+        "lng": 114.1431,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c11",
+        "number": 12,
+        "name": "怡景花园",
+        "shortName": "怡景花园",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55725,
+        "lng": 114.1431,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c12",
+        "number": 13,
+        "name": "鸿业苑",
+        "shortName": "鸿业苑",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55575,
+        "lng": 114.1437,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cy_c13",
+        "number": 14,
+        "name": "中山花园",
+        "shortName": "中山花园",
+        "color": "#9f1239",
+        "address": "罗湖区罗湖·怡景/黄贝岭",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 1998,
+          "yearLabel": "1992–2016年",
+          "unitMin": 5.5,
+          "unitMax": 7.8,
+          "totalMin": 320,
+          "totalMax": 950,
+          "totalLabel": "320–950万",
+          "layouts": "2–3房",
+          "areaRange": "约55–120㎡",
+          "positioning": "罗湖传统名校"
+        },
+        "lat": 22.55625,
+        "lng": 114.1437,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_cydx",
+    "district": "罗湖区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "翠园东晓中学对应片区",
+    "shortName": "翠园东晓片区",
+    "area": "罗湖·布心/百仕达",
+    "group": "翠园教育集团",
+    "color": "#be123c",
+    "address": "罗湖区布心路（地铁5号线布心站）",
+    "desc": "近年中考口碑稳居罗湖公办前列，单校划片，含百仕达花园等热门盘。",
+    "tags": [
+      "罗湖区",
+      "第一梯队初中"
+    ],
+    "lat": 22.5735,
+    "lng": 114.1382,
+    "polygon": [
+      [
+        22.574,
+        114.1376
+      ],
+      [
+        22.574,
+        114.1388
+      ],
+      [
+        22.573,
+        114.1388
+      ],
+      [
+        22.573,
+        114.1376
+      ]
+    ],
+    "source": "罗湖区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_cydx_c0",
+        "number": 1,
+        "name": "百仕达花园（一/二/三期）",
+        "shortName": "百仕达花园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57275,
+        "lng": 114.1376,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c1",
+        "number": 2,
+        "name": "君逸华府",
+        "shortName": "君逸华府",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57325,
+        "lng": 114.1376,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c2",
+        "number": 3,
+        "name": "长富花园",
+        "shortName": "长富花园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57375,
+        "lng": 114.1376,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c3",
+        "number": 4,
+        "name": "东盛苑",
+        "shortName": "东盛苑",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57425,
+        "lng": 114.1376,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c4",
+        "number": 5,
+        "name": "金威新苑",
+        "shortName": "金威新苑",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57275,
+        "lng": 114.1382,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c5",
+        "number": 6,
+        "name": "泰和花园",
+        "shortName": "泰和花园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57325,
+        "lng": 114.1382,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c6",
+        "number": 7,
+        "name": "美景苑",
+        "shortName": "美景苑",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57375,
+        "lng": 114.1382,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c7",
+        "number": 8,
+        "name": "翠岭苑",
+        "shortName": "翠岭苑",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57425,
+        "lng": 114.1382,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c8",
+        "number": 9,
+        "name": "东晓花园",
+        "shortName": "东晓花园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57275,
+        "lng": 114.1388,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c9",
+        "number": 10,
+        "name": "金迪名苑",
+        "shortName": "金迪名苑",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57325,
+        "lng": 114.1388,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c10",
+        "number": 11,
+        "name": "今日家园",
+        "shortName": "今日家园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57375,
+        "lng": 114.1388,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c11",
+        "number": 12,
+        "name": "东立花园",
+        "shortName": "东立花园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57425,
+        "lng": 114.1388,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c12",
+        "number": 13,
+        "name": "鹿鸣园",
+        "shortName": "鹿鸣园",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57275,
+        "lng": 114.1394,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c13",
+        "number": 14,
+        "name": "松泉公寓",
+        "shortName": "松泉公寓",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57325,
+        "lng": 114.1394,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_cydx_c14",
+        "number": 15,
+        "name": "阳光名居",
+        "shortName": "阳光名居",
+        "color": "#be123c",
+        "address": "罗湖区罗湖·布心/百仕达",
+        "desc": "罗湖区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "罗湖区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2003,
+          "yearLabel": "1998–2014年",
+          "unitMin": 6.2,
+          "unitMax": 8.8,
+          "totalMin": 380,
+          "totalMax": 1150,
+          "totalLabel": "380–1,150万",
+          "layouts": "2–4房",
+          "areaRange": "约55–130㎡",
+          "positioning": "罗湖公办顶流"
+        },
+        "lat": 22.57375,
+        "lng": 114.1394,
+        "polygon": null,
+        "source": "公开学区名单整理（以罗湖区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_szlc",
+    "district": "龙岗区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "深圳中学龙岗学校（小学部/九年一贯）",
+    "shortName": "深中龙初",
+    "area": "龙岗·中心城",
+    "group": "深圳中学集团",
+    "color": "#6d28d9",
+    "address": "龙岗区龙城街道（近龙平西路）",
+    "desc": "龙岗区政府引进深圳中学办学的标杆九年一贯制名校。",
+    "tags": [
+      "龙岗区",
+      "第一梯队初中"
+    ],
+    "lat": 22.7315,
+    "lng": 114.2365,
+    "polygon": [
+      [
+        22.732,
+        114.2359
+      ],
+      [
+        22.732,
+        114.2371
+      ],
+      [
+        22.731,
+        114.2371
+      ],
+      [
+        22.731,
+        114.2359
+      ]
+    ],
+    "source": "龙岗区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_szlc_c0",
+        "number": 1,
+        "name": "万科翰邻城",
+        "shortName": "万科翰邻城",
+        "color": "#6d28d9",
+        "address": "龙岗区龙岗·中心城",
+        "desc": "龙岗区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙岗区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2012,
+          "yearLabel": "2008–2016年",
+          "unitMin": 4.5,
+          "unitMax": 6.2,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–4房",
+          "areaRange": "约72–140㎡",
+          "positioning": "龙岗公办标杆"
+        },
+        "lat": 22.73075,
+        "lng": 114.2359,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙岗区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_szlc_c1",
+        "number": 2,
+        "name": "万科麓城（部分）",
+        "shortName": "万科麓城",
+        "color": "#6d28d9",
+        "address": "龙岗区龙岗·中心城",
+        "desc": "龙岗区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙岗区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2012,
+          "yearLabel": "2008–2016年",
+          "unitMin": 4.5,
+          "unitMax": 6.2,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–4房",
+          "areaRange": "约72–140㎡",
+          "positioning": "龙岗公办标杆"
+        },
+        "lat": 22.73125,
+        "lng": 114.2359,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙岗区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_szlc_c2",
+        "number": 3,
+        "name": "奥林华府",
+        "shortName": "奥林华府",
+        "color": "#6d28d9",
+        "address": "龙岗区龙岗·中心城",
+        "desc": "龙岗区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙岗区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2012,
+          "yearLabel": "2008–2016年",
+          "unitMin": 4.5,
+          "unitMax": 6.2,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–4房",
+          "areaRange": "约72–140㎡",
+          "positioning": "龙岗公办标杆"
+        },
+        "lat": 22.73175,
+        "lng": 114.2359,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙岗区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_szlc_c3",
+        "number": 4,
+        "name": "阳光天健城",
+        "shortName": "阳光天健城",
+        "color": "#6d28d9",
+        "address": "龙岗区龙岗·中心城",
+        "desc": "龙岗区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙岗区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2012,
+          "yearLabel": "2008–2016年",
+          "unitMin": 4.5,
+          "unitMax": 6.2,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–4房",
+          "areaRange": "约72–140㎡",
+          "positioning": "龙岗公办标杆"
+        },
+        "lat": 22.73225,
+        "lng": 114.2359,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙岗区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_szlc_c4",
+        "number": 5,
+        "name": "时代大厦",
+        "shortName": "时代大厦",
+        "color": "#6d28d9",
+        "address": "龙岗区龙岗·中心城",
+        "desc": "龙岗区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙岗区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2012,
+          "yearLabel": "2008–2016年",
+          "unitMin": 4.5,
+          "unitMax": 6.2,
+          "totalMin": 320,
+          "totalMax": 780,
+          "totalLabel": "320–780万",
+          "layouts": "2–4房",
+          "areaRange": "约72–140㎡",
+          "positioning": "龙岗公办标杆"
+        },
+        "lat": 22.73075,
+        "lng": 114.2365,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙岗区教育局当年公告为准）"
+      }
+    ]
+  },
+  {
+    "id": "t1_jh_lgb",
+    "district": "龙华区",
+    "tier": "tier1",
+    "tierLabel": "一梯队",
+    "name": "深圳高级中学北校区（小学部/九年一贯）",
+    "shortName": "龙高北/深高北",
+    "area": "龙华·红山/民治",
+    "group": "深高教育集团",
+    "color": "#0369a1",
+    "address": "龙华区民治街道（红山片区）",
+    "desc": "龙华核心标杆名校，覆盖金亨利首府、莱蒙春天、汇龙湾等热门商品房。",
+    "tags": [
+      "龙华区",
+      "第一梯队初中"
+    ],
+    "lat": 22.6258,
+    "lng": 114.0275,
+    "polygon": [
+      [
+        22.6263,
+        114.0269
+      ],
+      [
+        22.6263,
+        114.0281
+      ],
+      [
+        22.6253,
+        114.0281
+      ],
+      [
+        22.6253,
+        114.0269
+      ]
+    ],
+    "source": "龙华区公开信息参考位置",
+    "communities": [
+      {
+        "id": "t1_jh_lgb_c0",
+        "number": 1,
+        "name": "金亨利首府（一/二期）",
+        "shortName": "金亨利首府",
+        "color": "#0369a1",
+        "address": "龙华区龙华·红山/民治",
+        "desc": "龙华区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙华区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2010–2018年",
+          "unitMin": 7.0,
+          "unitMax": 9.8,
+          "totalMin": 580,
+          "totalMax": 1450,
+          "totalLabel": "580–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约85–145㎡",
+          "positioning": "龙华顶流学区"
+        },
+        "lat": 22.62505,
+        "lng": 114.0269,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙华区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_lgb_c1",
+        "number": 2,
+        "name": "莱蒙春天花园（5–6期）",
+        "shortName": "莱蒙春天花园",
+        "color": "#0369a1",
+        "address": "龙华区龙华·红山/民治",
+        "desc": "龙华区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙华区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2010–2018年",
+          "unitMin": 7.0,
+          "unitMax": 9.8,
+          "totalMin": 580,
+          "totalMax": 1450,
+          "totalLabel": "580–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约85–145㎡",
+          "positioning": "龙华顶流学区"
+        },
+        "lat": 22.62555,
+        "lng": 114.0269,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙华区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_lgb_c2",
+        "number": 3,
+        "name": "汇龙湾",
+        "shortName": "汇龙湾",
+        "color": "#0369a1",
+        "address": "龙华区龙华·红山/民治",
+        "desc": "龙华区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙华区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2010–2018年",
+          "unitMin": 7.0,
+          "unitMax": 9.8,
+          "totalMin": 580,
+          "totalMax": 1450,
+          "totalLabel": "580–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约85–145㎡",
+          "positioning": "龙华顶流学区"
+        },
+        "lat": 22.62605,
+        "lng": 114.0269,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙华区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_lgb_c3",
+        "number": 4,
+        "name": "水榭春天（部分）",
+        "shortName": "水榭春天",
+        "color": "#0369a1",
+        "address": "龙华区龙华·红山/民治",
+        "desc": "龙华区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙华区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2010–2018年",
+          "unitMin": 7.0,
+          "unitMax": 9.8,
+          "totalMin": 580,
+          "totalMax": 1450,
+          "totalLabel": "580–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约85–145㎡",
+          "positioning": "龙华顶流学区"
+        },
+        "lat": 22.62655,
+        "lng": 114.0269,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙华区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_lgb_c4",
+        "number": 5,
+        "name": "东泉新村",
+        "shortName": "东泉新村",
+        "color": "#0369a1",
+        "address": "龙华区龙华·红山/民治",
+        "desc": "龙华区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙华区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2010–2018年",
+          "unitMin": 7.0,
+          "unitMax": 9.8,
+          "totalMin": 580,
+          "totalMax": 1450,
+          "totalLabel": "580–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约85–145㎡",
+          "positioning": "龙华顶流学区"
+        },
+        "lat": 22.62505,
+        "lng": 114.0275,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙华区教育局当年公告为准）"
+      },
+      {
+        "id": "t1_jh_lgb_c5",
+        "number": 6,
+        "name": "南源新村",
+        "shortName": "南源新村",
+        "color": "#0369a1",
+        "address": "龙华区龙华·红山/民治",
+        "desc": "龙华区第一梯队初中对应学区楼盘（公开名单整理）。",
+        "tags": [
+          "龙华区",
+          "第一梯队初中"
+        ],
+        "market": {
+          "year": 2014,
+          "yearLabel": "2010–2018年",
+          "unitMin": 7.0,
+          "unitMax": 9.8,
+          "totalMin": 580,
+          "totalMax": 1450,
+          "totalLabel": "580–1,450万",
+          "layouts": "3–4房",
+          "areaRange": "约85–145㎡",
+          "positioning": "龙华顶流学区"
+        },
+        "lat": 22.62555,
+        "lng": 114.0275,
+        "polygon": null,
+        "source": "公开学区名单整理（以龙华区教育局当年公告为准）"
+      }
+    ]
   }
 ];
