@@ -327,6 +327,33 @@
       line-height: 1.5;
     }
 
+    .tier-section.sgn { border-left: 4px solid #0f766e; background: #f7fefe; }
+    .tier-section.sgn .tier-header { background: linear-gradient(90deg, #e6faf8 0%, #ffffff 100%); }
+    .tier-section.sgn .tier-title { color: #0f766e; }
+    .sgn-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #ccfbf1;
+      color: #0f766e;
+      border: 1px solid rgba(15, 118, 110, 0.28);
+      white-space: nowrap;
+      margin-left: 6px;
+    }
+    .pill.active.sgn { background: #0f766e; border-color: #0f766e; color: #fff; }
+    .jump-chip.sgn { background: #ccfbf1; color: #0f766e; border-color: rgba(15,118,110,0.28); }
+    .sgn-note {
+      font-size: 12px;
+      color: #115e59;
+      background: #ecfdfb;
+      border-bottom: 1px solid #ccf2ed;
+      padding: 7px 16px;
+      line-height: 1.5;
+    }
+
     .tier-section.top { border-left: 4px solid var(--top); }
     .tier-section.tier1 { border-left: 4px solid var(--t1); }
     .tier-section.tier2 { border-left: 4px solid var(--t2); }
@@ -560,6 +587,7 @@
         </div>
 
         <button class="pill sxsy" id="sxsyOnlyBtn" title="仅筛选深圳实验学校初中部对口的 3 所百花片区小学">🏛 仅看深实验初中对口</button>
+        <button class="pill sgn" id="sgnOnlyBtn" title="仅筛选深圳高级中学南校区初中部主要重合的 6 所小学片区">🏛 仅看深高南初中重合</button>
 
         <button class="adv-toggle" id="advToggleBtn" style="margin-left:auto;">⚙ 自定义价格区间 ▾</button>
         <button class="btn" id="resetBtn" style="height:28px; font-size:11.5px; padding:0 10px;">重置</button>
@@ -590,6 +618,7 @@
       <div class="jump-bar" id="jumpBar">
         <span class="group-label">快速跳转：</span>
         <button class="jump-chip sxsy" data-jump="sxsy">深实验初中对口</button>
+        <button class="jump-chip sgn" data-jump="sgn">深高南初中重合</button>
         <button class="jump-chip top" data-jump="top">TOP</button>
         <button class="jump-chip tier1" data-jump="tier1">一梯队</button>
         <button class="jump-chip tier2" data-jump="tier2">二梯队</button>
@@ -633,6 +662,7 @@
   <script src="futian_data.js"></script>
   <script>
     const SXSY_JUNIOR_IDS = new Set(["sz_shiyan_xx", "liyuan_bh", "baihua"]);
+    const SGN_JUNIOR_IDS = new Set(["donghai_sy", "shenwai_xx", "liyuan_wy_xm", "liyuan_wy_e", "hongling_sy", "qiaoxiang_xx"]);
     const TIER_ORDER = ["top", "tier1", "tier2", "tier3"];
     const TIER_META = {
       top: { label: "TOP学校", rank: 1 },
@@ -696,6 +726,7 @@
 
     let viewMode = "school"; // "school" | "flat"
     let sxsyOnly = false;
+    let sgnOnly = false;
     let sortState = { key: "tierRank", dir: "asc" };
     let currentFiltered = [];
 
@@ -821,6 +852,7 @@
       const preview = sortedRows.slice(0, 5).map((r) => `<span class="preview-tag">${r.shortName}</span>`).join("");
       const more = sortedRows.length > 5 ? `<span class="preview-more">+${sortedRows.length - 5} 个</span>` : "";
       const sxsyTag = SXSY_JUNIOR_IDS.has(school.id) ? `<span class="sxsy-badge">对口深实验初中</span>` : "";
+      const sgnTag = SGN_JUNIOR_IDS.has(school.id) ? `<span class="sgn-badge">重合深高南初中</span>` : "";
 
       let block = `
         <tr class="school-row ${isExp ? "expanded" : ""}" data-exp-key="${expKey}">
@@ -828,7 +860,7 @@
             <div style="display:flex;align-items:center;">
               <span class="expand-icon">▸</span>
               <div>
-                <div class="name-cell">${school.name}${sxsyTag}</div>
+                <div class="name-cell">${school.name}${sxsyTag}${sgnTag}</div>
                 <div class="sub-text">${school.address}</div>
               </div>
             </div>
@@ -879,11 +911,13 @@
       });
 
       const sxsyGroups = [];
+      const sgnGroups = [];
       schools.forEach((s) => {
         if (bySchool.has(s.id)) {
           const entry = { school: s, rows: bySchool.get(s.id) };
           byTier[s.tier].push(entry);
           if (SXSY_JUNIOR_IDS.has(s.id)) sxsyGroups.push(entry);
+          if (SGN_JUNIOR_IDS.has(s.id)) sgnGroups.push(entry);
         }
       });
 
@@ -931,7 +965,51 @@
           </section>`;
       }
 
-      const tiersHtml = sxsyOnly ? "" : TIER_ORDER.map((tier) => {
+      // Pinned section: 深高南初中重合小学 (6 所)
+      let sgnHtml = "";
+      if (sgnGroups.length) {
+        const sgnComms = sgnGroups.reduce((acc, g) => acc + g.rows.length, 0);
+        const collapsed = collapsedTiers.has("sgn");
+        const order = ["donghai_sy", "shenwai_xx", "liyuan_wy_xm", "liyuan_wy_e", "hongling_sy", "qiaoxiang_xx"];
+        sgnGroups.sort((a, b) => order.indexOf(a.school.id) - order.indexOf(b.school.id));
+        const bodyRows = sgnGroups.map(({ school, rows }) => renderSchoolRowAndDetail(school, rows, "sgn")).join("");
+        sgnHtml = `
+          <section class="tier-section sgn ${collapsed ? "collapsed" : ""}" id="tier-sec-sgn" data-tier="sgn">
+            <div class="tier-header" data-toggle-tier="sgn">
+              <div class="tier-title">
+                <span class="caret">▾</span>
+                <span>🏛 深圳高级中学南校区初中部 · 主要重合小学片区</span>
+              </div>
+              <div class="tier-meta">
+                <span>${sgnGroups.length} 所小学 · ${sgnComms} 个小区</span>
+                <span style="font-size:11px;opacity:0.75;">${collapsed ? "点击展开" : "点击收起"}</span>
+              </div>
+            </div>
+            <div class="sgn-note">
+              ⚠️ <strong>同校不同盘，初中可能不同</strong>（如红岭实验小学中：万科臻山府/天健公馆偏深高南，而雅福居对口侨香学校初中部）。购房前请以<strong>福田教育网</strong>房屋编码查询为准。
+            </div>
+            <div class="tier-body">
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th style="min-width:270px;">学校名称</th>
+                      <th>片区</th>
+                      <th>所属集团/类型</th>
+                      <th>匹配盘数</th>
+                      <th>单价范围</th>
+                      <th>最低总价</th>
+                      <th>代表对口小区（点击行展开全部）</th>
+                    </tr>
+                  </thead>
+                  <tbody>${bodyRows}</tbody>
+                </table>
+              </div>
+            </div>
+          </section>`;
+      }
+
+      const tiersHtml = (sxsyOnly || sgnOnly) ? "" : TIER_ORDER.map((tier) => {
         const groups = byTier[tier];
         if (!groups.length) return "";
         const totalComms = groups.reduce((acc, g) => acc + g.rows.length, 0);
@@ -971,7 +1049,7 @@
           </section>`;
       }).join("");
 
-      container.innerHTML = sxsyHtml + tiersHtml;
+      container.innerHTML = sxsyHtml + sgnHtml + tiersHtml;
 
       container.querySelectorAll("[data-toggle-tier]").forEach((el) => {
         el.addEventListener("click", () => {
@@ -1023,6 +1101,7 @@
       const f = getFilters();
       const filtered = allRows.filter((r) => {
         if (sxsyOnly && !SXSY_JUNIOR_IDS.has(r.schoolId)) return false;
+        if (sgnOnly && !SGN_JUNIOR_IDS.has(r.schoolId)) return false;
         if (selectedTiers.size > 0 && !selectedTiers.has(r.tier)) return false;
         if (selectedAreas.size > 0 && !selectedAreas.has(r.area)) return false;
         if (selectedSchools.size > 0 && !selectedSchools.has(r.schoolId)) return false;
@@ -1115,8 +1194,15 @@
 
     document.getElementById("sxsyOnlyBtn").addEventListener("click", () => {
       sxsyOnly = !sxsyOnly;
+      if (sxsyOnly) { sgnOnly = false; document.getElementById("sgnOnlyBtn").classList.remove("active"); collapsedTiers.delete("sxsy"); }
       document.getElementById("sxsyOnlyBtn").classList.toggle("active", sxsyOnly);
-      if (sxsyOnly) collapsedTiers.delete("sxsy");
+      render();
+    });
+
+    document.getElementById("sgnOnlyBtn").addEventListener("click", () => {
+      sgnOnly = !sgnOnly;
+      if (sgnOnly) { sxsyOnly = false; document.getElementById("sxsyOnlyBtn").classList.remove("active"); collapsedTiers.delete("sgn"); }
+      document.getElementById("sgnOnlyBtn").classList.toggle("active", sgnOnly);
       render();
     });
 
@@ -1145,7 +1231,7 @@
     });
 
     document.getElementById("toggleAllTiersBtn").addEventListener("click", () => {
-      const allKeys = ["sxsy", ...TIER_ORDER];
+      const allKeys = ["sxsy", "sgn", ...TIER_ORDER];
       if (collapsedTiers.size === allKeys.length) {
         collapsedTiers.clear();
         document.getElementById("toggleAllTiersBtn").textContent = "折叠全部";
@@ -1182,7 +1268,9 @@
       document.getElementById("unitMaxInput").value = "";
       selectedTiers.clear(); selectedAreas.clear(); selectedSchools.clear(); selectedBudgets.clear();
       sxsyOnly = false;
+      sgnOnly = false;
       document.getElementById("sxsyOnlyBtn").classList.remove("active");
+      document.getElementById("sgnOnlyBtn").classList.remove("active");
       sortState = { key: "tierRank", dir: "asc" };
       syncTierPills(); syncBudgetPills();
       renderMultiSelect(areaCfg); renderMultiSelect(schoolCfg);
