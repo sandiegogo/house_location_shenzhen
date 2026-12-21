@@ -1054,13 +1054,12 @@
         ? `<button class="jump-chip top" data-jump="j-top">TOP (5)</button>
            <button class="jump-chip tier1" data-jump="j-tier1">第一梯队 (16)</button>
            <button class="jump-chip tier2" data-jump="j-tier2">第二梯队 (24)</button>
-           <button class="jump-chip quality" data-jump="j-quality">优质 (29)</button>
-           <button class="jump-chip normal" data-jump="j-normal">普通 (36)</button>`
+           <button class="jump-chip quality" data-jump="j-quality">第三梯队 (29)</button>`
         : `<button class="jump-chip top" data-jump="top">TOP</button>
            <button class="jump-chip tier1" data-jump="tier1">一梯队</button>
            <button class="jump-chip tier2" data-jump="tier2">二梯队</button>
            <button class="jump-chip tier3" data-jump="tier3">三梯队</button>`;
-      const activeKeys = viewMode === "junior" ? ["j-top", "j-tier1", "j-tier2", "j-quality", "j-normal"] : TIER_ORDER;
+      const activeKeys = viewMode === "junior" ? ["j-top", "j-tier1", "j-tier2", "j-quality"] : TIER_ORDER;
       const allCollapsed = activeKeys.every((k) => collapsedTiers.has(k));
       jumpBar.innerHTML = `<span class="group-label">快速跳转：</span>${chips}<button class="btn" id="toggleAllTiersBtn" style="height:26px; font-size:11px; padding:0 9px; margin-left:4px;">${allCollapsed ? "展开全部" : "折叠全部"}</button>`;
 
@@ -1182,14 +1181,9 @@
         others: ["富源学校", "新华中学", "中澳实验", "深外龙华", "龙岭学校", "智民实验", "深大附中", "龙华实验", "红岭石厦", "罗湖外语", "桂园中学", "南外文华", "龙城初级", "光明实验", "宝中外语", "深高级东", "海韵学校", "文汇学校", "龙岗外国语", "深实验光明", "莲花中学北", "盐田区外国语"]
       },
       quality: {
-        title: "优质初中（29 所）",
+        title: "第三梯队（29 所）",
         linked: [],
         others: ["观澜二中", "民治中学", "高峰学校", "北环中学", "南外大冲", "深中梅香", "东湖中学", "福永中学", "东升学校", "玉龙学校", "新安中学", "海湾中学", "松岗中学", "潜龙学校", "中科先进", "学府中学", "南海中学", "公明中学", "深外宝安", "深中坪创", "宝一外", "宝中二外", "南外科华", "深实坂田", "平安里学校", "深二实验", "科技城外国语", "北师大附中", "坪山实验"]
-      },
-      normal: {
-        title: "普通初中（36 所）",
-        linked: [],
-        others: ["南科大凤凰", "海乐实验", "人大附中", "科高龙岗", "红岭上沙", "育才实验", "盐田区实验", "孝德学校", "新梓学校", "松岗实验", "罗湖实验", "育才山海", "深圳湾学校", "格致中学", "创新实验", "观澜中学", "龙华中学", "宝中二实", "华侨城中学", "文锦中学", "航城学校", "宝龙学校", "高级龙岗", "上星学校", "哈工大实验", "华富中学", "彩田中学", "南外滨海", "荣根学校", "燕山学校", "华中勤诚达", "长圳学校", "航瑞学校", "龙岗中学", "科高五和", "光祖学校"]
       }
     };
 
@@ -1310,9 +1304,9 @@
           <div class="j-tier-content">${topInner}</div>
         </div>`;
 
-      // Groups 2-5: 第一梯队(16), 第二梯队(24), 优质(29), 普通(36)
+      // Groups 2-4: 第一梯队(16), 第二梯队(24), 第三梯队(29)
       if (!sxsyOnly && !sgnOnly && !szmOnly) {
-        ["tier1", "tier2", "quality", "normal"].forEach((key) => {
+        ["tier1", "tier2", "quality"].forEach((key) => {
           const cfg = JUNIOR_TIER_LISTS[key];
           const secId = `j-${key}`;
           const collapsed = collapsedTiers.has(secId);
