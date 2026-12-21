@@ -470,14 +470,35 @@
       gap: 7px;
     }
     .j-school-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       font-size: 12px;
       font-weight: 600;
-      padding: 4px 10px;
+      padding: 4px 8px 4px 10px;
       border-radius: 8px;
       background: var(--surface-soft);
       color: var(--text);
       border: 1px solid var(--border);
     }
+    .j-dist-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 4px;
+      white-space: nowrap;
+      opacity: 0.92;
+    }
+    .j-dist-tag.ft { background: #d1fae5; color: #065f46; }
+    .j-dist-tag.lh { background: #ffe4e6; color: #9f1239; }
+    .j-dist-tag.ns { background: #dbeafe; color: #1e40af; }
+    .j-dist-tag.ba { background: #fef3c7; color: #92400e; }
+    .j-dist-tag.lg { background: #ede9fe; color: #5b21b6; }
+    .j-dist-tag.lha { background: #e0f2fe; color: #075985; }
+    .j-dist-tag.gm { background: #ccfbf1; color: #115e59; }
+    .j-dist-tag.ps { background: #fce7f3; color: #9d174d; }
+    .j-dist-tag.yt { background: #e2e8f0; color: #334155; }
+    .j-dist-tag.dp { background: #ffedd5; color: #9a3412; }
     .j-school-chip.tier1 { background: #eff6ff; color: #1e40af; border-color: rgba(29,78,216,0.2); }
     .j-school-chip.tier2 { background: #fff7ed; color: #9a3412; border-color: rgba(194,65,12,0.2); }
     .j-school-chip.quality { background: #ecfdf5; color: #065f46; border-color: rgba(4,120,87,0.2); }
@@ -1160,6 +1181,11 @@
       bindSectionEvents(container, () => renderSchoolView(filtered));
     }
 
+    const DIST_CLS = {
+      "福田": "ft", "罗湖": "lh", "南山": "ns", "宝安": "ba", "龙岗": "lg",
+      "龙华": "lha", "光明": "gm", "坪山": "ps", "盐田": "yt", "大鹏": "dp"
+    };
+
     const JUNIOR_TIER_LISTS = {
       tier1: {
         title: "第一梯队（1T · 16 所）",
@@ -1169,7 +1195,12 @@
           { key: "j_hlyl", title: "红岭中学（园岭初中部）", district: "福田区", ids: ["yuanling_xx", "yuanling_sy", "yuanling_wy"], note: "福田老牌强校，对应园岭小学 / 园岭实验小学 / 园岭外国语小学片区。" },
           { key: "j_ftwy", title: "福田区外国语学校（初中部）", district: "福田区", ids: ["ftwy_xm", "futian_wy_jt"], note: "福外教育集团核心初中，覆盖香蜜北/景田周边部分楼盘。" }
         ],
-        others: ["宝安中学", "亚迪中学", "深中南创", "宝安实验", "麒麟中学", "育才二中", "育才三中", "南外高新", "深中龙初", "翠园中学", "龙高北", "海德学校", "翠园东晓"]
+        others: [
+          ["宝安中学", "宝安"], ["亚迪中学", "大鹏"], ["深中南创", "南山"], ["宝安实验", "宝安"],
+          ["麒麟中学", "南山"], ["育才二中", "南山"], ["育才三中", "南山"], ["南外高新", "南山"],
+          ["深中龙初", "龙岗"], ["翠园中学", "罗湖"], ["龙高北", "龙华"], ["海德学校", "南山"],
+          ["翠园东晓", "罗湖"]
+        ]
       },
       tier2: {
         title: "第二梯队（2T · 24 所）",
@@ -1178,12 +1209,28 @@
           { key: "j_md", title: "明德实验学校（香蜜校区初中部）", district: "福田区", ids: ["mingde_xm"], note: "公办十二年一贯制，对应香蜜湖 5 个核心小区。" },
           { key: "j_sx", title: "石厦学校（初中部）", district: "福田区", ids: ["shixia"], note: "九年一贯制，覆盖石厦北大量成熟花园社区。" }
         ],
-        others: ["富源学校", "新华中学", "中澳实验", "深外龙华", "龙岭学校", "智民实验", "深大附中", "龙华实验", "红岭石厦", "罗湖外语", "桂园中学", "南外文华", "龙城初级", "光明实验", "宝中外语", "深高级东", "海韵学校", "文汇学校", "龙岗外国语", "深实验光明", "莲花中学北", "盐田区外国语"]
+        others: [
+          ["富源学校", "宝安"], ["新华中学", "龙华"], ["中澳实验", "宝安"], ["深外龙华", "龙华"],
+          ["龙岭学校", "龙岗"], ["智民实验", "龙岗"], ["深大附中", "南山"], ["龙华实验", "龙华"],
+          ["红岭石厦", "福田"], ["罗湖外语", "罗湖"], ["桂园中学", "罗湖"], ["南外文华", "南山"],
+          ["龙城初级", "龙岗"], ["光明实验", "光明"], ["宝中外语", "宝安"], ["深高级东", "坪山"],
+          ["海韵学校", "宝安"], ["文汇学校", "宝安"], ["龙岗外国语", "龙岗"], ["深实验光明", "光明"],
+          ["莲花中学北", "福田"], ["盐田区外国语", "盐田"]
+        ]
       },
       quality: {
         title: "第三梯队（29 所）",
         linked: [],
-        others: ["观澜二中", "民治中学", "高峰学校", "北环中学", "南外大冲", "深中梅香", "东湖中学", "福永中学", "东升学校", "玉龙学校", "新安中学", "海湾中学", "松岗中学", "潜龙学校", "中科先进", "学府中学", "南海中学", "公明中学", "深外宝安", "深中坪创", "宝一外", "宝中二外", "南外科华", "深实坂田", "平安里学校", "深二实验", "科技城外国语", "北师大附中", "坪山实验"]
+        others: [
+          ["观澜二中", "龙华"], ["民治中学", "龙华"], ["高峰学校", "龙华"], ["北环中学", "福田"],
+          ["南外大冲", "南山"], ["深中梅香", "福田"], ["东湖中学", "罗湖"], ["福永中学", "宝安"],
+          ["东升学校", "龙岗"], ["玉龙学校", "龙华"], ["新安中学", "宝安"], ["海湾中学", "宝安"],
+          ["松岗中学", "宝安"], ["潜龙学校", "龙华"], ["中科先进", "南山"], ["学府中学", "南山"],
+          ["南海中学", "南山"], ["公明中学", "光明"], ["深外宝安", "宝安"], ["深中坪创", "坪山"],
+          ["宝一外", "宝安"], ["宝中二外", "宝安"], ["南外科华", "南山"], ["深实坂田", "龙岗"],
+          ["平安里学校", "龙岗"], ["深二实验", "福田"], ["科技城外国语", "南山"], ["北师大附中", "南山"],
+          ["坪山实验", "坪山"]
+        ]
       }
     };
 
@@ -1322,13 +1369,18 @@
             inner += renderLinkedJuniorSection(lnk.key, lnk.title, lnk.district, lnk.ids, lnk.note, bySchool, key);
           });
           if (cfg.others.length) {
-            inner += `
-              <div class="school-pill-box">
-                <div class="school-pill-box-title">${cfg.linked.length ? "同梯队其他学校（来自 2025 深圳初中梯队图，暂未录入对口楼盘明细）" : "完整名单（来自 2025 深圳初中梯队图）"}</div>
-                <div class="school-pill-grid">
-                  ${cfg.others.map((n) => `<span class="j-school-chip ${key}">${n}</span>`).join("")}
-                </div>
-              </div>`;
+            const visibleOthers = selectedDistricts.size === 0
+              ? cfg.others
+              : cfg.others.filter(([, d]) => selectedDistricts.has(`${d}区`) || selectedDistricts.has(`${d}新区`));
+            if (visibleOthers.length) {
+              inner += `
+                <div class="school-pill-box">
+                  <div class="school-pill-box-title">${cfg.linked.length ? "同梯队其他学校（来自 2025 深圳初中梯队图，含所在行政区标签）" : "完整名单（来自 2025 深圳初中梯队图，含所在行政区标签）"}</div>
+                  <div class="school-pill-grid">
+                    ${visibleOthers.map(([n, d]) => `<span class="j-school-chip ${key}"><span>${n}</span><span class="j-dist-tag ${DIST_CLS[d] || 'yt'}">${d}</span></span>`).join("")}
+                  </div>
+                </div>`;
+            }
           }
           html += `
             <div class="j-tier-group ${collapsed ? "collapsed" : ""}" id="tier-sec-${secId}">
