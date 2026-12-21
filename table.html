@@ -393,6 +393,41 @@
       line-height: 1.5;
     }
 
+    .watch-badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid rgba(217, 119, 6, 0.35);
+      white-space: nowrap;
+    }
+    .tier-section.sw { border-left: 4px solid #0369a1; background: #f8fcff; }
+    .tier-section.sw .tier-header { background: linear-gradient(90deg, #e0f2fe 0%, #ffffff 100%); }
+    .tier-section.sw .tier-title { color: #0369a1; }
+    .tier-section.bw { border-left: 4px solid #b45309; background: #fffdf7; }
+    .tier-section.bw .tier-header { background: linear-gradient(90deg, #fef3c7 0%, #ffffff 100%); }
+    .tier-section.bw .tier-title { color: #b45309; }
+    .jump-chip.sw { background: #e0f2fe; color: #0369a1; border-color: rgba(3,105,161,0.28); }
+    .jump-chip.bw { background: #fef3c7; color: #92400e; border-color: rgba(217,119,6,0.3); }
+    .policy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      padding: 13px 16px 15px;
+    }
+    .policy-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .policy-box .p-lbl { font-size: 11px; color: var(--text-muted); font-weight: 600; margin-bottom: 3px; }
+    .policy-box .p-val { font-size: 13px; color: var(--text); font-weight: 700; line-height: 1.4; }
+
     .tier-section.top { border-left: 4px solid var(--top); }
     .tier-section.tier1 { border-left: 4px solid var(--t1); }
     .tier-section.tier2 { border-left: 4px solid var(--t2); }
@@ -961,12 +996,14 @@
       const chips = viewMode === "junior"
         ? `<button class="jump-chip sxsy" data-jump="sxsy">深实验初中</button>
            <button class="jump-chip sgn" data-jump="sgn">深高南初中</button>
-           <button class="jump-chip szm" data-jump="szm">深中初中(罗湖)</button>`
+           <button class="jump-chip szm" data-jump="szm">深中初中(罗湖)</button>
+           <button class="jump-chip sw" data-jump="sw">深外初中(需观察)</button>
+           <button class="jump-chip bw" data-jump="bw">百外(需观察)</button>`
         : `<button class="jump-chip top" data-jump="top">TOP</button>
            <button class="jump-chip tier1" data-jump="tier1">一梯队</button>
            <button class="jump-chip tier2" data-jump="tier2">二梯队</button>
            <button class="jump-chip tier3" data-jump="tier3">三梯队</button>`;
-      const activeKeys = viewMode === "junior" ? ["sxsy", "sgn", "szm"] : TIER_ORDER;
+      const activeKeys = viewMode === "junior" ? ["sxsy", "sgn", "szm", "sw", "bw"] : TIER_ORDER;
       const allCollapsed = activeKeys.every((k) => collapsedTiers.has(k));
       jumpBar.innerHTML = `<span class="group-label">快速跳转：</span>${chips}<button class="btn" id="toggleAllTiersBtn" style="height:26px; font-size:11px; padding:0 9px; margin-left:4px;">${allCollapsed ? "展开全部" : "折叠全部"}</button>`;
 
@@ -1101,6 +1138,7 @@
               <div class="tier-title">
                 <span class="caret">▾</span>
                 <span>🏛 深圳实验学校初中部 · 对口小学（百花片区）</span>
+                <span class="badge top">TOP初中</span>
               </div>
               <div class="tier-meta">
                 <span>${sxsyGroups.length} 所小学 · ${sxsyComms} 个小区</span>
@@ -1140,6 +1178,7 @@
               <div class="tier-title">
                 <span class="caret">▾</span>
                 <span>🏛 深圳高级中学南校区初中部 · 主要重合小学片区</span>
+                <span class="badge top">TOP初中</span>
               </div>
               <div class="tier-meta">
                 <span>${sgnGroups.length} 所小学 · ${sgnComms} 个小区</span>
@@ -1179,6 +1218,7 @@
               <div class="tier-title">
                 <span class="caret">▾</span>
                 <span>🏛 深圳中学初中部 · 对口小学（罗湖区）</span>
+                <span class="badge top">TOP初中</span>
               </div>
               <div class="tier-meta">
                 <span>${szmGroups.length} 所小学 · ${szmComms} 个小区</span>
@@ -1204,6 +1244,80 @@
                   </thead>
                   <tbody>${szmGroups.map(({ school, rows }) => renderSchoolRowAndDetail(school, rows, "szm")).join("")}</tbody>
                 </table>
+              </div>
+            </div>
+          </section>`;
+      }
+
+      // 4. 深圳外国语学校初中部 (需观察 - 非单一学区房)
+      if (!sxsyOnly && !sgnOnly && !szmOnly) {
+        const swCollapsed = collapsedTiers.has("sw");
+        html += `
+          <section class="tier-section sw ${swCollapsed ? "collapsed" : ""}" id="tier-sec-sw" data-tier="sw">
+            <div class="tier-header" data-toggle-tier="sw">
+              <div class="tier-title">
+                <span class="caret">▾</span>
+                <span>🏛 深圳外国语学校初中部（深外 · 福田/罗湖摇号）</span>
+                <span class="badge top">TOP初中</span>
+                <span class="watch-badge">⚠ 政策变化大 · 需观察</span>
+              </div>
+              <div class="tier-meta">
+                <span>非单一学区房路线 · 630人/年</span>
+                <span style="font-size:11px;opacity:0.75;">${swCollapsed ? "点击展开" : "点击收起"}</span>
+              </div>
+            </div>
+            <div class="tier-body">
+              <div class="policy-grid">
+                <div class="policy-box">
+                  <div class="p-lbl">2026年重大变化</div>
+                  <div class="p-val">取消英语特色选拔考试，全面转向阳光招生</div>
+                </div>
+                <div class="policy-box">
+                  <div class="p-lbl">招生名额（总 630 人）</div>
+                  <div class="p-val">100 人小语种考察 + 530 人电脑摇号（福田 305 / 罗湖 225）</div>
+                </div>
+                <div class="policy-box">
+                  <div class="p-lbl">报考门槛</div>
+                  <div class="p-val">福田区 / 罗湖区小学学籍即可（不再限深户，租房也有机会）</div>
+                </div>
+                <div class="policy-box">
+                  <div class="p-lbl">兜底机制</div>
+                  <div class="p-val">提前志愿摇号；未摇中不影响本区其他公办正常积分录取</div>
+                </div>
+              </div>
+            </div>
+          </section>`;
+
+        // 5. 百合外国语学校 (需观察 - 龙岗民办)
+        const bwCollapsed = collapsedTiers.has("bw");
+        html += `
+          <section class="tier-section bw ${bwCollapsed ? "collapsed" : ""}" id="tier-sec-bw" data-tier="bw">
+            <div class="tier-header" data-toggle-tier="bw">
+              <div class="tier-title">
+                <span class="caret">▾</span>
+                <span>🏛 百合外国语学校（百外 · 龙岗区民办）</span>
+                <span class="badge top">TOP初中</span>
+                <span class="watch-badge">⚠ 政策变化大 · 需观察</span>
+              </div>
+              <div class="tier-meta">
+                <span>非学区房路线 · 龙岗区内招生</span>
+                <span style="font-size:11px;opacity:0.75;">${bwCollapsed ? "点击展开" : "点击收起"}</span>
+              </div>
+            </div>
+            <div class="tier-body">
+              <div class="policy-grid">
+                <div class="policy-box">
+                  <div class="p-lbl">核心政策</div>
+                  <div class="p-val">已取消跨区招生，严格限定龙岗区内生源</div>
+                </div>
+                <div class="policy-box">
+                  <div class="p-lbl">录取方式</div>
+                  <div class="p-val">公民同招，超额全部电脑随机摇号（严禁考试/面谈掐尖）</div>
+                </div>
+                <div class="policy-box">
+                  <div class="p-lbl">与福田/罗湖关系</div>
+                  <div class="p-val">福田、罗湖学籍生不能跨区报考；需持续观察年度政策微调</div>
+                </div>
               </div>
             </div>
           </section>`;
