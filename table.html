@@ -1115,9 +1115,12 @@
             <td style="white-space:nowrap;color:var(--text-secondary);">约 ${r.dist} m</td>
             <td>${linksHtml(r.shortName)}</td>
           </tr>`).join("");
+        const pScore = PRIMARY_SCORE_STRIPS[school.id];
+        const pScoreHtml = pScore ? `<div style="margin:8px 0 2px;padding:7px 11px;border-radius:8px;background:#fffaf5;border:1px solid #fed7aa;font-size:11.5px;color:#9a3412;"><strong>📊 近五年录取积分参考：</strong>${pScore}</div>` : "";
         block += `
           <tr class="comm-detail-row">
             <td colspan="7">
+              ${pScoreHtml}
               <table class="nested-table">
                 <thead>
                   <tr>
@@ -1381,7 +1384,51 @@
         <span class="score-pill">2023 <b>94.5</b></span><span class="score-pill">2024 <b>94.9</b></span>
         <span class="score-pill">2025 <b>95.0–95.5</b></span><span class="score-pill latest">2026 <b>96.3</b></span></div>`,
       szm: `<div class="score-strip"><strong>近五年录取门槛：</strong>
-        <span class="score-pill latest">2021–2026 <b>无统一公开分数线 · 仅受理 A/B 类，实际多在 A 类高分段录满</b></span></div>`
+        <span class="score-pill latest">2021–2026 <b>无统一公开分数线 · 仅受理 A/B 类，实际多在 A 类高分段录满</b></span></div>`,
+      j_hlyl: `<div class="score-strip"><strong>近五年录取积分：</strong>
+        <span class="score-pill">2021 <b>80.5</b></span><span class="score-pill">2022 <b>79.1</b></span>
+        <span class="score-pill">2023 <b>81.9</b></span><span class="score-pill">2024 <b>81.4</b></span>
+        <span class="score-pill latest">2025 <b>高位竞争（热盘租房难覆盖）</b></span></div>`,
+      j_ftwy: `<div class="score-strip"><strong>近五年录取积分：</strong>
+        <span class="score-pill">2021 <b>76.7</b></span><span class="score-pill">2022–2023 <b>共享/分流</b></span>
+        <span class="score-pill latest">2024 <b>72.1</b>（福保 88.6 / 景田 89.5）</span></div>`,
+      j_qx: `<div class="score-strip"><strong>近五年录取积分：</strong>
+        <span class="score-pill">2021 <b>77</b></span><span class="score-pill">2022 <b>77</b></span>
+        <span class="score-pill">2023 <b>80</b></span><span class="score-pill latest">2024 <b>一志愿全录</b></span></div>`,
+      j_sznc: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>热度持续攀升，需提前布局购房</b></span></div>`,
+      j_ql: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>南山老牌头部，需硬 A 类/高积分支撑</b></span></div>`,
+      j_nwgx: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>科技园核心长期高度紧张，需提前多年锁房</b></span></div>`,
+      j_hd: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>初中部常年门槛极高，买房更稳妥</b></span></div>`,
+      j_yc: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>蛇口老牌稳健，优质房产+常规社保</b></span></div>`,
+      j_bz: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>宝安天花板，A 类+高社保月数</b></span></div>`,
+      j_basy: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>新安九年一贯热门，按当年类别积分</b></span></div>`,
+      j_cy: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>罗湖13大学区核心，关注当年积分</b></span></div>`,
+      j_cydx: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>罗湖公办前列，单校划片竞争高</b></span></div>`,
+      j_szlc: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>龙岗标杆名校，关注锁定与购房年限</b></span></div>`,
+      j_lgb: `<div class="score-strip"><strong>近五年录取参考：</strong><span class="score-pill">官方未统一公布精确分数线 · <b>龙华最紧张，常年一类购房拼社保</b></span></div>`
+    };
+
+    const PRIMARY_SCORE_STRIPS = {
+      liyuan_txl: `2021: 92.6 分 ｜ 2022–2024: 高位饱和（深户购房拼社保） ｜ 2025: 积分压力有所松动`,
+      liyuan_bh: `2021–2024: 高位饱和/未统一公开 ｜ 2025: 明显回调（有约 76.3 分上岸记录）`,
+      yuanling_sy: `2021: 90.2 分 ｜ 2022–2024: 高位竞争 ｜ 2025: 略有平缓`,
+      donghai_sy: `2021: 87.2 分 ｜ 2022–2025: 与深外小学大学区综合划线（原地段加分）`,
+      sz_shiyan_xx: `官方未统一公开固定分数线 ｜ 长期高度饱和，需早购百花红本房拼社保`,
+      shenwai_xx: `2022–2025: 与东海实验小学组成东海大学区，按志愿与综合积分划线`,
+      yuanling_xx: `官方未统一公布单一线 ｜ 传统老牌名校，二类难进、一类拼购房/社保`,
+      baihua: `2021–2024: 高位预警（需第一类+拼社保） ｜ 2025: 较峰值有所回落`,
+      mingde_xm: `官方未统一公布固定线 ｜ 近年热度走高，建议深户红本商品房提前布局`,
+      liyuan_wy_xm: `官方未统一公布固定线 ｜ 学位长期紧张，一类房产竞争激烈`,
+      liyuan_wy_e: `官方未统一公布固定线 ｜ 香蜜湖核心校区，积分门槛处于区内高位`,
+      liyuan_wy_jt: `2023 年交付并入荔外集团，与景鹏小学共享学区，积分处中高位`,
+      liyuan_wy_hq: `官方未统一公布固定线 ｜ 外语特色本部，需关注当年学位预警`,
+      liyuan_wp: `官方未统一公布固定线 ｜ 荔园集团核心校区，一类购房稳妥`,
+      liyuan_zf: `官方未统一公布固定线 ｜ 纳入荔园集团后热度提升`,
+      futian_wy_jt: `官方未统一公布固定线 ｜ 福外集团景田校区，按当年积分排序`,
+      qiaoxiang_xx: `参考初中线：2021–2022 约 77 分，2023 约 80 分，2024 一志愿全录`,
+      shixia: `官方未统一公布固定线 ｜ 九年一贯制，关注当年积分与学位锁定`,
+      yuanling_wy: `官方未统一公布固定线 ｜ 园岭教育集团特色校，按当年类别积分`,
+      hongling_sy: `官方未统一公布固定线 ｜ 红岭集团新锐热门校，安托山次新需求集中`
     };
 
     function renderLinkedJuniorSection(secKey, title, district, ids, note, bySchool, cls) {
